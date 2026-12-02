@@ -1400,30 +1400,54 @@ $$
 
 <PracticeCard id="ch6-pr14" type="practice" title="Practice Problem 6.14: 微分器斜坡輸入響應 (Differentiator Response)" source="課本 p.240" topic="微分器斜坡響應 (Differentiator Ramp Response)">
 
-圖 6.37 中的微分器具有  = 100\text{ k}\Omega$與  = 0.1\ \mu\text{F}$。給定斜坡輸入 (t) = 1.25t\text{ V}$，求輸出電壓$。
+如圖 6.37 所示，一個理想反相微分器的輸入電容為 $C=0.1\,\mu\text{F}$，回授電阻為 $R=100\,\text{k}\Omega$，運算放大器的非反相輸入端接地。
 
-![Figure 6.37](../assets/images/ch6-pr14_figure_6.37.png)
+輸入電壓為隨時間線性增加的斜坡訊號：
 
-> **求解目標：求斜坡輸入下微分器的穩態輸出電壓 *
+$$
+v_i(t)=1.25t\,\text{V},\qquad t>0.
+$$
+
+其中 $t$ 以秒為單位，輸入電壓的斜率為 $1.25\,\text{V/s}$。假設運算放大器為理想元件，且忽略輸出飽和。
+
+![Figure 6.37：理想反相微分器](../assets/images/ch6-pr14_figure_6.37.png)
+
+**求：** 在上述斜坡輸入作用下，$t>0$ 時的輸出電壓 $v_o(t)$。
 
 <template #solution>
 
 #### 逐步解析：
 
-微分器輸出通式為：
-19942v_o(t) = -RC \frac{dv_i}{dt}19942
+理想反相微分器的輸出公式為
 
-代入電路元件參數  = 100\text{ k}\Omega = 10^5\ \Omega$、 = 0.1\ \mu\text{F} = 10^{-7}\text{ F}$：
-19942RC = 10^5 \times 10^{-7} = 0.01\text{ s}19942
+$$
+v_o(t)=-RC\frac{dv_i(t)}{dt}.
+$$
 
-計算輸入斜坡電壓之時域導數：
-19942\frac{dv_i}{dt} = \frac{d}{dt}(1.25t) = 1.25\text{ V/s}19942
+代入元件數值：
 
-代回輸出公式計算輸出電壓：
-19942v_o(t) = -0.01 \times 1.25 = -0.0125\text{ V} = -12.5\text{ mV}19942
+$$
+RC=(100\times10^3)(0.1\times10^{-6})=0.01\,\text{s}.
+$$
+
+計算輸入電壓的時間導數：
+
+$$
+\frac{dv_i(t)}{dt}=1.25\,\text{V/s}.
+$$
+
+因此，
+
+$$
+v_o(t)=-(0.01)(1.25)=-0.0125\,\text{V}.
+$$
 
 ::: tip 標準答案
-19942v_o = -12.5\text{ mV}19942
+$$
+\boxed{v_o(t)=-12.5\,\text{mV},\qquad t>0}
+$$
+
+由於輸入電壓的斜率固定，輸出電壓為固定的負值。
 :::
 
 </template>
