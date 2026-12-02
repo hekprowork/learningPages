@@ -1308,26 +1308,53 @@ In the circuit of Fig. 6.34, $i_1(t) = 600e^{-2t}\text{ mA}$. If $i(0) = 1.4\tex
 
 <PracticeCard id="ch6-pr13" type="practice" title="Practice Problem 6.13: 理想積分器階躍響應分析 (Integrator Response)" source="課本 p.239" topic="積分器響應 (Integrator Step Response)">
 
-圖 6.35(b) 中的積分器具有  = 100\text{ k}\Omega$、 = 20\ \mu\text{F}$。當在  = 0$時施加一直流電壓 .5\text{ mV}$，求其輸出電壓。假設運算放大器最初已歸零 (nulled)。
+如圖 6.35(b) 所示，一個理想反相積分器的輸入電阻為 $R=100\,\text{k}\Omega$，回授電容為 $C=20\,\mu\text{F}$，運算放大器的非反相輸入端接地。
 
-![Figure 6.35(b)](../assets/images/ch6-ex13_figure_6.35.png)
+在 $t=0$ 時，輸入電壓 $v_i(t)$ 由零變為正的直流電壓 $2.5\,\text{mV}$，並持續維持此值，即
 
-> **求解目標：求直流階躍輸入下積分器隨時間線性變化的輸出電壓 (t)*
+$$
+v_i(t)=2.5\,u(t)\,\text{mV},
+$$
+
+其中 $u(t)$ 為單位階躍函數。假設電路初始已歸零，故 $v_o(0^-)=0\,\text{V}$（回授電容初始電壓為零）。忽略輸出飽和，並以秒為時間單位。
+
+![Figure 6.35(b)：理想反相積分器](../assets/images/ch6-ex13_figure_6.35.png)
+
+**求：** $t\geq 0$ 時的輸出電壓 $v_o(t)$。
 
 <template #solution>
 
 #### 逐步解析：
 
-根據積分器輸出公式：
-19942v_o(t) = -\frac{1}{RC} \int_{0}^{t} v_i(\tau)\,d\tau19942
+理想反相積分器的輸出電壓為
 
-代入已知參數  = 100\text{ k}\Omega = 10^5\ \Omega$、 = 20\ \mu\text{F} = 20 \times 10^{-6}\text{ F}$、 = 2.5\text{ mV}$：
-19942RC = 10^5 \times 20 \times 10^{-6} = 2\text{ s}19942
+$$
+v_o(t)=v_o(0^+)-\frac{1}{RC}\int_0^t v_i(\tau)\,d\tau.
+$$
 
-19942v_o(t) = -\frac{1}{2} \int_{0}^{t} 2.5 \times 10^{-3}\,d\tau = -\frac{2.5 \times 10^{-3}}{2} t = -1.25t\text{ mV}19942
+由於輸入電壓為有限的階躍訊號，電容電壓不能瞬間改變，因此 $v_o(0^+)=v_o(0^-)=0$。
+
+代入元件數值：
+
+$$
+RC=(100\times10^3)(20\times10^{-6})=2\,\text{s}.
+$$
+
+對 $t\geq 0$，輸入電壓為 $2.5\times10^{-3}\,\text{V}$，故
+
+$$
+\begin{aligned}
+v_o(t)&=-\frac{1}{2}\int_0^t 2.5\times10^{-3}\,d\tau\\
+&=-1.25\times10^{-3}t\,\text{V}\\
+&=-1.25t\,\text{mV}.
+\end{aligned}
+$$
 
 ::: tip 標準答案
-19942v_o(t) = -1.25t\text{ mV}19942
+$$
+\boxed{v_o(t)=-1.25t\,\text{mV},\qquad t\geq 0}
+$$
+其中 $t$ 以秒為單位；輸出電壓從零開始，以 $-1.25\,\text{mV/s}$ 的斜率線性下降。
 :::
 
 </template>
