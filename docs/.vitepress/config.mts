@@ -308,6 +308,13 @@ export default defineConfig({
           items: [
             { text: '0004: 拉普拉斯轉換教材範例題庫（18 題）', link: '/engineering-math/practice/0004-chapter3-examples' }
           ]
+        },
+        {
+          text: 'Chapter 4: 級數解 (Series Solutions)',
+          collapsed: false,
+          items: [
+            { text: '0005: 級數解教材範例題庫（22 題）', link: '/engineering-math/practice/0005-chapter4-examples' }
+          ]
         }
       ]
     },

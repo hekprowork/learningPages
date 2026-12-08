@@ -123,3 +123,25 @@ chapter	id	title	type	topic	source	repo_path
 3	math-ch3-prob-16	一階初值問題：常數外力	example	初值問題 / 拉普拉斯轉換	正式教材第三章 P.55 · Example	docs/engineering-math/practice/0004-chapter3-examples.md
 3	math-ch3-prob-17	二階初值問題：指數外力	example	初值問題 / 拉普拉斯轉換	正式教材第三章 P.55–56 · Example	docs/engineering-math/practice/0004-chapter3-examples.md
 3	math-ch3-prob-18	二迴路 RC 電路的暫態電流	example	電路模型 / 拉普拉斯轉換	正式教材第三章 P.56–57 · Example	docs/engineering-math/practice/0004-chapter3-examples.md
+4	math-ch4-prob-1	一階初值問題：指數係數	example	泰勒級數	正式教材第四章 P.58–59 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-2	一階初值問題：非零展開中心	example	泰勒級數	正式教材第四章 P.59 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-3	二階初值問題：泰勒係數	example	泰勒級數	正式教材第四章 P.60 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-4	齊次方程：每四階遞迴	example	遞迴關係	正式教材第四章 P.60–61 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-5	非齊次方程：多項式外力	example	遞迴關係	正式教材第四章 P.61–62 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-6	非齊次方程：指數外力	example	遞迴關係	正式教材第四章 P.62–63 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-7	非齊次方程：有限次外力	example	遞迴關係	正式教材第四章 P.63 · 簡單題	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-8	判斷常點與異點	example	異點判定	正式教材第四章 P.64 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-9	規則異點與非規則異點	example	異點分類	正式教材第四章 P.64 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-10	Frobenius：指標根相差非整數	example	Frobenius 法	正式教材第四章 P.65–66 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-11	Frobenius：重根的第一解	example	Frobenius 法	正式教材第四章 P.66–67 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-12	Bessel 方程的指標根與係數	example	Bessel 方程	正式教材第四章 P.67–68 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-13	重根：含對數的第二解	example	第二解 / 重根	正式教材第四章 P.69 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-14	整數根差：不需要對數項	example	第二解 / 整數根差	正式教材第四章 P.69–70 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-15	整數根差：必須引入對數	example	第二解 / 整數根差	正式教材第四章 P.70–72 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-16	指標方程速解：兩個非整數根差	example	指標方程	正式教材第四章 P.72 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-17	指標方程速解：零重根	example	指標方程	正式教材第四章 P.72 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-18	指標方程速解：一次根差	example	指標方程	正式教材第四章 P.73 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-19	指標方程速解：三次根差	example	指標方程	正式教材第四章 P.73 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-20	半整數階 Bessel 方程	example	Bessel 函數	正式教材第四章 P.75–76 · Example	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-21	Legendre 方程：遞迴與多項式	example	Legendre 多項式	正式教材第四章 P.77 · 補充推導	docs/engineering-math/practice/0005-chapter4-examples.md
+4	math-ch4-prob-22	角度方程化為 Legendre 方程	example	Legendre 方程 / 變數代換	正式教材第四章 P.78–79 · 補充推導	docs/engineering-math/practice/0005-chapter4-examples.md
