@@ -111,3 +111,59 @@ chapter	id	title	type	topic	source	repo_path
 6	elec-ch6-problem-6-22	以射極跟隨器驅動第二級 BJT	homework	多級 BJT 直流分析	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
 6	elec-ch6-problem-6-23	LED 低側開關的電流與驅動電阻	homework	NPN 飽和開關設計	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
 6	elec-ch6-problem-6-24	外接負載對集極回授偏壓的影響	homework	BJT 集極回授與負載效應	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+7	elec-ch7-example-7-1	NMOS 電壓轉移特性與線性區斜率增益	example	放大器基本原理與 VTC	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-2	MOSFET 小訊號參數與線性條件驗證	example	MOSFET 小訊號模型	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-3	BJT 混合 pi 模型與 T 模型參數換算	example	BJT 小訊號模型	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-4	共源極放大器的阻抗、開路與整體增益	example	共源極放大器 (CS)	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-5	含源極退化電阻的共源極放大器分析	example	源極退化 CS 放大器	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-6	共射極放大器含內阻與負載的小訊號分析	example	共射極放大器 (CE)	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-7	含射極退化電阻的共射極放大器	example	射極退化 CE 放大器	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-8	共閘極與共基極放大器作為電流緩衝器	example	共閘極與共基極放大器	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-9	共汲極源極跟隨器的增益與輸出電阻	example	源極跟隨器 (CD)	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-10	射極跟隨器的雙向阻抗轉換	example	射極跟隨器 (CC)	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-11	離散式分壓偏壓 CE 放大器的直流與交流分析	example	離散式電晶體放大器	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-12	兩級電容耦合 CS-SF 放大器的級聯分析	example	多級放大器分析	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-exercise-7-1	由過驅動電壓與汲極電流計算 MOSFET 轉導	exercise	MOSFET 轉導 gm	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-2	以尺寸參數計算 MOSFET 轉導與本質增益	exercise	MOSFET 小訊號參數	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-3	檢驗 MOSFET 小訊號線性近似條件	exercise	MOSFET 小訊號條件	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-4	BJT 小訊號參數 gm、rpi 與 re 計算	exercise	BJT 小訊號參數	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-5	考量 Early 效應的 BJT 輸出電阻與本質增益	exercise	BJT 輸出電阻與本質增益	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-6	檢驗 BJT 小訊號線性條件與輸出上限	exercise	BJT 小訊號條件	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-7	基本共源極放大器的開路與帶載增益	exercise	共源極放大器 (CS)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-8	含通道長度調變的 CS 放大器輸出電阻與增益	exercise	共源極放大器 (CS)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-9	源極退化電阻對 CS 增益與線性輸入範圍的影響	exercise	源極退化 CS 放大器	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-10	基本共射極放大器的輸入電阻與整體增益	exercise	共射極放大器 (CE)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-11	射極退化電阻提升 CE 輸入電阻與降低增益	exercise	射極退化 CE 放大器	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-12	共閘極放大器的輸入電阻與電壓增益	exercise	共閘極放大器 (CG)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-13	共基極放大器的輸入電阻與電流增益	exercise	共基極放大器 (CB)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-14	源極跟隨器的電壓增益與輸出電阻	exercise	源極跟隨器 (CD)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-15	射極跟隨器的輸入電阻、增益與輸出電阻	exercise	射極跟隨器 (CC)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-16	基本單級放大器組態的阻抗與反相特性比較	exercise	單級放大器組態比較	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-17	耦合電容與旁路電容在直流與交流分析中的角色	exercise	離散式放大器電容等效	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-18	直流負載線與交流負載線的斜率差異	exercise	直流與交流負載線	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-19	射極部分旁路電阻對交流增益的控制	exercise	部分旁路射極退化	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-20	由工作點估算 CE 放大器的最大不失真輸出擺幅	exercise	最大訊號擺幅	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-problem-7-1	NMOS 放大器 VTC 關鍵轉折點與線性區斜率	homework	放大器基本原理與 VTC	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-2	固定電流下過驅動電壓對轉導與尺寸的取捨	homework	MOSFET 轉導設計取捨	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-3	MOSFET 小訊號波形與二階失真比例估算	homework	MOSFET 小訊號與失真	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-4	固定集極電流下 beta 變動對小訊號參數的影響	homework	BJT 小訊號模型	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-5	同偏壓電流下 MOSFET 與 BJT 放大能力比較	homework	MOSFET 與 BJT 小訊號比較	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-6	電容耦合分壓偏壓共源極放大器完整分析	homework	離散式 CS 放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-7	源極旁路與未旁路 CS 放大器的增益與線性範圍比較	homework	源極退化 CS 放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-8	汲極回授偏壓 CS 放大器的輸入電阻與增益	homework	汲極回授偏壓 CS	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-9	含有限 ro 的共閘極放大器精確分析	homework	共閘極放大器 (CG)	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-10	源極跟隨器驅動低阻負載的增益與輸出電阻	homework	源極跟隨器 (CD)	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-11	PMOS 共源極放大器的直流偏壓與小訊號分析	homework	PMOS 共源極放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-12	離散式分壓偏壓 CE 放大器含 ro 完整分析	homework	離散式 CE 放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-13	含部分旁路射極電阻的 CE 放大器完整分析	homework	部分旁路 CE 放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-14	集極回授偏壓 CE 放大器的交流輸入電阻與增益	homework	集極回授偏壓 CE	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-15	考量 ro 時帶射極退化 CE 放大器的輸出電阻	homework	射極退化輸出電阻	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-16	共基極放大器搭配低內阻訊號源的阻抗匹配	homework	共基極放大器 (CB)	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-17	射極跟隨器含偏壓電阻與 ro 的完整緩衝分析	homework	射極跟隨器 (CC)	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-18	雙電源 PNP 共射極放大器的直流與小訊號分析	homework	PNP 共射極放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-19	單級 CE 放大器的正負擺幅與截波輸入限制	homework	最大訊號擺幅	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-20	射極跟隨器驅動低阻負載的負半週截止限制	homework	射極跟隨器擺幅限制	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-21	兩級直接耦合 CS-CE 放大器的直流與級聯增益	homework	多級直接耦合放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-22	CE-EF 兩級放大器改善低阻負載衰減	homework	多級放大器與緩衝級	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-23	達靈頓射極跟隨器的小訊號輸入電阻與增益	homework	達靈頓放大器小訊號分析	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-24	極大化 CE 放大器對稱輸出擺幅的工作點設計	homework	放大器工作點與擺幅設計	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md

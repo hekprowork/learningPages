@@ -1,6 +1,6 @@
 ---
 name: learningpages-question-bank-local
-description: Search, retrieve, audit, and maintain the learningPages question bank in this repository. Use when finding or adding circuits, electronics, engineering-math, or solid-state questions, examples, exercises, or question-index TSV entries.
+description: Search, retrieve, audit, and maintain the learningPages question bank in this repository. Use when finding, adding, or formatting circuits, electronics, engineering-math, or solid-state questions, examples, exercises, or question-index TSV entries.
 ---
 
 # Local learningPages question bank
@@ -12,6 +12,13 @@ description: Search, retrieve, audit, and maintain the learningPages question ba
   `python .agents/skills/learningpages-question-bank-local/scripts/question_index.py find --subject circuits --chapter 4 --type example`
 - TSV rows are navigation metadata, not question text. Read the matching `repo_path` from the repository root and verify the full question and any referenced image before using it.
 - Use the local checkout first. The corresponding GitHub source path is `https://github.com/hekprowork/learningPages/blob/main/<repo_path>`.
+
+## Format question mathematics
+
+- When asked to format a chapter's question text, inspect the statement of every `PracticeCard` in the requested scope, including examples, practice problems, and chapter-end exercises. Leave ordinary prose, figure references, and existing correctly formatted math intact.
+- Use KaTeX for mathematical variables, subscripts, expressions, inequalities, functions, derivatives, integrals, and numerical quantities with units. For example, write `vC (0) = 15 V` as `$v_C(0)=15\,\mathrm{V}$` and `t ≥ 0` as `$t\ge 0$`; keep labels such as RC circuits as prose.
+- Preserve the question's values, signs, units, conditions, and meaning. Do not change answers or solutions unless requested. If using automated replacements, review each changed statement against its original: short variable names can also be English words, and replacements must not alter existing math or introduce nested delimiters.
+- Run the checks in the update workflow below. KaTeX and build success establish rendering syntax, not numerical correctness; report any unresolved source ambiguity rather than silently changing it.
 
 ## Add or update a question
 

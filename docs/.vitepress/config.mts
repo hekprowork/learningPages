@@ -212,6 +212,7 @@ export default defineConfig({
             { text: 'Chapter 4 二極體題庫（137 題）', link: '/electronics/practice/0005-chapter4-workbook' },
             { text: 'Chapter 5 MOSFET 題庫（56 題）', link: '/electronics/practice/0006-chapter5-workbook' },
             { text: 'Chapter 6 BJT 題庫（56 題）', link: '/electronics/practice/0007-chapter6-workbook' },
+            { text: 'Chapter 7 電晶體放大器題庫（56 題）', link: '/electronics/practice/0008-chapter7-workbook' },
             { text: 'Chapter 1/2: 教材題卡完整盤點', link: '/electronics/practice/0003-textbook-missing' }
           ]
         }

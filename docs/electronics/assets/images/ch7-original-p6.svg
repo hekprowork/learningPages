@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="420" viewBox="0 0 660 420" role="img" aria-label="分壓偏壓共源極放大器電路">
+<title>分壓偏壓共源極放大器電路</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<defs><marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#111"/></marker></defs>
+<g stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+  <!-- VDD rail -->
+  <line x1="210" y1="40" x2="390" y2="40"/>
+  <circle cx="300" cy="40" r="4" fill="#fff"/>
+  <!-- Input source & Rsig & CC1 -->
+  <circle cx="40" cy="210" r="4" fill="#fff"/>
+  <line x1="44" y1="210" x2="68" y2="210"/>
+  <polyline points="68.0,210.0 75.5,210.0 79.2,202.0 86.8,218.0 94.2,202.0 101.8,218.0 109.2,202.0 116.8,218.0 120.5,210.0 128.0,210.0"/>
+  <line x1="128" y1="210" x2="155" y2="210"/>
+  <line x1="155" y1="196" x2="155" y2="224"/><line x1="165" y1="196" x2="165" y2="224"/>
+  <line x1="165" y1="210" x2="210" y2="210"/>
+  <circle cx="210" cy="210" r="3.5" fill="#111" stroke="none"/>
+  <!-- RG1 & RG2 -->
+  <line x1="210" y1="40" x2="210" y2="85"/>
+  <polyline points="210.0,85.0 210.0,94.4 202.0,99.1 218.0,108.4 202.0,117.8 218.0,127.2 202.0,136.6 218.0,145.9 210.0,150.6 210.0,160.0"/>
+  <line x1="210" y1="160" x2="210" y2="250"/>
+  <polyline points="210.0,250.0 210.0,259.4 202.0,264.1 218.0,273.4 202.0,282.8 218.0,292.2 202.0,301.6 218.0,310.9 210.0,315.6 210.0,325.0"/>
+  <line x1="210" y1="325" x2="210" y2="365"/>
+  <line x1="210" y1="365" x2="210" y2="375"/><line x1="196" y1="375" x2="224" y2="375"/><line x1="201" y1="380" x2="219" y2="380"/><line x1="206" y1="385" x2="214" y2="385"/>
+  <!-- Gate line to NMOS -->
+  <line x1="210" y1="210" x2="340" y2="210"/>
+  <line x1="340" y1="185" x2="340" y2="235"/>
+  <line x1="352" y1="180" x2="352" y2="240"/>
+  <line x1="352" y1="190" x2="390" y2="190"/>
+  <line x1="352" y1="230" x2="390" y2="230"/>
+  <!-- Source arrow (outward for NMOS) -->
+  <line x1="355" y1="230" x2="378" y2="230" marker-end="url(#arr)"/>
+  <!-- RD -->
+  <line x1="390" y1="40" x2="390" y2="70"/>
+  <polyline points="390.0,70.0 390.0,79.4 382.0,84.1 398.0,93.4 382.0,102.8 398.0,112.2 382.0,121.6 398.0,130.9 390.0,135.6 390.0,145.0"/>
+  <line x1="390" y1="145" x2="390" y2="190"/>
+  <circle cx="390" cy="165" r="3.5" fill="#111" stroke="none"/>
+  <!-- Output CC2 & RL -->
+  <line x1="390" y1="165" x2="465" y2="165"/>
+  <line x1="465" y1="151" x2="465" y2="179"/><line x1="475" y1="151" x2="475" y2="179"/>
+  <line x1="475" y1="165" x2="565" y2="165"/>
+  <circle cx="540" cy="165" r="3.5" fill="#111" stroke="none"/>
+  <circle cx="570" cy="165" r="4" fill="#fff"/>
+  <line x1="540" y1="165" x2="540" y2="215"/>
+  <polyline points="540.0,215.0 540.0,225.0 532.0,230.0 548.0,240.0 532.0,250.0 548.0,260.0 532.0,270.0 548.0,280.0 540.0,285.0 540.0,295.0"/>
+  <line x1="540" y1="295" x2="540" y2="365"/>
+  <line x1="540" y1="365" x2="540" y2="375"/><line x1="526" y1="375" x2="554" y2="375"/><line x1="531" y1="380" x2="549" y2="380"/><line x1="536" y1="385" x2="544" y2="385"/>
+  <!-- RS & CS -->
+  <line x1="390" y1="230" x2="390" y2="275"/>
+  <circle cx="390" cy="260" r="3.5" fill="#111" stroke="none"/>
+  <polyline points="390.0,275.0 390.0,283.8 382.0,288.1 398.0,296.9 382.0,305.6 398.0,314.4 382.0,323.1 398.0,331.9 390.0,336.2 390.0,345.0"/>
+  <line x1="390" y1="345" x2="390" y2="365"/>
+  <line x1="390" y1="365" x2="390" y2="375"/><line x1="376" y1="375" x2="404" y2="375"/><line x1="381" y1="380" x2="399" y2="380"/><line x1="386" y1="385" x2="394" y2="385"/>
+  <line x1="390" y1="260" x2="465" y2="260"/>
+  <line x1="465" y1="260" x2="465" y2="305"/>
+  <line x1="451" y1="305" x2="479" y2="305"/><line x1="451" y1="315" x2="479" y2="315"/>
+  <line x1="465" y1="315" x2="465" y2="365"/>
+  <line x1="465" y1="365" x2="465" y2="375"/><line x1="451" y1="375" x2="479" y2="375"/><line x1="456" y1="380" x2="474" y2="380"/><line x1="461" y1="385" x2="469" y2="385"/>
+</g>
+<g font-size="16" font-family="Arial,sans-serif" fill="#111">
+  <text x="300" y="26" text-anchor="middle">+12 V (V_DD)</text>
+  <text x="40" y="193" text-anchor="middle">v_sig</text>
+  <text x="98" y="193" text-anchor="middle">50 kΩ</text>
+  <text x="160" y="188" text-anchor="middle">C_C1</text>
+  <text x="226" y="128" text-anchor="start">R_G1 = 3 MΩ</text>
+  <text x="226" y="295" text-anchor="start">R_G2 = 1 MΩ</text>
+  <text x="408" y="112" text-anchor="start">R_D = 4 kΩ</text>
+  <text x="470" y="143" text-anchor="middle">C_C2</text>
+  <text x="580" y="170" text-anchor="start">v_o</text>
+  <text x="558" y="260" text-anchor="start">R_L = 12 kΩ</text>
+  <text x="372" y="315" text-anchor="end">R_S = 1 kΩ</text>
+  <text x="485" y="315" text-anchor="start">C_S</text>
+  <text x="325" y="232" text-anchor="end">Q</text>
+</g>
+</svg>
