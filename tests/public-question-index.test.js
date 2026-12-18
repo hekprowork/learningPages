@@ -35,3 +35,24 @@ test('the real four-subject exports have the documented schema and nonempty rows
   assert.equal(manifest.exam_url, 'https://hekprowork.github.io/learningPages/exam.html')
   for (const subject of SUBJECTS) assert.ok(manifest.subjects[subject].questions > 0)
 })
+
+test('supplemental practice index is published with the base rows and rejects duplicate IDs', () => {
+  const root = mkdtempSync(resolve(tmpdir(), 'public-index-supplement-'))
+  try {
+    const dir = resolve(root, '.agents/skills/learningpages-question-bank-local/references')
+    const supplement = resolve(root, 'docs/electronics/practice-source')
+    mkdirSync(dir, { recursive: true })
+    mkdirSync(supplement, { recursive: true })
+    const header = INDEX_COLUMNS.join('\t')
+    const base = `${header}\r\n1\tid-1\t既有題\texample\t主題\t課本\tdocs/a.md\r\n`
+    const extra = '5\tid-2\t新增題\texercise\tMOSFET\t自編\tdocs/b.md'
+    for (const subject of SUBJECTS) writeFileSync(resolve(dir, `${subject}.tsv`), base)
+    writeFileSync(resolve(supplement, 'index.tsv'), `${header}\n${extra}\n`)
+    const files = questionIndexFiles(root)
+    assert.equal(files.get('electronics.tsv').toString(), `${base}${extra}\r\n`)
+    assert.equal(JSON.parse(files.get('manifest.json')).subjects.electronics.questions, 2)
+    assert.equal(files.get('circuits.tsv').toString(), base)
+    writeFileSync(resolve(supplement, 'index.tsv'), `${header}\n${extra.replace('id-2', 'id-1')}\n`)
+    assert.throws(() => questionIndexFiles(root), /duplicate/)
+  } finally { rmSync(root, { recursive: true, force: true }) }
+})

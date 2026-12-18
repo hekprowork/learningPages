@@ -210,6 +210,8 @@ export default defineConfig({
             { text: 'Chapter 2 統一題庫（162 題）', link: '/electronics/practice/0002-chapter2-workbook' },
             { text: 'Chapter 3 半導體題庫（47 題）', link: '/electronics/practice/0004-chapter3-workbook' },
             { text: 'Chapter 4 二極體題庫（137 題）', link: '/electronics/practice/0005-chapter4-workbook' },
+            { text: 'Chapter 5 MOSFET 題庫（56 題）', link: '/electronics/practice/0006-chapter5-workbook' },
+            { text: 'Chapter 6 BJT 題庫（56 題）', link: '/electronics/practice/0007-chapter6-workbook' },
             { text: 'Chapter 1/2: 教材題卡完整盤點', link: '/electronics/practice/0003-textbook-missing' }
           ]
         }

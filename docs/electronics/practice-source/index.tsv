@@ -1,0 +1,113 @@
+chapter	id	title	type	topic	source	repo_path
+5	elec-ch5-example-5-1	由製程參數計算飽和電流	example	MOSFET 製程參數	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-2	判斷 NMOS 三種工作區域	example	MOSFET 操作區域	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-3	MOSFET 作為可變電阻	example	MOSFET 三極區	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-4	PMOS 電壓極性與工作區域	example	PMOS 操作區域	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-5	通道長度調變與有限輸出電阻	example	通道長度調變	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-6	基體效應改變臨界電壓	example	基體效應	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-7	以目標汲極電壓設計電阻	example	MOSFET 直流偏壓	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-8	閘汲短接 NMOS 的直流工作點	example	二極體接法 MOSFET	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-9	分壓偏壓與源極電阻的自洽解	example	MOSFET 直流偏壓	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-10	高側 PMOS 偏壓及電阻上限	example	PMOS 直流偏壓	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-11	CMOS 反相器切換電壓	example	CMOS 反相器	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-12	空乏型 NMOS 的零閘壓導通	example	空乏型 MOSFET	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-exercise-5-1	判別 NMOS 的三種操作區	exercise	MOSFET 操作區域	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-2	閘極氧化層電容的估算	exercise	MOSFET 元件結構	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-3	估算反轉通道的電子數目	exercise	MOSFET 元件結構	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-4	由遷移率與氧化層計算製程參數	exercise	MOSFET 製程參數	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-5	由目標電流反求閘極電壓	exercise	MOSFET 飽和區	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-6	三極區的非線性汲極電流	exercise	MOSFET 三極區	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-7	通道電阻隨閘極偏壓而變化	exercise	MOSFET 三極區	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-8	飽和區相同電流的尺寸縮放	exercise	MOSFET 飽和區	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-9	以正值電壓判斷 PMOS 的操作區	exercise	PMOS 電流電壓特性	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-10	通道長度調變造成的電流增加	exercise	MOSFET 通道長度調變	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-11	由飽和區曲線斜率求輸出電阻	exercise	MOSFET 有限輸出電阻	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-12	基體效應所造成的臨界電壓偏移	exercise	MOSFET 基體效應	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-13	次臨界區漏電流比值	exercise	MOSFET 次臨界導通	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-14	二極體接法 NMOS 的直流電壓	exercise	MOSFET 直流分析	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-15	帶汲極電阻的 NMOS 偏壓驗證	exercise	MOSFET 直流偏壓	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-16	源極電阻所形成的自我偏壓	exercise	MOSFET 直流偏壓	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-17	三極區電流與電阻負載聯立	exercise	MOSFET 直流分析	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-18	PMOS 的高側電阻偏壓	exercise	PMOS 直流偏壓	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-19	CMOS 反相器的直流耗電	exercise	CMOS 直流分析	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-20	溫度改變對飽和電流的綜合影響	exercise	MOSFET 溫度效應	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-problem-5-1	由製程參數推算導通電流	homework	MOSFET 製程與結構	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-2	從兩次量測辨識 MOSFET 參數	homework	MOSFET 參數萃取	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-3	製作 MOSFET 工作區域表	homework	工作區域判斷	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-4	靜態電阻與微分電阻的差異	homework	三極區電流電壓特性	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-5	低阻 MOS 開關的尺寸決定	homework	MOSFET 尺寸設計	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-6	PMOS 偏壓極性與工作區域	homework	PMOS 電流電壓特性	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-7	通道長度調變參數的量測	homework	通道長度調變	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-8	通道幾何尺寸與固定電流的權衡	homework	MOSFET 物理尺寸	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-9	固定閘極偏壓的電阻負載	homework	NMOS 直流偏壓	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-10	負載限制使 NMOS 進入三極區	homework	NMOS 直流工作區域	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-11	源極電阻的自動偏壓調節	homework	源極退化偏壓	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-12	分壓偏壓電路設計	homework	NMOS 偏壓電路設計	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-13	閘汲短接負載的非線性工作點	homework	二極體接法 MOSFET	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-14	共同閘極偏壓的電流複製	homework	MOS 電流鏡直流基礎	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-15	PMOS 高側電阻負載的工作點	homework	PMOS 直流分析	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-16	PMOS 源極電阻偏壓	homework	PMOS 源極退化偏壓	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-17	串聯 NMOS 的電流與節點電壓	homework	串聯 MOSFET 直流分析	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-18	並聯 NMOS 的混合工作區域	homework	並聯 MOSFET 直流分析	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-19	CMOS 反相器的轉換點與尺寸比	homework	CMOS 直流平衡	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-20	CMOS 高電位輸出的負載效應	homework	CMOS 輸出負載	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-21	理想等電場比例微縮	homework	MOSFET 技術微縮	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-22	基體偏壓引起的臨界電壓變化	homework	體效應	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-23	溫度對直流偏壓的影響	homework	MOSFET 溫度效應	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-24	空乏型 NMOS 的負閘極偏壓	homework	空乏型 MOSFET	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
+6	elec-ch6-example-6-1	從射極與集極電流推算電流增益	example	BJT 電流關係	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-2	由量測電流建立指數模型	example	BJT 指數電流特性	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-3	以兩個接面判斷 BJT 操作區域	example	BJT 接面偏壓與操作區域	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-4	固定基極偏壓的直流操作點	example	NPN 主動區直流分析	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-5	雙電源 PNP 電晶體的偏壓分析	example	PNP 主動區直流分析	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-6	開關電路的飽和判斷與耗散功率	example	BJT 飽和區與開關	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-7	依指定操作點反向設計三個偏壓電阻	example	BJT 直流偏壓設計	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-8	含基極負載的分壓偏壓分析	example	BJT 分壓偏壓	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-9	集極回授偏壓對 beta 變動的抑制	example	BJT 集極回授偏壓	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-10	Early 效應下的電流變化與輸出電阻	example	BJT Early 效應	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-11	溫度變化造成射極偏壓漂移	example	BJT 溫度效應	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-12	互補電晶體的直流輸出與截止區	example	互補 BJT 直流分析	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-exercise-6-1	由端點電位辨識 NPN 主動區	exercise	BJT 工作區域	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-2	由射極與基極電流求增益	exercise	BJT 電流增益	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-3	由集極電流與 beta 反推端點電流	exercise	BJT 電流增益	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-4	PNP 的電壓極性與電流方向	exercise	BJT 工作區域	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-5	電流增幅與基射電壓增量	exercise	BJT 指數特性	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-6	由指數模型反求尺度電流	exercise	BJT 指數特性	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-7	尺度電流不同的電晶體	exercise	BJT 指數特性	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-8	集射電壓改變時的 Early 效應	exercise	Early 效應	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-9	由 Early 電壓估算輸出電阻	exercise	Early 效應	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-10	截止時的集極電位	exercise	BJT 截止區	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-11	固定基極電流的 NPN 偏壓	exercise	BJT 直流偏壓	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-12	依指定集極電位選擇集極電阻	exercise	BJT 偏壓設計	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-13	檢查 NPN 開關是否飽和	exercise	BJT 飽和區	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-14	依強迫 beta 設計基極電阻	exercise	BJT 開關設計	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-15	固定基極電位與射極電阻	exercise	BJT 直流偏壓	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-16	PNP 的射極電阻偏壓	exercise	BJT 直流偏壓	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-17	分壓式偏壓與戴維寧等效	exercise	BJT 直流偏壓	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-18	BJT 的總直流耗散功率	exercise	BJT 功率	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-19	固定集極電流下的溫度漂移	exercise	BJT 溫度效應	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-20	集射電壓規格與崩潰風險	exercise	BJT 崩潰特性	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-problem-6-1	由實測端電流推算 BJT 的參數	homework	BJT 電流增益與指數特性	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-2	不同射極面積的雙電晶體分流	homework	BJT 指數模型與尺度電流	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-3	溫度變化對定電壓偏壓的影響	homework	BJT 溫度效應與偏壓	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-4	從輸出特性估計 Early 電壓	homework	Early 效應與輸出電阻	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-5	考慮 Early 效應的直流負載線	homework	Early 效應與直流工作點	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-6	基極電流與增益變動造成的飽和	homework	BJT 主動區與飽和區	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-7	固定基極偏壓與電晶體功率	homework	NPN 直流偏壓與功率	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-8	飽和開關的強迫增益與功率	homework	BJT 飽和開關	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-9	三組輸入電壓的操作區判別	homework	BJT 截止、主動與飽和	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-10	單一電源偏壓與射極電阻	homework	NPN 射極退化直流分析	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-11	射極電阻抑制增益變動	homework	BJT 偏壓穩定性	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-12	考慮基極負載的分壓偏壓	homework	BJT 分壓偏壓	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-13	分壓偏壓電阻的反向設計	homework	BJT 偏壓電路設計	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-14	集極回授偏壓的正確支路電流	homework	BJT 集極回授偏壓	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-15	正負電源下的 PNP 偏壓	homework	PNP 直流電路分析	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-16	PNP 高側開關基極電阻設計	homework	PNP 飽和開關設計	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-17	有限基極電流下的 PNP 電壓分析	homework	PNP 射極偏壓	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-18	達靈頓射極跟隨器的直流工作點	homework	雙 BJT 電路與電流放大	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-19	電流鏡的基極電流誤差	homework	BJT 電流鏡直流分析	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-20	比例電流鏡的負載電阻限制	homework	BJT 面積比例與主動區限制	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-21	並聯電晶體與射極電流均衡	homework	BJT 元件差異與射極電阻	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-22	以射極跟隨器驅動第二級 BJT	homework	多級 BJT 直流分析	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-23	LED 低側開關的電流與驅動電阻	homework	NPN 飽和開關設計	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-24	外接負載對集極回授偏壓的影響	homework	BJT 集極回授與負載效應	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md

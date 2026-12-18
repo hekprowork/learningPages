@@ -1,10 +1,11 @@
-import { readFileSync, mkdirSync, writeFileSync } from 'node:fs'
+import { mkdirSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { createHash } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
 import { SUBJECTS } from './question-catalog.js'
+import { INDEX_COLUMNS, readSubjectIndexBytes, readSubjectIndexRows } from './question-index-source.js'
 
-export const INDEX_COLUMNS = ['chapter', 'id', 'title', 'type', 'topic', 'source', 'repo_path']
+export { INDEX_COLUMNS }
 export function questionIndexFiles(root) {
   let sourceCommit = null
   try { sourceCommit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim() } catch {}
@@ -17,15 +18,8 @@ export function questionIndexFiles(root) {
   }
   const files = new Map()
   for (const subject of SUBJECTS) {
-    const bytes = readFileSync(resolve(root, `.agents/skills/learningpages-question-bank-local/references/${subject}.tsv`))
-    const [header, ...rows] = bytes.toString('utf8').trimEnd().split(/\r?\n/)
-    if (header !== INDEX_COLUMNS.join('\t')) throw new Error(`Invalid TSV header: ${subject}`)
-    const ids = new Set()
-    for (const row of rows) {
-      const fields = row.split('\t')
-      if (fields.length !== INDEX_COLUMNS.length || !fields[1] || ids.has(fields[1])) throw new Error(`Invalid or duplicate TSV row: ${subject}: ${fields[1]}`)
-      ids.add(fields[1])
-    }
+    const bytes = readSubjectIndexBytes(root, subject)
+    const rows = readSubjectIndexRows(root, subject)
     files.set(`${subject}.tsv`, bytes)
     manifest.subjects[subject] = { file: `${subject}.tsv`, questions: rows.length, sha256: createHash('sha256').update(bytes).digest('hex') }
   }

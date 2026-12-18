@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import { resolve } from 'node:path'
+import { readSubjectIndexRows } from './question-index-source.js'
 
 export const SUBJECTS = ['circuits', 'electronics', 'engineering-math', 'solid-state']
 
@@ -39,11 +40,7 @@ export function readQuestionCatalog(root) {
     }
   }
   return SUBJECTS.flatMap(subject => {
-    const text = readFileSync(resolve(root, `.agents/skills/learningpages-question-bank-local/references/${subject}.tsv`), 'utf8').trim()
-    const [header, ...lines] = text.split(/\r?\n/)
-    const fields = header.split('\t')
-    return lines.map(line => {
-      const row = Object.fromEntries(line.split('\t').map((value, i) => [fields[i], value]))
+    return readSubjectIndexRows(root, subject).map(row => {
       if (!row.id || !row.repo_path?.startsWith(`docs/${subject}/`) || !row.repo_path.endsWith('.md') || row.repo_path.includes('..')) throw new Error(`Invalid indexed question: ${subject}:${row.id}`)
       const published = publishedSources.get(row.repo_path) ?? row.repo_path
       if (published.includes('/practice-source/') || !existsSync(resolve(root, published))) throw new Error(`No published route for ${row.repo_path}`)

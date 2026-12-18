@@ -8,12 +8,12 @@ import { withBase } from 'vitepress'
 <header class="hub-header">
   <div class="hub-slug-row">
     <span class="hub-slug">Microelectronic Circuits // EE-CORE-201</span>
-    <span class="hub-badge-status">Status 已上線 · 321 題教材題卡</span>
+    <span class="hub-badge-status">570 題互動題卡</span>
   </div>
   <h1 class="hub-title">電子學</h1>
   <div class="hub-subtitle">Microelectronic Circuits & Analog Signal Processing</div>
   <p class="hub-lead">
-    本模組以經典教材 Sedra & Smith《Microelectronic Circuits》為基礎，涵蓋訊號源與放大器模型、單時間常數頻率響應、運算放大器，以及半導體載子傳輸與 pn 接面。
+    本模組以經典教材 Sedra & Smith《Microelectronic Circuits》為基礎，涵蓋訊號源與放大器模型、頻率響應、運算放大器、半導體、二極體與 MOSFET、BJT 電晶體。
   </p>
   <div class="hub-meta-bar">
     <div class="hub-meta-item">
@@ -22,19 +22,19 @@ import { withBase } from 'vitepress'
     </div>
     <div class="hub-meta-item">
       <span class="hub-meta-label">涵蓋範圍</span>
-      <span class="hub-meta-val">Chapter 1–3 (Signals, Op-Amps & Semiconductors)</span>
+      <span class="hub-meta-val">Chapter 1–6</span>
     </div>
     <div class="hub-meta-item">
       <span class="hub-meta-label">題卡規模</span>
-      <span class="hub-meta-val">321 題全自包含題卡與 KaTeX 公式</span>
+      <span class="hub-meta-val">570 題自包含題卡與 KaTeX 公式</span>
     </div>
   </div>
 </header>
 <div class="hub-stats-grid">
   <div class="hub-stat-card">
     <span class="hub-stat-label">課程核心章節</span>
-    <span class="hub-stat-number">03</span>
-    <span class="hub-stat-sub">訊號放大器、運算放大器與半導體</span>
+    <span class="hub-stat-number">06</span>
+    <span class="hub-stat-sub">放大器、半導體、二極體與電晶體</span>
   </div>
   <div class="hub-stat-card">
     <span class="hub-stat-label">正式講義單元</span>
@@ -48,7 +48,7 @@ import { withBase } from 'vitepress'
   </div>
   <div class="hub-stat-card">
     <span class="hub-stat-label">實戰練習題卡</span>
-    <span class="hub-stat-number">321</span>
+    <span class="hub-stat-number">570</span>
     <span class="hub-stat-sub">Examples, Exercises, Problems</span>
   </div>
 </div>
@@ -176,7 +176,7 @@ import { withBase } from 'vitepress'
 <section class="hub-section">
   <div class="hub-section-header">
     <span class="hub-section-index">02 / Interactive Workbooks</span>
-    <h2 class="hub-section-title">互動式題庫練習系統 (458 題)</h2>
+    <h2 class="hub-section-title">互動式題庫練習系統 (570 題)</h2>
     <p class="hub-section-desc">搭載 Hallmark 狀態驅動題卡、KaTeX 數學公式與同屏顯式電路圖解之各章題庫與範例練習。</p>
   </div>
   <div class="hub-practice-table-wrap">
@@ -213,6 +213,18 @@ import { withBase } from 'vitepress'
           <td>例題、影片例題、Exercises 4.1–4.34、Problems 4.1–4.91</td>
           <td>137 題</td>
           <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0005-chapter4-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 5 MOSFET 互動題庫</strong></td>
+          <td>自編例題、基礎練習、綜合習題</td>
+          <td>56 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0006-chapter5-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 6 BJT 互動題庫</strong></td>
+          <td>自編例題、基礎練習、綜合習題</td>
+          <td>56 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0007-chapter6-workbook.html')">開啟題庫 →</a></td>
         </tr>
         <tr>
           <td><strong>教材題卡盤點總覽</strong></td>
