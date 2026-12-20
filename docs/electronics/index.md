@@ -8,7 +8,7 @@ import { withBase } from 'vitepress'
 <header class="hub-header">
   <div class="hub-slug-row">
     <span class="hub-slug">Microelectronic Circuits // EE-CORE-201</span>
-    <span class="hub-badge-status">1,569 題互動題卡</span>
+    <span class="hub-badge-status">1,789 題互動題卡</span>
   </div>
   <h1 class="hub-title">電子學</h1>
   <div class="hub-subtitle">Microelectronic Circuits & Analog Signal Processing</div>
@@ -26,7 +26,7 @@ import { withBase } from 'vitepress'
     </div>
     <div class="hub-meta-item">
       <span class="hub-meta-label">題卡規模</span>
-      <span class="hub-meta-val">1,569 題自包含題卡與 KaTeX 公式</span>
+      <span class="hub-meta-val">1,789 題自包含題卡與 KaTeX 公式</span>
     </div>
   </div>
 </header>
@@ -48,7 +48,7 @@ import { withBase } from 'vitepress'
   </div>
   <div class="hub-stat-card">
     <span class="hub-stat-label">實戰練習題卡</span>
-    <span class="hub-stat-number">1,569</span>
+    <span class="hub-stat-number">1,789</span>
     <span class="hub-stat-sub">Examples, Exercises, Homework</span>
   </div>
 </div>
@@ -176,7 +176,7 @@ import { withBase } from 'vitepress'
 <section class="hub-section">
   <div class="hub-section-header">
     <span class="hub-section-index">02 / Interactive Workbooks</span>
-    <h2 class="hub-section-title">互動式題庫練習系統 (1,569 題)</h2>
+    <h2 class="hub-section-title">互動式題庫練習系統 (1,789 題)</h2>
     <p class="hub-section-desc">搭載 Hallmark 狀態驅動題卡、KaTeX 數學公式與同屏顯式電路圖解之各章題庫與範例練習。</p>
   </div>
   <div class="hub-practice-table-wrap">
@@ -216,20 +216,20 @@ import { withBase } from 'vitepress'
         </tr>
         <tr>
           <td><strong>Chapter 5 MOSFET 互動題庫</strong></td>
-          <td>自編例題、基礎練習、綜合習題</td>
-          <td>56 題</td>
+          <td>例題與影片例題 12、章內練習 13、章末習題（Problems 5.1–5.69）</td>
+          <td>94 題</td>
           <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0006-chapter5-workbook.html')">開啟題庫 →</a></td>
         </tr>
         <tr>
           <td><strong>Chapter 6 BJT 互動題庫</strong></td>
-          <td>自編例題、基礎練習、綜合習題</td>
-          <td>56 題</td>
+          <td>例題與影片例題 16、章內練習 27、章末習題（Problems 6.1–6.69）</td>
+          <td>112 題</td>
           <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0007-chapter6-workbook.html')">開啟題庫 →</a></td>
         </tr>
         <tr>
           <td><strong>Chapter 7 電晶體放大器互動題庫</strong></td>
-          <td>自編例題、基礎練習、綜合習題</td>
-          <td>56 題</td>
+          <td>例題與影片例題 16、章內練習 28、章末習題（Problems 7.1–7.138）</td>
+          <td>182 題</td>
           <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0008-chapter7-workbook.html')">開啟題庫 →</a></td>
         </tr>
         <tr>

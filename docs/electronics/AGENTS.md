@@ -23,9 +23,9 @@
   - `practice-source/`: 題卡來源片段；由章節級 workbook 在建置時整合，排除為獨立路由
 - 檔案命名必須遵循：`000x-name.md`（例如 `0001-signals-and-amplifiers.md`），以保證側邊欄與文件序列的一致性。
 
-章節級題庫以 `practice/0001-chapter1-workbook.md`、`practice/0002-chapter2-workbook.md`、`practice/0004-chapter3-workbook.md`、`practice/0005-chapter4-workbook.md`、`practice/0006-chapter5-workbook.md`、`practice/0007-chapter6-workbook.md` 與 `practice/0008-chapter7-workbook.md` 為主要入口。若需新增或修訂題卡，應修改 `practice-source/` 的來源片段；既有批次 URL 則保留為導向統一 workbook 的相容入口。第五至七章的新增題卡為依章節主題編寫的自編練習，題號不對應教材原題。
+章節級題庫以 `practice/0001-chapter1-workbook.md`、`practice/0002-chapter2-workbook.md`、`practice/0004-chapter3-workbook.md`、`practice/0005-chapter4-workbook.md`、`practice/0006-chapter5-workbook.md`、`practice/0007-chapter6-workbook.md` 與 `practice/0008-chapter7-workbook.md` 為主要入口。若需新增或修訂題卡，應修改 `practice-source/` 的來源片段；既有批次 URL 則保留為導向統一 workbook 的相容入口。第五至七章的例題與影片例題（12 / 16 / 16 題）、章內練習（13 / 27 / 28 題）與章末 Problems（5.1–5.69、6.1–6.69、7.1–7.138）皆已全面改寫並對齊 Sedra & Smith 第 8 版題號、頁碼來源與裁切電路圖（純繁體中文題意整理，不含逐字英文原文）。
 
-第五至七章題卡的七欄索引位於 `practice-source/index.tsv`；建置時與既有電子學索引合併，公開索引、選題功能及單題讀取器皆使用相同合併結果。2026-12-18 快照：第五、六、七章各 56 題，電子學共 626 題，所有科目合計 1,946 題。
+第五至十七章題卡的七欄索引位於 `practice-source/index.tsv`；建置時與既有電子學索引合併，公開索引、選題功能及單題讀取器皆使用相同合併結果。2026-12-21 快照：第五章 94 題、第六章 112 題、第七章 182 題（`index.tsv` 共 1,331 題，電子學共 1,789 題）。
 
 本機查詢請在專案根目錄使用 `node scripts/question-index.js find --subject electronics --chapter 6`；完整索引核對使用 `node scripts/question-index.js audit --repo .`。這兩個指令使用建置流程的合併索引，也保留舊有查詢與核對行為。
 

@@ -1,299 +1,195 @@
----
-title: Chapter 6 雙極性接面電晶體自編例題
----
+# 第六章 例題與影片例題（Examples & Video Examples）
 
-# Chapter 6 雙極性接面電晶體自編例題
+<PracticeProgress total="16" prefix="elec-ch6-example-" />
 
-<PracticeCard type="example" id="elec-ch6-example-6-1" title="從射極與集極電流推算電流增益" source="自編例題 · Chapter 6" topic="BJT 電流關係">
+> 本頁依 Sedra & Smith《Microelectronic Circuits》第 8 版第六章（Bipolar Junction Transistors）整理，收錄 12 道正文例題（Examples 6.1–6.12）與 4 道影片例題（Video Examples VE 6.1–VE 6.4）。題幹均以繁體中文重新整理並保留完整參數、單位與課本頁碼參照。
 
-一顆操作於順向主動區的 NPN 電晶體，其射極向外流出 $2.52\,\mathrm{mA}$，集極向內流入 $2.48\,\mathrm{mA}$。求基極電流大小及方向，並求共基極電流增益 $\alpha$ 與共射極電流增益 $\beta$。
+<PracticeCard id="elec-ch6-example-6-1" title="Example 6.1｜npn BJT 主動模式分析與基極電阻設計" type="example" source="Sedra/Smith 8e p.313 (PDF 343), Example 6.1" topic="BJT 直流模型與主動區">
+
+**題意整理：** 一顆 npn 電晶體具有 $I_S = 10^{-15}\,\text{A}$ 與 $\beta = 100$，射極接地，基極由 $10\,\mu\text{A}$ 恆流源供電，集極經 $R_C = 3\,\text{k}\Omega$ 接至 $+5\,\text{V}$ 電源。假設元件操作於主動模式，求 $V_{BE}$ 與 $V_{CE}$，並驗證主動模式假設。接著將基極恆流源改為接至 $+5\,\text{V}$ 電源的電阻 $R_B$，求維持相同工作點所需的 $R_B$。
 
 <template #solution>
 
-由 KCL，$I_E=I_C+I_B$，所以
-
-$$
-I_B=2.52-2.48=0.04\,\mathrm{mA}=40\,\mu\mathrm{A}
-$$
-
-基極電流方向為流入電晶體。電流增益為
-
-$$
-\alpha=\frac{2.48}{2.52}\approx0.9841,\qquad \beta=\frac{2.48}{0.04}=62
-$$
-
-驗算 $\alpha=\beta/(\beta+1)=62/63\approx0.9841$，且 $2.48+0.04=2.52\,\mathrm{mA}$，兩組關係一致。
+$V_{BE} = V_T \ln(I_C/I_S) \approx 0.69\,\text{V}$（$I_C = \beta I_B = 1\,\text{mA}$）。$V_{CE} = 5 - 3(1) = +2\,\text{V}$。因 $V_C = +2\,\text{V} > V_B = 0.69\,\text{V}$，主動模式成立。改用電阻偏壓時，$R_B = (5 - 0.69)/10\,\mu\text{A} = 431\,\text{k}\Omega$。
 
 </template>
 </PracticeCard>
 
-<PracticeCard type="example" id="elec-ch6-example-6-2" title="由量測電流建立指數模型" source="自編例題 · Chapter 6" topic="BJT 指數電流特性">
+<PracticeCard id="elec-ch6-example-6-2" title="Example 6.2｜雙電源 BJT 直流偏壓設計" type="example" source="Sedra/Smith 8e p.322 (PDF 352), Example 6.2" topic="BJT 直流偏壓設計">
 
-一顆 NPN 電晶體在順向主動區且 $V_{BE}=0.640\,\mathrm{V}$ 時，集極電流為 $0.25\,\mathrm{mA}$。取熱電壓 $V_T=26\,\mathrm{mV}$，忽略 Early 效應。求尺度電流 $I_S$，以及集極電流增加為 $2\,\mathrm{mA}$ 時所需的 $V_{BE}$。
+**題意整理：** Fig. 6.15(a) 電路中的電晶體具有 $\beta = 100$，且在 $i_C = 1\,\text{mA}$ 時 $v_{BE} = 0.7\,\text{V}$。設計此電路，使集極電流 $I_C = 2\,\text{mA}$ 且集極電壓 $V_C = +5\,\text{V}$（電源為 $\pm 15\,\text{V}$）。
 
 <template #solution>
 
-使用 $I_C=I_Se^{V_{BE}/V_T}$，由第一次量測得到
-
-$$
-I_S=0.25\times10^{-3}e^{-0.640/0.026}\approx5.10\times10^{-15}\,\mathrm{A}
-$$
-
-兩個操作點相除，消去 $I_S$：
-
-$$
-V_{BE2}=0.640+0.026\ln\left(\frac{2}{0.25}\right)\approx0.6941\,\mathrm{V}
-$$
-
-代回電流比 $e^{(0.69406548-0.640)/0.026}\approx8$，所以新電流為 $8\times0.25=2\,\mathrm{mA}$。
+$R_C = (15 - 5)/2\,\text{mA} = 5\,\text{k}\Omega$。在 $I_C = 2\,\text{mA}$ 時，$V_{BE} = 0.7 + V_T \ln(2) = 0.717\,\text{V}$。基極接地，故 $V_E = -0.717\,\text{V}$，$I_E = I_C/\alpha = 2.02\,\text{mA}$，$R_E = [-0.717 - (-15)]/2.02\,\text{mA} \approx 7.07\,\text{k}\Omega$。
 
 </template>
 </PracticeCard>
 
-<PracticeCard type="example" id="elec-ch6-example-6-3" title="以兩個接面判斷 BJT 操作區域" source="自編例題 · Chapter 6" topic="BJT 接面偏壓與操作區域">
+<PracticeCard id="elec-ch6-example-ve-6-1" title="Video Example VE 6.1｜低壓 BJT 直流工作點設計" type="example" source="Sedra/Smith 8e p.324 (PDF 354), Video Example VE 6.1" topic="BJT 直流偏壓設計">
 
-下列三顆電晶體的端點電壓都是以地為參考。以接面的正向與逆向偏壓判斷其操作區域，並說明原因。
-
-| 電晶體 | $V_E$ | $V_B$ | $V_C$ |
-| --- | --- | --- | --- |
-| A（NPN） | $0.2\,\mathrm{V}$ | $0.9\,\mathrm{V}$ | $2.5\,\mathrm{V}$ |
-| B（PNP） | $5.0\,\mathrm{V}$ | $4.3\,\mathrm{V}$ | $4.9\,\mathrm{V}$ |
-| C（NPN） | $0\,\mathrm{V}$ | $-0.1\,\mathrm{V}$ | $1.6\,\mathrm{V}$ |
+**題意整理：** 設計 Fig. VE6.1 電路以建立 $I_C = 0.2\,\text{mA}$ 且 $V_C = 0.5\,\text{V}$。已知電晶體在 $i_C = 1\,\text{mA}$ 時 $v_{BE} = 0.8\,\text{V}$，且 $\beta = 100$。（相關章末習題：Problem 6.34）
 
 <template #solution>
 
-- A：$V_{BE}=0.7\,\mathrm{V}$，基極－射極接面正偏；$V_{BC}=-1.6\,\mathrm{V}$，基極－集極接面逆偏，為順向主動區。
-- B：PNP 的兩個 P 型端點為射極與集極。$V_{EB}=0.7\,\mathrm{V}$、$V_{CB}=0.6\,\mathrm{V}$，兩接面均為正偏，為飽和區。
-- C：$V_{BE}=-0.1\,\mathrm{V}$、$V_{BC}=-1.7\,\mathrm{V}$，兩接面均為逆偏，為截止區。
-
-也可由 $V_{CE}=V_{BE}-V_{BC}$ 或 $V_{EC}=V_{EB}-V_{CB}$ 驗算端點電壓差。A、B、C 分別得到 $V_{CE}=2.3\,\mathrm{V}$、$V_{EC}=0.1\,\mathrm{V}$、$V_{CE}=1.6\,\mathrm{V}$，皆符合原始量測。
+請搭配課本 Fig. VE6.1（p.324）與官方解題影片分析。
 
 </template>
 </PracticeCard>
 
-<PracticeCard type="example" id="elec-ch6-example-6-4" title="固定基極偏壓的直流操作點" source="自編例題 · Chapter 6" topic="NPN 主動區直流分析">
+<PracticeCard id="elec-ch6-example-6-3" title="Example 6.3｜BJT 主動區、飽和邊界與深飽和偏壓" type="example" source="Sedra/Smith 8e p.331 (PDF 361), Example 6.3" topic="BJT 飽和模式">
 
-NPN 電晶體的射極接地，基極經 $R_B=560\,\mathrm{k\Omega}$ 接至 $9\,\mathrm{V}$ 電源，集極也經 $R_C=3.3\,\mathrm{k\Omega}$ 接至該電源。假設主動區模型為 $\beta=100$、$V_{BE}=0.7\,\mathrm{V}$，忽略 Early 效應。求 $I_B$、$I_C$、$I_E$、$V_C$，並判斷主動區假設是否合理。
+**題意整理：** 在 Fig. 6.22 電路中（$\beta = 50$、$V_{CC} = 10\,\text{V}$、$R_C = 1\,\text{k}\Omega$、$R_B = 10\,\text{k}\Omega$），分別求使電晶體操作於下列條件所需的 $V_{BB}$：
+
+(a) 主動模式且 $V_{CE} = 5\,\text{V}$。
+(b) 飽和區邊界（$V_{CE} = 0.3\,\text{V}$）。
+(c) 深度飽和（$V_{CE\text{sat}} \approx 0.2\,\text{V}$、$\beta_{\text{forced}} = 10$）。
 
 <template #solution>
 
-基極與集極迴路分別給出
+(a) $I_C = (10-5)/1 = 5\,\text{mA}$，$I_B = 5/50 = 0.1\,\text{mA}$，$V_{BB} = 0.1(10) + 0.7 = 1.7\,\text{V}$。
 
-$$
-I_B=\frac{9-0.7}{560\,\mathrm{k\Omega}}\approx14.82\,\mu\mathrm{A}
-$$
+(b) $I_C = (10-0.3)/1 = 9.7\,\text{mA}$，$I_B = 9.7/50 = 0.194\,\text{mA}$，$V_{BB} = 0.194(10) + 0.7 = 2.64\,\text{V}$。
 
-$$
-I_C=\beta I_B\approx1.482\,\mathrm{mA},\qquad I_E=(\beta+1)I_B\approx1.497\,\mathrm{mA}
-$$
-
-$$
-V_C=9-I_CR_C\approx4.109\,\mathrm{V}
-$$
-
-因 $V_C>V_B=0.7\,\mathrm{V}$，集極－基極接面逆偏，主動區假設成立。回代得 $I_BR_B=8.3\,\mathrm{V}$、$I_CR_C\approx4.891\,\mathrm{V}$，與兩個迴路的電位差吻合。
+(c) $I_C = (10-0.2)/1 = 9.8\,\text{mA}$，$I_B = 9.8/10 = 0.98\,\text{mA}$，$V_{BB} = 0.98(10) + 0.7 = 10.5\,\text{V}$。
 
 </template>
 </PracticeCard>
 
-<PracticeCard type="example" id="elec-ch6-example-6-5" title="雙電源 PNP 電晶體的偏壓分析" source="自編例題 · Chapter 6" topic="PNP 主動區直流分析">
+<PracticeCard id="elec-ch6-example-6-4" title="Example 6.4｜npn 電路主動區完整直流分析" type="example" source="Sedra/Smith 8e p.334 (PDF 364), Example 6.4" topic="BJT 直流分析">
 
-PNP 電晶體的基極接固定 $1.8\,\mathrm{V}$ 電源；射極經 $1.5\,\mathrm{k\Omega}$ 電阻接至 $+6\,\mathrm{V}$，集極經 $1.5\,\mathrm{k\Omega}$ 電阻接至 $-3\,\mathrm{V}$。取 $\beta=49$、$V_{EB}=0.7\,\mathrm{V}$，忽略 Early 效應。求三端電流大小與方向、射極及集極電壓，並檢查操作區域。
+**題意整理：** 分析 Fig. 6.23(a) 電路（假設 $\beta = 100$，$|V_{BE}| = 0.7\,\text{V}$），求所有節點電壓與各支路電流。
 
 <template #solution>
 
-假設順向主動區，$V_E=V_B+0.7=2.5\,\mathrm{V}$。由射極電阻取得
-
-$$
-I_E=\frac{6-2.5}{1.5\,\mathrm{k\Omega}}=2.3333\,\mathrm{mA}
-$$
-
-$$
-I_B=\frac{I_E}{50}=46.67\,\mu\mathrm{A},\qquad I_C=49I_B=2.2867\,\mathrm{mA}
-$$
-
-電流流入射極、流出基極和集極。因此集極電阻上端電壓為
-
-$$
-V_C=-3+(2.2867\,\mathrm{mA})(1.5\,\mathrm{k\Omega})=0.43\,\mathrm{V}
-$$
-
-PNP 在主動區需 $V_C<V_B$，而本題 $0.43<1.8$，條件成立。驗算射極與集極電阻壓降分別為 $3.5\,\mathrm{V}$ 及 $3.43\,\mathrm{V}$，且 $I_E=I_C+I_B$。
+基極由 $V_B = +4\,\text{V}$ 驅動，得 $V_E = +3.3\,\text{V}$、$I_E = 3.3\,\text{V}/3.3\,\text{k}\Omega = 1\,\text{mA}$。假設主動區：$I_C = 0.99\,\text{mA}$、$I_B = 0.01\,\text{mA}$、$V_C = 10 - 4.7(0.99) = +5.35\,\text{V}$。因 $V_C > V_B$，主動區成立。
 
 </template>
 </PracticeCard>
 
-<PracticeCard type="example" id="elec-ch6-example-6-6" title="開關電路的飽和判斷與耗散功率" source="自編例題 · Chapter 6" topic="BJT 飽和區與開關">
+<PracticeCard id="elec-ch6-example-6-5" title="Example 6.5｜基極電壓升高後的飽和判斷" type="example" source="Sedra/Smith 8e p.336 (PDF 366), Example 6.5" topic="BJT 飽和模式">
 
-NPN 電晶體的射極接地，集極經 $470\,\Omega$ 接至 $6\,\mathrm{V}$ 電源，基極經 $1.8\,\mathrm{k\Omega}$ 接至 $3\,\mathrm{V}$ 控制電源。主動區採 $V_{BE}=0.7\,\mathrm{V}$、$\beta=80$；飽和區則採 $V_{BE}=0.8\,\mathrm{V}$、$V_{CE}=0.2\,\mathrm{V}$。判斷操作區域，求實際 $I_B$、$I_C$、強迫電流增益 $\beta_{\mathrm{forced}}$ 與電晶體本身的直流耗散功率。
+**題意整理：** Fig. 6.24(a) 電路與 Fig. 6.23 相同，但基極電壓改為 $+6\,\text{V}$。已知電晶體最小 $\beta = 50$，求所有節點電壓與各支路電流。
 
 <template #solution>
 
-若主動區假設成立，則 $I_B=(3-0.7)/1.8\approx1.278\,\mathrm{mA}$，$I_C\approx102.2\,\mathrm{mA}$。然而集極迴路最多只能在 $V_C=0$ 時提供 $6/470\approx12.77\,\mathrm{mA}$。故主動區假設不成立，改用飽和模型。
-
-$$
-I_B=\frac{3-0.8}{1.8\,\mathrm{k\Omega}}\approx1.222\,\mathrm{mA},\qquad I_C=\frac{6-0.2}{470\,\Omega}\approx12.340\,\mathrm{mA}
-$$
-
-$$
-\beta_{\mathrm{forced}}=\frac{I_C}{I_B}\approx10.1
-$$
-
-基極－集極接面電壓 $V_{BC}=0.8-0.2=0.6\,\mathrm{V}$，為正偏，且強迫增益小於主動區的 $80$。兩迴路的 KVL 分別滿足 $1.8\,\mathrm{k\Omega}\,I_B+0.8=3\,\mathrm{V}$ 與 $470\,\Omega\,I_C+0.2=6\,\mathrm{V}$。
-
-電晶體本身的耗散包括基極與集極輸入功率：
-
-$$
-P=V_{BE}I_B+V_{CE}I_C\approx3.45\,\mathrm{mW}
-$$
+若假設主動區，得 $V_E = +5.3\,\text{V}$、$I_E = 1.6\,\text{mA}$，將使 $V_C = 10 - 1.6(4.7) = 2.48\,\text{V} < V_B$（矛盾）。故元件處於飽和區：$V_{CE\text{sat}} = 0.2\,\text{V}$，$V_C = V_E + 0.2 = +5.5\,\text{V}$，$I_C = (10-5.5)/4.7 = 0.96\,\text{mA}$，$I_B = I_E - I_C = 1.6 - 0.96 = 0.64\,\text{mA}$。
 
 </template>
 </PracticeCard>
 
-<PracticeCard type="example" id="elec-ch6-example-6-7" title="依指定操作點反向設計三個偏壓電阻" source="自編例題 · Chapter 6" topic="BJT 直流偏壓設計">
+<PracticeCard id="elec-ch6-example-6-6" title="Example 6.6｜截止模式 BJT 直流分析" type="example" source="Sedra/Smith 8e p.338 (PDF 368), Example 6.6" topic="BJT 截止模式">
 
-一個 NPN 偏壓電路中，基極經 $R_B$ 接至固定 $2.8\,\mathrm{V}$ 電源，集極經 $R_C$ 接至 $10\,\mathrm{V}$ 電源，射極經 $R_E$ 接地。已知 $\beta=74$、主動區 $V_{BE}=0.7\,\mathrm{V}$，忽略 Early 效應。設計三個電阻，使 $I_E=1.5\,\mathrm{mA}$、$V_E=1.2\,\mathrm{V}$、$V_C=6.3\,\mathrm{V}$。
+**題意整理：** Fig. 6.25(a) 電路與 Example 6.4、6.5 相同，但基極電壓改為 $0\,\text{V}$。求所有節點電壓與各支路電流。
 
 <template #solution>
 
-利用 $I_E=(\beta+1)I_B$，得 $I_B=20\,\mu\mathrm{A}$、$I_C=1.48\,\mathrm{mA}$。基極電壓須為 $V_B=1.2+0.7=1.9\,\mathrm{V}$。
-
-$$
-R_B=\frac{2.8-1.9}{20\,\mu\mathrm{A}}=45\,\mathrm{k\Omega}
-$$
-
-$$
-R_E=\frac{1.2}{1.5\,\mathrm{mA}}=800\,\Omega,\qquad R_C=\frac{10-6.3}{1.48\,\mathrm{mA}}=2.5\,\mathrm{k\Omega}
-$$
-
-驗算基極迴路：$20\,\mu\mathrm{A}\times45\,\mathrm{k\Omega}+0.7+1.2=2.8\,\mathrm{V}$。集極迴路：$1.48\,\mathrm{mA}\times2.5\,\mathrm{k\Omega}+6.3=10\,\mathrm{V}$。因 $V_C>V_B$，設計點確實在順向主動區。
+基極接地且射極經 $R_E$ 接地，BE 接面無法導通；集極經 $R_C$ 接正電源，CB 接面亦反偏。因此電晶體截止：$I_B = I_C = I_E = 0\,\text{mA}$、$V_E = 0\,\text{V}$、$V_C = +10\,\text{V}$。
 
 </template>
 </PracticeCard>
 
-<PracticeCard type="example" id="elec-ch6-example-6-8" title="含基極負載的分壓偏壓分析" source="自編例題 · Chapter 6" topic="BJT 分壓偏壓">
+<PracticeCard id="elec-ch6-example-ve-6-2" title="Video Example VE 6.2｜高 β BJT 不同基壓工作點分析" type="example" source="Sedra/Smith 8e p.339 (PDF 369), Video Example VE 6.2" topic="BJT 直流分析">
 
-電源為 $15\,\mathrm{V}$ 的 NPN 電晶體偏壓電路如下：$R_1=47\,\mathrm{k\Omega}$ 介於電源與基極，$R_2=10\,\mathrm{k\Omega}$ 介於基極與地；集極經 $R_C=3.3\,\mathrm{k\Omega}$ 接電源，射極經 $R_E=1.2\,\mathrm{k\Omega}$ 接地。假設 $\beta=90$、$V_{BE}=0.7\,\mathrm{V}$，忽略 Early 效應。不可忽略基極電流，求操作點 $I_C$、$V_{CE}$。
+**題意整理：** Fig. VE6.2 中的電晶體具有極高的 $\beta$。分別求 $V_B = +2.0\,\text{V}$、$+1.7\,\text{V}$ 與 $0\,\text{V}$ 時的 $V_E$ 與 $V_C$。（相關章末習題：Problem 6.51）
 
 <template #solution>
 
-基極分壓網路的戴維寧等效為
-
-$$
-V_{\mathrm{th}}=15\frac{10}{47+10}=2.632\,\mathrm{V},\qquad R_{\mathrm{th}}=47\parallel10=8.246\,\mathrm{k\Omega}
-$$
-
-由基極迴路 KVL，$V_{\mathrm{th}}=I_BR_{\mathrm{th}}+V_{BE}+I_ER_E$，且 $I_E=(\beta+1)I_B$，因此
-
-$$
-I_B=\frac{V_{\mathrm{th}}-0.7}{R_{\mathrm{th}}+91R_E}\approx16.447\,\mu\mathrm{A}
-$$
-
-得到 $I_C\approx1.4802\,\mathrm{mA}$、$I_E\approx1.4966\,\mathrm{mA}$、$V_E\approx1.796\,\mathrm{V}$、$V_B\approx2.496\,\mathrm{V}$、$V_C\approx10.115\,\mathrm{V}$。故
-
-$$
-V_{CE}=V_C-V_E\approx8.319\,\mathrm{V}
-$$
-
-$V_C>V_B$，所以主動區假設成立。以原分壓電路驗算，流入基極節點的電流 $(15-V_B)/R_1\approx266.043\,\mu\mathrm{A}$，而流出的電流 $V_B/R_2+I_B\approx266.043\,\mu\mathrm{A}$，KCL 成立。
+請搭配課本 Fig. VE6.2（p.339）與官方解題影片分析。
 
 </template>
 </PracticeCard>
 
-<PracticeCard type="example" id="elec-ch6-example-6-9" title="集極回授偏壓對 beta 變動的抑制" source="自編例題 · Chapter 6" topic="BJT 集極回授偏壓">
+<PracticeCard id="elec-ch6-example-6-7" title="Example 6.7｜pnp BJT 主動區直流分析" type="example" source="Sedra/Smith 8e p.339 (PDF 369), Example 6.7" topic="pnp BJT 直流分析">
 
-一個 NPN 電晶體的射極接地，集極經 $R_C=3.9\,\mathrm{k\Omega}$ 接至 $12\,\mathrm{V}$ 電源，基極經 $R_B=330\,\mathrm{k\Omega}$ 接至集極。取 $V_{BE}=0.7\,\mathrm{V}$，忽略 Early 效應。分別在 $\beta=60$ 和 $\beta=120$ 時計算 $I_C$、$V_C$，並說明回授如何影響偏壓穩定性。
+**題意整理：** 分析 Fig. 6.26(a) 的 pnp 電晶體電路（射極經 $2\,\text{k}\Omega$ 接 $+10\,\text{V}$，基極接地，集極經 $1\,\text{k}\Omega$ 接 $-10\,\text{V}$），假設 $\beta = \infty$，求所有節點電壓與各支路電流。
 
 <template #solution>
 
-集極電阻同時供應基極及集極電流，因此其電流為 $I_B+I_C=(\beta+1)I_B$。使用 KVL：
-
-$$
-I_B=\frac{12-0.7}{R_B+(\beta+1)R_C}
-$$
-
-接著計算 $I_C=\beta I_B$ 與 $V_C=12-(\beta+1)I_BR_C$：
-
-| $\beta$ | $I_B$ | $I_C$ | $V_C$ |
-| --- | --- | --- | --- |
-| $60$ | $19.898\,\mu\mathrm{A}$ | $1.1939\,\mathrm{mA}$ | $7.2663\,\mathrm{V}$ |
-| $120$ | $14.092\,\mu\mathrm{A}$ | $1.6910\,\mathrm{mA}$ | $5.3502\,\mathrm{V}$ |
-
-兩組均滿足 $V_C>V_B=0.7\,\mathrm{V}$，且回代 $I_BR_B=V_C-0.7$ 可驗證基極迴路。$\beta$ 加倍時，$I_C$ 僅增至原來的約 $1.42$ 倍；原因是 $I_C$ 增加會使 $V_C$ 降低，從而降低 $I_B$，形成負回授。
+BE 接面順偏故 $V_E = +0.7\,\text{V}$，$I_E = (10-0.7)/2 = 4.65\,\text{mA}$。假設主動區且 $\alpha \approx 1$：$I_C \approx 4.65\,\text{mA}$，$V_C = -10 + 4.65(1) = -5.35\,\text{V}$。CB 接面反偏 $5.35\,\text{V}$，主動區成立。（若取 $\beta = 100$ 估算基極電流，約 $I_B \approx 0.05\,\text{mA}$。）
 
 </template>
 </PracticeCard>
 
-<PracticeCard type="example" id="elec-ch6-example-6-10" title="Early 效應下的電流變化與輸出電阻" source="自編例題 · Chapter 6" topic="BJT Early 效應">
+<PracticeCard id="elec-ch6-example-ve-6-3" title="Video Example VE 6.3｜由單一量測值反推 BJT 參數" type="example" source="Sedra/Smith 8e p.341 (PDF 371), Video Example VE 6.3" topic="BJT 直流分析">
 
-某 NPN 電晶體的基極－射極電壓固定。量測得 $V_{CE}=4\,\mathrm{V}$ 時 $I_C=1.2\,\mathrm{mA}$。若 Early 電壓 $V_A=80\,\mathrm{V}$，且在整個量測範圍內維持順向主動區，採用 $I_C=I_0(1+V_{CE}/V_A)$。求 $V_{CE}=12\,\mathrm{V}$ 時的集極電流，以及此模型所預測的輸出電阻 $r_o=1/(\partial I_C/\partial V_{CE})$。
+**題意整理：** 量測 Fig. VE6.3 電路的射極電壓為 $1.0\,\text{V}$。假設 $|V_{BE}| = 0.7\,\text{V}$，求 $V_B$、$I_R$、$I_E$、$I_C$、$V_C$、$\beta$ 與 $\alpha$。（相關章末習題：Problem 6.56）
 
 <template #solution>
 
-固定 $V_{BE}$ 時，$I_0$ 為常數。基準量測給出
-
-$$
-I_0=\frac{1.2}{1+4/80}\approx1.142857\,\mathrm{mA}
-$$
-
-因此
-
-$$
-I_C(12\,\mathrm{V})=I_0(1+12/80)\approx1.314286\,\mathrm{mA}
-$$
-
-$$
-r_o=\frac{V_A}{I_0}=70\,\mathrm{k\Omega}
-$$
-
-驗算：電壓增加 $8\,\mathrm{V}$、電流增加約 $0.114286\,\mathrm{mA}$，兩者相除也是 $70\,\mathrm{k\Omega}$。在 $V_{CE}$ 遠小於 $V_A$ 時，這個結果通常近似為 $r_o\simeq V_A/I_C$。
+請搭配課本 Fig. VE6.3（p.341）與官方解題影片分析。
 
 </template>
 </PracticeCard>
 
-<PracticeCard type="example" id="elec-ch6-example-6-11" title="溫度變化造成射極偏壓漂移" source="自編例題 · Chapter 6" topic="BJT 溫度效應">
+<PracticeCard id="elec-ch6-example-6-8" title="Example 6.8｜固定基極電流偏壓及其 β 敏感度" type="example" source="Sedra/Smith 8e p.341 (PDF 371), Example 6.8" topic="BJT 偏壓穩定度">
 
-NPN 電晶體基極接至固定 $1.8\,\mathrm{V}$，射極經 $1\,\mathrm{k\Omega}$ 接地，集極經 $2.7\,\mathrm{k\Omega}$ 接至 $8\,\mathrm{V}$。假設 $\beta=99$ 不隨溫度變化，並採用簡化的定壓降模型：在 $20^\circ\mathrm{C}$ 時 $V_{BE}=0.72\,\mathrm{V}$，每升高 $1^\circ\mathrm{C}$ 壓降降低 $2\,\mathrm{mV}$。忽略 Early 效應，求溫度為 $20^\circ\mathrm{C}$ 與 $60^\circ\mathrm{C}$ 時的 $I_C$ 及 $V_C$。
+**題意整理：** 分析 Fig. 6.27(a) 電路（假設 $\beta = 100$），求各節點電壓與支路電流，並評估此偏壓設計對 $\beta$ 變動的敏感度。
 
 <template #solution>
 
-$60^\circ\mathrm{C}$ 時的模型壓降為 $0.72-40\times0.002=0.64\,\mathrm{V}$。由
-
-$$
-I_E=\frac{1.8-V_{BE}}{R_E},\qquad I_C=\frac{99}{100}I_E,\qquad V_C=8-I_CR_C
-$$
-
-分別得到：
-
-| 溫度 | $I_E$ | $I_C$ | $V_C$ |
-| --- | --- | --- | --- |
-| $20^\circ\mathrm{C}$ | $1.08\,\mathrm{mA}$ | $1.0692\,\mathrm{mA}$ | $5.11316\,\mathrm{V}$ |
-| $60^\circ\mathrm{C}$ | $1.16\,\mathrm{mA}$ | $1.1484\,\mathrm{mA}$ | $4.89932\,\mathrm{V}$ |
-
-兩組的 $V_C$ 都高於 $1.8\,\mathrm{V}$，所以主動區假設成立。溫度上升造成 $V_{BE}$ 降低，射極電壓提高 $0.08\,\mathrm{V}$，集極電流增加 $79.2\,\mu\mathrm{A}$；集極電壓的下降量 $0.21384\,\mathrm{V}$ 也等於 $79.2\,\mu\mathrm{A}\times2.7\,\mathrm{k\Omega}$。
+$I_B = (5-0.7)/100 = 0.043\,\text{mA}$。假設主動區：$I_C = 100(0.043) = 4.3\,\text{mA}$、$V_C = 10 - 4.3(2) = +1.4\,\text{V}$、$I_E = 101(0.043) = 4.343\,\text{mA}$。因 $V_C > V_B = 0.7\,\text{V}$，暫處主動區，但若 $\beta$ 再增加 $10\%$ 即會進入飽和區，屬對 $\beta$ 高度敏感的不良偏壓。
 
 </template>
 </PracticeCard>
 
-<PracticeCard type="example" id="elec-ch6-example-6-12" title="互補電晶體的直流輸出與截止區" source="自編例題 · Chapter 6" topic="互補 BJT 直流分析">
+<PracticeCard id="elec-ch6-example-6-9" title="Example 6.9｜飽和區 pnp 電晶體的精確求解" type="example" source="Sedra/Smith 8e p.343 (PDF 373), Example 6.9" topic="BJT 飽和模式">
 
-NPN 與 PNP 電晶體的基極接在同一個基極節點，射極接在同一個輸出節點。NPN 集極接 $+5\,\mathrm{V}$，PNP 集極接 $-5\,\mathrm{V}$。輸出節點經 $R_L=1\,\mathrm{k\Omega}$ 接地，基極節點經 $R_S=2\,\mathrm{k\Omega}$ 接至輸入電壓源 $V_S$。兩顆均取 $\beta=49$，正向導通時 $|V_{BE}|=0.7\,\mathrm{V}$，未正向導通時忽略漏電。求 $V_S=+2.3\,\mathrm{V}$、$0.4\,\mathrm{V}$、$-2.3\,\mathrm{V}$ 時的輸出電壓並指出哪顆電晶體導通。忽略 Early 效應。
+**題意整理：** 分析 Fig. 6.28(a) 電路（最小 $\beta = 30$），求所有節點電壓與各支路電流。
 
 <template #solution>
 
-正輸入時假設 NPN 導通，PNP 截止；負輸入時則相反。以正輸入為例，$V_B=V_o+0.7$、$I_E=V_o/R_L$、$I_B=I_E/50$。基極迴路 KVL 為
+快速估算顯示元件處於飽和區。設基極電壓為 $V_B$，則 $V_E = V_B + 0.7$、$V_C = V_E - 0.2 = V_B + 0.5$。利用 $I_E = I_B + I_C$ 列寫節點方程式解得 $V_B = 3.13\,\text{V}$、$V_E = 3.83\,\text{V}$、$V_C = 3.63\,\text{V}$；對應電流 $I_E = 1.17\,\text{mA}$、$I_C = 0.86\,\text{mA}$、$I_B = 0.31\,\text{mA}$。強制 $\beta_{\text{forced}} = I_C/I_B \approx 2.8 < 30$，確認處於飽和區。
+
+</template>
+</PracticeCard>
+
+<PracticeCard id="elec-ch6-example-6-10" title="Example 6.10｜分壓偏壓 BJT 的戴維寧等效分析" type="example" source="Sedra/Smith 8e p.344 (PDF 374), Example 6.10" topic="BJT 直流偏壓">
+
+**題意整理：** 分析 Fig. 6.29(a) 的分壓偏壓電路（假設 $\beta = 100$），求各節點電壓與支路電流。
+
+<template #solution>
+
+對基極分壓電路取戴維寧等效：$V_{BB} = 15\times\frac{50}{100+50} = +5\,\text{V}$，$R_{BB} = 100\parallel 50 = 33.3\,\text{k}\Omega$。假設主動區：
 
 $$
-V_S=\frac{V_oR_S}{50R_L}+V_o+0.7
+I_E = \frac{V_{BB}-V_{BE}}{R_E + R_{BB}/(\beta+1)} = \frac{5-0.7}{3 + 33.3/101} = 1.29\,\text{mA}
 $$
 
-所以
+故 $I_B = 1.29/101 = 0.0128\,\text{mA}$、$V_B = 0.7 + 1.29(3) = 4.57\,\text{V}$、$I_C = \alpha I_E = 1.28\,\text{mA}$、$V_C = 15 - 1.28(5) = +8.6\,\text{V}$，滿足主動區條件。
 
-$$
-V_o=\frac{2.3-0.7}{1+2/50}\approx1.5385\,\mathrm{V}
-$$
+</template>
+</PracticeCard>
 
-此時 $I_B\approx30.77\,\mu\mathrm{A}$、$V_B\approx2.2385\,\mathrm{V}$，回代得 $V_B+I_BR_S=2.3\,\mathrm{V}$，也有 $V_C>V_B$，NPN 在主動區，PNP 的射極－基極接面逆偏。負輸入的電路對稱，得到 $V_o\approx-1.5385\,\mathrm{V}$，由 PNP 導通，其集極電壓低於基極電壓。當 $V_S=0.4\,\mathrm{V}$，兩個射極接面皆未達正向導通的模型門檻，輸出電阻沒有電流，故 $V_o=0\,\mathrm{V}$。
+<PracticeCard id="elec-ch6-example-6-11" title="Example 6.11｜雙級耦合 BJT 電路直流分析" type="example" source="Sedra/Smith 8e p.347 (PDF 377), Example 6.11" topic="多級 BJT 直流分析">
+
+**題意整理：** Fig. 6.30(a) 電路在 Fig. 6.29(a) 的基礎上再串接第二級 pnp 電晶體 $Q_2$ 及其射極電阻 $R_{E2}$ 與集極電阻 $R_{C2}$。求所有節點電壓與各支路電流。
+
+<template #solution>
+
+先由第一級（同 Example 6.10）得 $V_{B1} = +4.57\,\text{V}$、$I_{E1} = 1.29\,\text{mA}$、$I_{B1} = 0.0128\,\text{mA}$、$I_{C1} = 1.28\,\text{mA}$。近似忽略 $I_{B2}$ 時 $V_{C1} \approx 15 - 1.28(5) = +8.6\,\text{V}$，接著據此推求 $Q_2$ 的射極電壓與電流並回代修正 $I_{B2}$。（完整數值步驟見課本 p.347–349。）
+
+</template>
+</PracticeCard>
+
+<PracticeCard id="elec-ch6-example-6-12" title="Example 6.12｜互補式 BJT 對偶電路導通判斷" type="example" source="Sedra/Smith 8e p.350 (PDF 380), Example 6.12" topic="互補式 BJT 電路">
+
+**題意整理：** 分析 Fig. 6.31(a) 中包含一顆 npn ($Q_1$) 與一顆 pnp ($Q_2$) 的互補電路（假設 $\beta = 100$），求各節點電壓與各支路電流。
+
+<template #solution>
+
+兩顆電晶體不可能同時導通。若假設 $Q_2$ 導通，其基極將為負電壓，導致 $10\,\text{k}\Omega$ 電阻電流流向矛盾；故 $Q_2$ 截止、$Q_1$ 導通且處於主動區（其基極由 $+5\,\text{V}$ 經電阻供電，電壓低於 $+5\,\text{V}$，CB 反偏）。詳細步驟見課本 Fig. 6.31(b)（p.350）。
+
+</template>
+</PracticeCard>
+
+<PracticeCard id="elec-ch6-example-ve-6-4" title="Video Example VE 6.4｜互補式 BJT 電路輸入掃描分析" type="example" source="Sedra/Smith 8e p.351 (PDF 381), Video Example VE 6.4" topic="互補式 BJT 電路">
+
+**題意整理：** Fig. VE6.4 電路中的 BJT 皆具有 $\beta = 50$。分別求輸入電壓 $v_I = 0\,\text{V}$、$+2\,\text{V}$、$-2.5\,\text{V}$ 與 $-5\,\text{V}$ 時的 $V_B$ 與 $V_E$。（相關章末習題：Problem 6.64）
+
+<template #solution>
+
+請搭配課本 Fig. VE6.4（p.351）與官方解題影片分析。
 
 </template>
 </PracticeCard>

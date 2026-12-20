@@ -1,172 +1,392 @@
 chapter	id	title	type	topic	source	repo_path
-5	elec-ch5-example-5-1	由製程參數計算飽和電流	example	MOSFET 製程參數	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-example-5-2	判斷 NMOS 三種工作區域	example	MOSFET 操作區域	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-example-5-3	MOSFET 作為可變電阻	example	MOSFET 三極區	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-example-5-4	PMOS 電壓極性與工作區域	example	PMOS 操作區域	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-example-5-5	通道長度調變與有限輸出電阻	example	通道長度調變	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-example-5-6	基體效應改變臨界電壓	example	基體效應	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-example-5-7	以目標汲極電壓設計電阻	example	MOSFET 直流偏壓	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-example-5-8	閘汲短接 NMOS 的直流工作點	example	二極體接法 MOSFET	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-example-5-9	分壓偏壓與源極電阻的自洽解	example	MOSFET 直流偏壓	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-example-5-10	高側 PMOS 偏壓及電阻上限	example	PMOS 直流偏壓	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-example-5-11	CMOS 反相器切換電壓	example	CMOS 反相器	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-example-5-12	空乏型 NMOS 的零閘壓導通	example	空乏型 MOSFET	自編例題 · Chapter 5	docs/electronics/practice-source/0024-chapter5-examples.md
-5	elec-ch5-exercise-5-1	判別 NMOS 的三種操作區	exercise	MOSFET 操作區域	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-2	閘極氧化層電容的估算	exercise	MOSFET 元件結構	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-3	估算反轉通道的電子數目	exercise	MOSFET 元件結構	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-4	由遷移率與氧化層計算製程參數	exercise	MOSFET 製程參數	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-5	由目標電流反求閘極電壓	exercise	MOSFET 飽和區	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-6	三極區的非線性汲極電流	exercise	MOSFET 三極區	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-7	通道電阻隨閘極偏壓而變化	exercise	MOSFET 三極區	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-8	飽和區相同電流的尺寸縮放	exercise	MOSFET 飽和區	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-9	以正值電壓判斷 PMOS 的操作區	exercise	PMOS 電流電壓特性	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-10	通道長度調變造成的電流增加	exercise	MOSFET 通道長度調變	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-11	由飽和區曲線斜率求輸出電阻	exercise	MOSFET 有限輸出電阻	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-12	基體效應所造成的臨界電壓偏移	exercise	MOSFET 基體效應	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-13	次臨界區漏電流比值	exercise	MOSFET 次臨界導通	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-14	二極體接法 NMOS 的直流電壓	exercise	MOSFET 直流分析	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-15	帶汲極電阻的 NMOS 偏壓驗證	exercise	MOSFET 直流偏壓	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-16	源極電阻所形成的自我偏壓	exercise	MOSFET 直流偏壓	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-17	三極區電流與電阻負載聯立	exercise	MOSFET 直流分析	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-18	PMOS 的高側電阻偏壓	exercise	PMOS 直流偏壓	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-19	CMOS 反相器的直流耗電	exercise	CMOS 直流分析	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-exercise-5-20	溫度改變對飽和電流的綜合影響	exercise	MOSFET 溫度效應	自編練習 · Chapter 5	docs/electronics/practice-source/0025-chapter5-exercises.md
-5	elec-ch5-problem-5-1	由製程參數推算導通電流	homework	MOSFET 製程與結構	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-2	從兩次量測辨識 MOSFET 參數	homework	MOSFET 參數萃取	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-3	製作 MOSFET 工作區域表	homework	工作區域判斷	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-4	靜態電阻與微分電阻的差異	homework	三極區電流電壓特性	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-5	低阻 MOS 開關的尺寸決定	homework	MOSFET 尺寸設計	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-6	PMOS 偏壓極性與工作區域	homework	PMOS 電流電壓特性	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-7	通道長度調變參數的量測	homework	通道長度調變	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-8	通道幾何尺寸與固定電流的權衡	homework	MOSFET 物理尺寸	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-9	固定閘極偏壓的電阻負載	homework	NMOS 直流偏壓	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-10	負載限制使 NMOS 進入三極區	homework	NMOS 直流工作區域	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-11	源極電阻的自動偏壓調節	homework	源極退化偏壓	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-12	分壓偏壓電路設計	homework	NMOS 偏壓電路設計	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-13	閘汲短接負載的非線性工作點	homework	二極體接法 MOSFET	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-14	共同閘極偏壓的電流複製	homework	MOS 電流鏡直流基礎	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-15	PMOS 高側電阻負載的工作點	homework	PMOS 直流分析	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-16	PMOS 源極電阻偏壓	homework	PMOS 源極退化偏壓	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-17	串聯 NMOS 的電流與節點電壓	homework	串聯 MOSFET 直流分析	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-18	並聯 NMOS 的混合工作區域	homework	並聯 MOSFET 直流分析	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-19	CMOS 反相器的轉換點與尺寸比	homework	CMOS 直流平衡	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-20	CMOS 高電位輸出的負載效應	homework	CMOS 輸出負載	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-21	理想等電場比例微縮	homework	MOSFET 技術微縮	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-22	基體偏壓引起的臨界電壓變化	homework	體效應	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-23	溫度對直流偏壓的影響	homework	MOSFET 溫度效應	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-5	elec-ch5-problem-5-24	空乏型 NMOS 的負閘極偏壓	homework	空乏型 MOSFET	自編習題 · Chapter 5	docs/electronics/practice-source/0026-chapter5-problems.md
-6	elec-ch6-example-6-1	從射極與集極電流推算電流增益	example	BJT 電流關係	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-example-6-2	由量測電流建立指數模型	example	BJT 指數電流特性	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-example-6-3	以兩個接面判斷 BJT 操作區域	example	BJT 接面偏壓與操作區域	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-example-6-4	固定基極偏壓的直流操作點	example	NPN 主動區直流分析	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-example-6-5	雙電源 PNP 電晶體的偏壓分析	example	PNP 主動區直流分析	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-example-6-6	開關電路的飽和判斷與耗散功率	example	BJT 飽和區與開關	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-example-6-7	依指定操作點反向設計三個偏壓電阻	example	BJT 直流偏壓設計	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-example-6-8	含基極負載的分壓偏壓分析	example	BJT 分壓偏壓	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-example-6-9	集極回授偏壓對 beta 變動的抑制	example	BJT 集極回授偏壓	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-example-6-10	Early 效應下的電流變化與輸出電阻	example	BJT Early 效應	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-example-6-11	溫度變化造成射極偏壓漂移	example	BJT 溫度效應	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-example-6-12	互補電晶體的直流輸出與截止區	example	互補 BJT 直流分析	自編例題 · Chapter 6	docs/electronics/practice-source/0027-chapter6-examples.md
-6	elec-ch6-exercise-6-1	由端點電位辨識 NPN 主動區	exercise	BJT 工作區域	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-2	由射極與基極電流求增益	exercise	BJT 電流增益	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-3	由集極電流與 beta 反推端點電流	exercise	BJT 電流增益	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-4	PNP 的電壓極性與電流方向	exercise	BJT 工作區域	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-5	電流增幅與基射電壓增量	exercise	BJT 指數特性	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-6	由指數模型反求尺度電流	exercise	BJT 指數特性	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-7	尺度電流不同的電晶體	exercise	BJT 指數特性	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-8	集射電壓改變時的 Early 效應	exercise	Early 效應	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-9	由 Early 電壓估算輸出電阻	exercise	Early 效應	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-10	截止時的集極電位	exercise	BJT 截止區	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-11	固定基極電流的 NPN 偏壓	exercise	BJT 直流偏壓	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-12	依指定集極電位選擇集極電阻	exercise	BJT 偏壓設計	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-13	檢查 NPN 開關是否飽和	exercise	BJT 飽和區	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-14	依強迫 beta 設計基極電阻	exercise	BJT 開關設計	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-15	固定基極電位與射極電阻	exercise	BJT 直流偏壓	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-16	PNP 的射極電阻偏壓	exercise	BJT 直流偏壓	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-17	分壓式偏壓與戴維寧等效	exercise	BJT 直流偏壓	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-18	BJT 的總直流耗散功率	exercise	BJT 功率	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-19	固定集極電流下的溫度漂移	exercise	BJT 溫度效應	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-exercise-6-20	集射電壓規格與崩潰風險	exercise	BJT 崩潰特性	自編練習 · Chapter 6	docs/electronics/practice-source/0028-chapter6-exercises.md
-6	elec-ch6-problem-6-1	由實測端電流推算 BJT 的參數	homework	BJT 電流增益與指數特性	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-2	不同射極面積的雙電晶體分流	homework	BJT 指數模型與尺度電流	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-3	溫度變化對定電壓偏壓的影響	homework	BJT 溫度效應與偏壓	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-4	從輸出特性估計 Early 電壓	homework	Early 效應與輸出電阻	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-5	考慮 Early 效應的直流負載線	homework	Early 效應與直流工作點	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-6	基極電流與增益變動造成的飽和	homework	BJT 主動區與飽和區	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-7	固定基極偏壓與電晶體功率	homework	NPN 直流偏壓與功率	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-8	飽和開關的強迫增益與功率	homework	BJT 飽和開關	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-9	三組輸入電壓的操作區判別	homework	BJT 截止、主動與飽和	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-10	單一電源偏壓與射極電阻	homework	NPN 射極退化直流分析	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-11	射極電阻抑制增益變動	homework	BJT 偏壓穩定性	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-12	考慮基極負載的分壓偏壓	homework	BJT 分壓偏壓	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-13	分壓偏壓電阻的反向設計	homework	BJT 偏壓電路設計	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-14	集極回授偏壓的正確支路電流	homework	BJT 集極回授偏壓	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-15	正負電源下的 PNP 偏壓	homework	PNP 直流電路分析	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-16	PNP 高側開關基極電阻設計	homework	PNP 飽和開關設計	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-17	有限基極電流下的 PNP 電壓分析	homework	PNP 射極偏壓	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-18	達靈頓射極跟隨器的直流工作點	homework	雙 BJT 電路與電流放大	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-19	電流鏡的基極電流誤差	homework	BJT 電流鏡直流分析	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-20	比例電流鏡的負載電阻限制	homework	BJT 面積比例與主動區限制	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-21	並聯電晶體與射極電流均衡	homework	BJT 元件差異與射極電阻	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-22	以射極跟隨器驅動第二級 BJT	homework	多級 BJT 直流分析	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-23	LED 低側開關的電流與驅動電阻	homework	NPN 飽和開關設計	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-6	elec-ch6-problem-6-24	外接負載對集極回授偏壓的影響	homework	BJT 集極回授與負載效應	自編習題 · Chapter 6	docs/electronics/practice-source/0029-chapter6-problems.md
-7	elec-ch7-example-7-1	NMOS 電壓轉移特性與線性區斜率增益	example	放大器基本原理與 VTC	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-example-7-2	MOSFET 小訊號參數與線性條件驗證	example	MOSFET 小訊號模型	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-example-7-3	BJT 混合 pi 模型與 T 模型參數換算	example	BJT 小訊號模型	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-example-7-4	共源極放大器的阻抗、開路與整體增益	example	共源極放大器 (CS)	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-example-7-5	含源極退化電阻的共源極放大器分析	example	源極退化 CS 放大器	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-example-7-6	共射極放大器含內阻與負載的小訊號分析	example	共射極放大器 (CE)	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-example-7-7	含射極退化電阻的共射極放大器	example	射極退化 CE 放大器	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-example-7-8	共閘極與共基極放大器作為電流緩衝器	example	共閘極與共基極放大器	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-example-7-9	共汲極源極跟隨器的增益與輸出電阻	example	源極跟隨器 (CD)	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-example-7-10	射極跟隨器的雙向阻抗轉換	example	射極跟隨器 (CC)	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-example-7-11	離散式分壓偏壓 CE 放大器的直流與交流分析	example	離散式電晶體放大器	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-example-7-12	兩級電容耦合 CS-SF 放大器的級聯分析	example	多級放大器分析	自編例題 · Chapter 7	docs/electronics/practice-source/0030-chapter7-examples.md
-7	elec-ch7-exercise-7-1	由過驅動電壓與汲極電流計算 MOSFET 轉導	exercise	MOSFET 轉導 gm	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-2	以尺寸參數計算 MOSFET 轉導與本質增益	exercise	MOSFET 小訊號參數	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-3	檢驗 MOSFET 小訊號線性近似條件	exercise	MOSFET 小訊號條件	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-4	BJT 小訊號參數 gm、rpi 與 re 計算	exercise	BJT 小訊號參數	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-5	考量 Early 效應的 BJT 輸出電阻與本質增益	exercise	BJT 輸出電阻與本質增益	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-6	檢驗 BJT 小訊號線性條件與輸出上限	exercise	BJT 小訊號條件	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-7	基本共源極放大器的開路與帶載增益	exercise	共源極放大器 (CS)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-8	含通道長度調變的 CS 放大器輸出電阻與增益	exercise	共源極放大器 (CS)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-9	源極退化電阻對 CS 增益與線性輸入範圍的影響	exercise	源極退化 CS 放大器	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-10	基本共射極放大器的輸入電阻與整體增益	exercise	共射極放大器 (CE)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-11	射極退化電阻提升 CE 輸入電阻與降低增益	exercise	射極退化 CE 放大器	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-12	共閘極放大器的輸入電阻與電壓增益	exercise	共閘極放大器 (CG)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-13	共基極放大器的輸入電阻與電流增益	exercise	共基極放大器 (CB)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-14	源極跟隨器的電壓增益與輸出電阻	exercise	源極跟隨器 (CD)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-15	射極跟隨器的輸入電阻、增益與輸出電阻	exercise	射極跟隨器 (CC)	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-16	基本單級放大器組態的阻抗與反相特性比較	exercise	單級放大器組態比較	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-17	耦合電容與旁路電容在直流與交流分析中的角色	exercise	離散式放大器電容等效	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-18	直流負載線與交流負載線的斜率差異	exercise	直流與交流負載線	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-19	射極部分旁路電阻對交流增益的控制	exercise	部分旁路射極退化	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-exercise-7-20	由工作點估算 CE 放大器的最大不失真輸出擺幅	exercise	最大訊號擺幅	自編練習 · Chapter 7	docs/electronics/practice-source/0031-chapter7-exercises.md
-7	elec-ch7-problem-7-1	NMOS 放大器 VTC 關鍵轉折點與線性區斜率	homework	放大器基本原理與 VTC	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-2	固定電流下過驅動電壓對轉導與尺寸的取捨	homework	MOSFET 轉導設計取捨	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-3	MOSFET 小訊號波形與二階失真比例估算	homework	MOSFET 小訊號與失真	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-4	固定集極電流下 beta 變動對小訊號參數的影響	homework	BJT 小訊號模型	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-5	同偏壓電流下 MOSFET 與 BJT 放大能力比較	homework	MOSFET 與 BJT 小訊號比較	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-6	電容耦合分壓偏壓共源極放大器完整分析	homework	離散式 CS 放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-7	源極旁路與未旁路 CS 放大器的增益與線性範圍比較	homework	源極退化 CS 放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-8	汲極回授偏壓 CS 放大器的輸入電阻與增益	homework	汲極回授偏壓 CS	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-9	含有限 ro 的共閘極放大器精確分析	homework	共閘極放大器 (CG)	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-10	源極跟隨器驅動低阻負載的增益與輸出電阻	homework	源極跟隨器 (CD)	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-11	PMOS 共源極放大器的直流偏壓與小訊號分析	homework	PMOS 共源極放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-12	離散式分壓偏壓 CE 放大器含 ro 完整分析	homework	離散式 CE 放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-13	含部分旁路射極電阻的 CE 放大器完整分析	homework	部分旁路 CE 放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-14	集極回授偏壓 CE 放大器的交流輸入電阻與增益	homework	集極回授偏壓 CE	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-15	考量 ro 時帶射極退化 CE 放大器的輸出電阻	homework	射極退化輸出電阻	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-16	共基極放大器搭配低內阻訊號源的阻抗匹配	homework	共基極放大器 (CB)	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-17	射極跟隨器含偏壓電阻與 ro 的完整緩衝分析	homework	射極跟隨器 (CC)	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-18	雙電源 PNP 共射極放大器的直流與小訊號分析	homework	PNP 共射極放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-19	單級 CE 放大器的正負擺幅與截波輸入限制	homework	最大訊號擺幅	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-20	射極跟隨器驅動低阻負載的負半週截止限制	homework	射極跟隨器擺幅限制	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-21	兩級直接耦合 CS-CE 放大器的直流與級聯增益	homework	多級直接耦合放大器	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-22	CE-EF 兩級放大器改善低阻負載衰減	homework	多級放大器與緩衝級	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-23	達靈頓射極跟隨器的小訊號輸入電阻與增益	homework	達靈頓放大器小訊號分析	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
-7	elec-ch7-problem-7-24	極大化 CE 放大器對稱輸出擺幅的工作點設計	homework	放大器工作點與擺幅設計	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+5	elec-ch5-example-5-1	Example 5.1｜製程參數、飽和電流與可變電阻操作	example	MOSFET 製程參數與操作區	Sedra/Smith 8e p.257 (PDF 287), Example 5.1	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-2	Example 5.2｜飽和邊界與三極區工作點	example	MOSFET 操作區域	Sedra/Smith 8e p.265 (PDF 295), Example 5.2	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-ve-5-1	Video Example VE 5.1｜PMOS 三種工作區切換邊界	example	PMOS 操作區域	Sedra/Smith 8e p.272 (PDF 302), Video Example VE 5.1	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-3	Example 5.3｜NMOS 直流偏壓電阻設計	example	MOSFET 直流偏壓	Sedra/Smith 8e p.273 (PDF 303), Example 5.3	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-ve-5-2	Video Example VE 5.2｜NMOS 雙電源偏壓設計	example	MOSFET 直流偏壓	Sedra/Smith 8e p.274 (PDF 304), Video Example VE 5.2	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-4	Example 5.4｜二極體接法 MOSFET 的 i-v 關係	example	二極體接法 MOSFET	Sedra/Smith 8e p.275 (PDF 305), Example 5.4	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-ve-5-3	Video Example VE 5.3｜雙電晶體 NMOS 直流電路設計	example	MOSFET 直流偏壓	Sedra/Smith 8e p.276 (PDF 306), Video Example VE 5.3	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-5	Example 5.5｜三極區偏壓與等效汲源電阻	example	MOSFET 三極區	Sedra/Smith 8e p.277 (PDF 307), Example 5.5	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-6	Example 5.6｜分壓偏壓 NMOS 直流分析	example	MOSFET 直流偏壓	Sedra/Smith 8e p.278 (PDF 308), Example 5.6	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-7	Example 5.7｜PMOS 分壓偏壓設計與電阻上限	example	PMOS 直流偏壓	Sedra/Smith 8e p.280 (PDF 310), Example 5.7	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-5-8	Example 5.8｜互補式 MOS 對稱電路工作點	example	CMOS 直流分析	Sedra/Smith 8e p.281 (PDF 311), Example 5.8	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-example-ve-5-4	Video Example VE 5.4｜多組 MOSFET 直流電路求解	example	MOSFET 直流偏壓	Sedra/Smith 8e p.283 (PDF 313), Video Example VE 5.4	docs/electronics/practice-source/0024-chapter5-examples.md
+5	elec-ch5-exercise-5-1	Exercise 5.1｜製程轉導參數與線性通道電阻	exercise	MOSFET 製程參數	Sedra/Smith 8e p.253 (PDF 283), Exercise 5.1	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-2	Exercise 5.2｜65-nm 製程參數與飽和操作點	exercise	MOSFET 製程參數	Sedra/Smith 8e p.258 (PDF 288), Exercise 5.2	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-d5-3	Exercise D5.3｜元件尺寸與電壓縮放對飽和電流的影響	exercise	MOSFET 操作區域	Sedra/Smith 8e p.258 (PDF 288), Exercise D5.3	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-4	Exercise 5.4｜飽和區邊界條件比例變化	exercise	MOSFET 操作區域	Sedra/Smith 8e p.266 (PDF 296), Exercise 5.4	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-5	Exercise 5.5｜三極區與飽和區電流比較	exercise	MOSFET 三極區	Sedra/Smith 8e p.267 (PDF 297), Exercise 5.5	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-6	Exercise 5.6｜通道長度調變與輸出電阻	exercise	通道長度調變	Sedra/Smith 8e p.269 (PDF 299), Exercise 5.6	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-7	Exercise 5.7｜PMOS 工作模式範圍與輸出電阻	exercise	PMOS 操作區域	Sedra/Smith 8e p.272 (PDF 302), Exercise 5.7	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-d5-9	Exercise D5.9｜單電晶體直流偏壓電阻設計	exercise	MOSFET 直流偏壓	Sedra/Smith 8e p.276 (PDF 306), Exercise D5.9	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-d5-10	Exercise D5.10｜雙電晶體飽和邊界電阻設計	exercise	MOSFET 直流偏壓	Sedra/Smith 8e p.277 (PDF 307), Exercise D5.10	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-12	Exercise 5.12｜分壓偏壓電路汲極電阻上限	exercise	MOSFET 直流偏壓	Sedra/Smith 8e p.280 (PDF 310), Exercise 5.12	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-d5-13	Exercise D5.13｜分壓偏壓電路重新設計	exercise	MOSFET 直流偏壓	Sedra/Smith 8e p.280 (PDF 310), Exercise D5.13	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-15	Exercise 5.15｜互補式 MOS 對稱電路工作點分析	exercise	CMOS 直流分析	Sedra/Smith 8e p.284 (PDF 314), Exercise 5.15	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-exercise-5-17	Exercise 5.17｜空乏型 NMOS 飽和區最小汲源電壓	exercise	空乏型 MOSFET	Sedra/Smith 8e p.292 (PDF 322), Exercise 5.17	docs/electronics/practice-source/0025-chapter5-exercises.md
+5	elec-ch5-problem-5-1	Problem 5.1｜MOS 氧化層電容與面積計算	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.293 (PDF 323), Problem 5.1	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-2	Problem 5.2｜通道總電荷計算	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.293 (PDF 323), Problem 5.2	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-3	Problem 5.3｜轉導參數因次分析	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.293 (PDF 323), Problem 5.3	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-4	Problem 5.4｜尺寸與製程微縮對導通電阻之影響	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.293 (PDF 323), Problem 5.4	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-5	Problem 5.5｜可變電阻應用之 NMOS 設計	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.293 (PDF 323), Problem 5.5	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-6	Problem 5.6｜小訊號三極區特性曲線與阻值	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.293 (PDF 323), Problem 5.6	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-7	Problem 5.7｜65-nm 最小導通電阻寬度設計	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.293 (PDF 323), Problem 5.7	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-8	Problem 5.8｜三極區增量電阻推導	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.293 (PDF 323), Problem 5.8	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-9	Problem 5.9｜飽和區轉折點與飽和電流	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.293 (PDF 323), Problem 5.9	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-10	Problem 5.10｜0.18-μm CMOS 製程與操作點計算	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.293 (PDF 323), Problem 5.10	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-11	Problem 5.11｜PMOS 基本飽和與三極區操作	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.294 (PDF 324), Problem 5.11	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-12	Problem 5.12｜NMOS 與 PMOS 等電流寬度比	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.294 (PDF 324), Problem 5.12	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-13	Problem 5.13｜MOS 開關導通電阻與互補尺寸	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.294 (PDF 324), Problem 5.13	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-14	Problem 5.14｜不同偏壓條件下汲極電流判斷	homework	MOSFET 元件結構與物理	Sedra/Smith 8e p.294 (PDF 324), Problem 5.14	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-15	Problem 5.15｜無因次通用特性曲線證明	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.294 (PDF 324), Problem 5.15	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-16	Problem 5.16｜三極區電阻調整與寬度加倍	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.294 (PDF 324), Problem 5.16	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-17	Problem 5.17｜指定飽和電流求偏壓	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.294 (PDF 324), Problem 5.17	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-18	Problem 5.18｜由兩組量測值反推元件參數	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.294 (PDF 324), Problem 5.18	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-19	Problem 5.19｜二極體接法元件寬度設計	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.294 (PDF 324), Problem 5.19	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-20	Problem 5.20｜線性區量測與夾止條件計算	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.294 (PDF 324), Problem 5.20	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-21	Problem 5.21｜維持連續通道之最大汲極電壓	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.294 (PDF 324), Problem 5.21	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-22	Problem 5.22｜線性電阻範圍與尺寸減半比較	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.294–295 (PDF 324–325), Problem 5.22	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-23	Problem 5.23｜二極體接法 MOSFET 特性推導	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.295 (PDF 325), Problem 5.23	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-24	Problem 5.24｜源極掃描電壓之電流曲線	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.295 (PDF 325), Problem 5.24	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-25	Problem 5.25｜二極體接法電流驅動曲線	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.295 (PDF 325), Problem 5.25	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-26	Problem 5.26｜十組 NMOS 端點電壓與操作區判斷	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.295–296 (PDF 325–326), Problem 5.26	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-27	Problem 5.27｜閘極掃描轉移曲線	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.296 (PDF 326), Problem 5.27	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-28	Problem 5.28｜元件失配對汲極電流誤差影響	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.296 (PDF 326), Problem 5.28	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-29	Problem 5.29｜輸出電阻與 Early 電壓反推	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.296 (PDF 326), Problem 5.29	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-30	Problem 5.30｜不同偏壓電流之輸出電阻	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.296 (PDF 326), Problem 5.30	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-31	Problem 5.31｜提高輸出電阻之元件尺寸調整	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.296 (PDF 326), Problem 5.31	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-32	Problem 5.32｜通道長度調變造成之電流變化	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.296 (PDF 326), Problem 5.32	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-33	Problem 5.33｜0.18-μm NMOS 考慮 Early 效應分析	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.296 (PDF 326), Problem 5.33	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-34	Problem 5.34｜尺寸與過驅動電壓對輸出電阻倍率	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.296 (PDF 326), Problem 5.34	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-35	Problem 5.35｜不同汲極電壓下電流匹配設計	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.296 (PDF 326), Problem 5.35	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-36	Problem 5.36｜NMOS 輸出電阻參數表填空	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.296 (PDF 326), Problem 5.36	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-37	Problem 5.37｜PMOS 含 Early 效應汲極電流	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.297 (PDF 327), Problem 5.37	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-38	Problem 5.38｜PMOS 各物理量正負號判別	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.297 (PDF 327), Problem 5.38	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-39	Problem 5.39｜六組 PMOS 端點電壓與操作區判斷	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.297 (PDF 327), Problem 5.39	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-40	Problem 5.40｜PMOS 操作模式轉折閘壓	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.297 (PDF 327), Problem 5.40	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-41	Problem 5.41｜四組未知 MOSFET 參數與類型鑑別	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.297–298 (PDF 327–328), Problem 5.41	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-42	Problem 5.42｜四組單電晶體偏壓節點與串聯電阻極限	homework	MOSFET 電流-電壓特性	Sedra/Smith 8e p.297–298 (PDF 327–328), Problem 5.42	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-43	Problem 5.43｜含源極電阻之 NMOS 直流偏壓設計	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.298 (PDF 328), Problem 5.43	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-44	Problem 5.44｜由節點電壓反推偏壓電阻	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.298 (PDF 328), Problem 5.44	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-45	Problem 5.45｜兩電晶體直流偏壓與寬度設計	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.298 (PDF 328), Problem 5.45	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-46	Problem 5.46｜飽和區邊緣條件證明	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.298–299 (PDF 328–329), Problem 5.46	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-47	Problem 5.47｜飽和邊緣汲極電阻計算	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.299 (PDF 329), Problem 5.47	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-48	Problem 5.48｜PMOS 單電阻偏壓設計	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.299 (PDF 329), Problem 5.48	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-49	Problem 5.49｜雙疊 NMOS 偏壓寬度與電阻設計	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.299 (PDF 329), Problem 5.49	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-50	Problem 5.50｜三疊 NMOS 偏壓寬度設計	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.299 (PDF 329), Problem 5.50	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-51	Problem 5.51｜元件參數漂移對直流工作點影響	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.299 (PDF 329), Problem 5.51	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-52	Problem 5.52｜PMOS 分壓偏壓電路設計	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.299 (PDF 329), Problem 5.52	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-53	Problem 5.53｜NMOS 低阻開關輸出設計	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.299 (PDF 329), Problem 5.53	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-54	Problem 5.54｜多組 MOSFET 節點電壓與電阻替代	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.299–300 (PDF 329–330), Problem 5.54	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-55	Problem 5.55｜八組 MOSFET 節點電壓計算	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.300 (PDF 330), Problem 5.55	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-56	Problem 5.56｜雙層疊接 NMOS 節點分析	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.300 (PDF 330), Problem 5.56	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-57	Problem 5.57｜PMOS 電流源負載飽和條件	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.301 (PDF 331), Problem 5.57	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-58	Problem 5.58｜CMOS 串聯分壓節點與電流	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.301 (PDF 331), Problem 5.58	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-59	Problem 5.59｜CMOS 電流鏡偏壓節點分析	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.301 (PDF 331), Problem 5.59	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-60	Problem 5.60｜差動對直流節點分析	homework	MOSFET 直流電路分析	Sedra/Smith 8e p.301 (PDF 331), Problem 5.60	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-61	Problem 5.61｜製程微縮世代參數比較表	homework	製程微縮與進階主題	Sedra/Smith 8e p.302 (PDF 332), Problem 5.61	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-62	Problem 5.62｜摩爾定律晶片元件數預測	homework	製程微縮與進階主題	Sedra/Smith 8e p.302 (PDF 332), Problem 5.62	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-63	Problem 5.63｜NMOS 基底效應門檻電壓變化	homework	製程微縮與進階主題	Sedra/Smith 8e p.302 (PDF 332), Problem 5.63	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-64	Problem 5.64｜PMOS 基底效應計算	homework	製程微縮與進階主題	Sedra/Smith 8e p.302 (PDF 332), Problem 5.64	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-65	Problem 5.65｜溫度變化對二極體接法閘壓影響	homework	製程微縮與進階主題	Sedra/Smith 8e p.302–303 (PDF 332–333), Problem 5.65	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-66	Problem 5.66｜飽和電流溫度係數推導	homework	製程微縮與進階主題	Sedra/Smith 8e p.303 (PDF 333), Problem 5.66	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-67	Problem 5.67｜空乏型 NMOS 操作區與電流	homework	製程微縮與進階主題	Sedra/Smith 8e p.303 (PDF 333), Problem 5.67	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-68	Problem 5.68｜空乏型 NMOS 含 Early 效應電流	homework	製程微縮與進階主題	Sedra/Smith 8e p.303 (PDF 333), Problem 5.68	docs/electronics/practice-source/0026-chapter5-problems.md
+5	elec-ch5-problem-5-69	Problem 5.69｜空乏型 NMOS 雙端元件特性證明	homework	製程微縮與進階主題	Sedra/Smith 8e p.303 (PDF 333), Problem 5.69	docs/electronics/practice-source/0026-chapter5-problems.md
+6	elec-ch6-example-6-1	Example 6.1｜npn BJT 主動模式分析與基極電阻設計	example	BJT 直流模型與主動區	Sedra/Smith 8e p.313 (PDF 343), Example 6.1	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-2	Example 6.2｜雙電源 BJT 直流偏壓設計	example	BJT 直流偏壓設計	Sedra/Smith 8e p.322 (PDF 352), Example 6.2	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-ve-6-1	Video Example VE 6.1｜低壓 BJT 直流工作點設計	example	BJT 直流偏壓設計	Sedra/Smith 8e p.324 (PDF 354), Video Example VE 6.1	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-3	Example 6.3｜BJT 主動區、飽和邊界與深飽和偏壓	example	BJT 飽和模式	Sedra/Smith 8e p.331 (PDF 361), Example 6.3	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-4	Example 6.4｜npn 電路主動區完整直流分析	example	BJT 直流分析	Sedra/Smith 8e p.334 (PDF 364), Example 6.4	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-5	Example 6.5｜基極電壓升高後的飽和判斷	example	BJT 飽和模式	Sedra/Smith 8e p.336 (PDF 366), Example 6.5	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-6	Example 6.6｜截止模式 BJT 直流分析	example	BJT 截止模式	Sedra/Smith 8e p.338 (PDF 368), Example 6.6	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-ve-6-2	Video Example VE 6.2｜高 β BJT 不同基壓工作點分析	example	BJT 直流分析	Sedra/Smith 8e p.339 (PDF 369), Video Example VE 6.2	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-7	Example 6.7｜pnp BJT 主動區直流分析	example	pnp BJT 直流分析	Sedra/Smith 8e p.339 (PDF 369), Example 6.7	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-ve-6-3	Video Example VE 6.3｜由單一量測值反推 BJT 參數	example	BJT 直流分析	Sedra/Smith 8e p.341 (PDF 371), Video Example VE 6.3	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-8	Example 6.8｜固定基極電流偏壓及其 β 敏感度	example	BJT 偏壓穩定度	Sedra/Smith 8e p.341 (PDF 371), Example 6.8	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-9	Example 6.9｜飽和區 pnp 電晶體的精確求解	example	BJT 飽和模式	Sedra/Smith 8e p.343 (PDF 373), Example 6.9	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-10	Example 6.10｜分壓偏壓 BJT 的戴維寧等效分析	example	BJT 直流偏壓	Sedra/Smith 8e p.344 (PDF 374), Example 6.10	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-11	Example 6.11｜雙級耦合 BJT 電路直流分析	example	多級 BJT 直流分析	Sedra/Smith 8e p.347 (PDF 377), Example 6.11	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-6-12	Example 6.12｜互補式 BJT 對偶電路導通判斷	example	互補式 BJT 電路	Sedra/Smith 8e p.350 (PDF 380), Example 6.12	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-example-ve-6-4	Video Example VE 6.4｜互補式 BJT 電路輸入掃描分析	example	互補式 BJT 電路	Sedra/Smith 8e p.351 (PDF 381), Video Example VE 6.4	docs/electronics/practice-source/0027-chapter6-examples.md
+6	elec-ch6-exercise-6-1	Exercise 6.1｜npn BJT 不同集極電流下的 vBE	exercise	BJT 指數特性	Sedra/Smith 8e p.314 (PDF 344), Exercise 6.1	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-2	Exercise 6.2｜由 β 範圍換算 α 範圍	exercise	BJT 電流增益	Sedra/Smith 8e p.314 (PDF 344), Exercise 6.2	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-3	Exercise 6.3｜由量測電流與電壓求 α、β 與 IS	exercise	BJT 直流模型	Sedra/Smith 8e p.314 (PDF 344), Exercise 6.3	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-4	Exercise 6.4｜由 α 求 β 與基極電流	exercise	BJT 電流增益	Sedra/Smith 8e p.314 (PDF 344), Exercise 6.4	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-5	Exercise 6.5｜求 vBE、ISE 與 ISB	exercise	BJT 直流模型	Sedra/Smith 8e p.314 (PDF 344), Exercise 6.5	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-6	Exercise 6.6｜維持主動區的最大 RC	exercise	BJT 主動區	Sedra/Smith 8e p.314 (PDF 344), Exercise 6.6	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-10	Exercise 6.10｜pnp BJT 射極恆流源分析	exercise	pnp BJT 直流分析	Sedra/Smith 8e p.318 (PDF 348), Exercise 6.10	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-d6-12	Exercise D6.12｜低壓 IC 製程 BJT 偏壓設計	exercise	BJT 直流偏壓設計	Sedra/Smith 8e p.323 (PDF 353), Exercise D6.12	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-13	Exercise 6.13｜由射極電壓求各支路電流與 VC	exercise	BJT 直流分析	Sedra/Smith 8e p.323 (PDF 353), Exercise 6.13	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-14	Exercise 6.14｜由量測電壓反推 α、β 與 VC	exercise	BJT 直流分析	Sedra/Smith 8e p.324 (PDF 354), Exercise 6.14	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-15	Exercise 6.15｜溫度升高對 pnp 工作點的影響	exercise	BJT 溫度效應	Sedra/Smith 8e p.326 (PDF 356), Exercise 6.15	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-16	Exercise 6.16｜Early 效應模型推導驗證	exercise	Early 效應	Sedra/Smith 8e p.328 (PDF 358), Exercise 6.16	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-17	Exercise 6.17｜不同集極電流下的輸出電阻	exercise	Early 效應	Sedra/Smith 8e p.328 (PDF 358), Exercise 6.17	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-18	Exercise 6.18｜Early 效應對集極電流的影響	exercise	Early 效應	Sedra/Smith 8e p.328 (PDF 358), Exercise 6.18	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-19	Exercise 6.19｜改變 RC 重算飽和條件	exercise	BJT 飽和模式	Sedra/Smith 8e p.332 (PDF 362), Exercise 6.19	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-20	Exercise 6.20｜零基壓時的集射電壓	exercise	BJT 截止模式	Sedra/Smith 8e p.332 (PDF 362), Exercise 6.20	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-21	Exercise 6.21｜固定 VBB 下提高 RC 進入飽和	exercise	BJT 飽和模式	Sedra/Smith 8e p.332 (PDF 362), Exercise 6.21	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-d6-22	Exercise D6.22｜維持主動區的最高基極電壓	exercise	BJT 主動區	Sedra/Smith 8e p.338 (PDF 368), Exercise D6.22	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-d6-23	Exercise D6.23｜指定集極電流與反偏電壓的電阻設計	exercise	BJT 直流偏壓設計	Sedra/Smith 8e p.338 (PDF 368), Exercise D6.23	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-d6-24	Exercise D6.24｜設定強制 β 為 5 的基極電壓	exercise	BJT 飽和模式	Sedra/Smith 8e p.338 (PDF 368), Exercise D6.24	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-d6-25	Exercise D6.25｜pnp 電路維持主動區的最大 RC	exercise	pnp BJT 直流分析	Sedra/Smith 8e p.340 (PDF 370), Exercise D6.25	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-d6-26	Exercise D6.26｜pnp 電路偏壓電阻重新設計	exercise	pnp BJT 直流分析	Sedra/Smith 8e p.341 (PDF 371), Exercise D6.26	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-d6-27	Exercise D6.27｜寬 β 範圍下的集極電阻設計	exercise	BJT 偏壓穩定度	Sedra/Smith 8e p.343 (PDF 373), Exercise D6.27	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-29	Exercise 6.29｜雙級電路總電源電流與功耗	exercise	多級 BJT 直流分析	Sedra/Smith 8e p.349 (PDF 379), Exercise 6.29	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-30	Exercise 6.30｜擴充第三級 BJT 的負載效應分析	exercise	多級 BJT 直流分析	Sedra/Smith 8e p.349 (PDF 379), Exercise 6.30	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-31	Exercise 6.31｜負電壓驅動互補式 BJT 電路	exercise	互補式 BJT 電路	Sedra/Smith 8e p.351 (PDF 381), Exercise 6.31	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-exercise-6-32	Exercise 6.32｜高正電壓驅動互補式 BJT 電路	exercise	互補式 BJT 電路	Sedra/Smith 8e p.351 (PDF 381), Exercise 6.32	docs/electronics/practice-source/0028-chapter6-exercises.md
+6	elec-ch6-problem-6-1	Problem 6.1｜六組 NPN 端點電壓與操作區判斷	homework	BJT 元件結構與物理	Sedra/Smith 8e p.355 (PDF 385), Problem 6.1	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-2	Problem 6.2｜由集極電流比較飽和電流與接面面積	homework	BJT 元件結構與物理	Sedra/Smith 8e p.355 (PDF 385), Problem 6.2	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-3	Problem 6.3｜接面面積放大 32 倍之 BJT 電流與電壓	homework	BJT 元件結構與物理	Sedra/Smith 8e p.355 (PDF 385), Problem 6.3	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-4	Problem 6.4｜不同射極面積之 $v_{BE}$ 差值	homework	BJT 元件結構與物理	Sedra/Smith 8e p.355 (PDF 385), Problem 6.4	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-5	Problem 6.5｜不同飽和電流 BJT 之集極電流比較	homework	BJT 元件結構與物理	Sedra/Smith 8e p.355 (PDF 385), Problem 6.5	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-6	Problem 6.6｜新舊 IC 製程 NPN 的 $v_{BE}$ 比較	homework	BJT 元件結構與物理	Sedra/Smith 8e p.355–356 (PDF 385–386), Problem 6.6	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-7	Problem 6.7｜指數關係換算電流與基射極壓降	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.7	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-8	Problem 6.8｜由基極與集極電流求 $\beta$ 與 $\alpha$	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.8	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-9	Problem 6.9｜由 $\alpha$ 換算 $\beta$ 對照	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.9	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-10	Problem 6.10｜由 $\beta$ 換算 $\alpha$ 對照	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.10	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-11	Problem 6.11｜$\alpha$ 微小變化對 $\beta$ 敏感度證明	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.11	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-12	Problem 6.12｜固定基極電流偏壓之離散性評估	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.12	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-13	Problem 6.13｜固定 $v_{BE}$ 偏壓之電流範圍	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.13	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-14	Problem 6.14｜固定射極電流反推參數	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.14	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-15	Problem 6.15｜五顆 NPN 主動區量測表補完	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.15	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-16	Problem 6.16｜建立四種 NPN 主動區等效模型	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.16	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-17	Problem 6.17｜含射極電流源之 NPN 模型分析	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.17	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-18	Problem 6.18｜共射極偏壓電阻設計	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.18	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-19	Problem 6.19｜EBJ 與 CBJ 順偏特性比較	homework	BJT 元件結構與物理	Sedra/Smith 8e p.356 (PDF 386), Problem 6.19	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-20	Problem 6.20｜NPN 飽和區雙接面電流分析	homework	BJT 元件結構與物理	Sedra/Smith 8e p.357 (PDF 387), Problem 6.20	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-21	Problem 6.21｜飽和壓降 $V_{CE\text{sat}}$ 公式推導	homework	BJT 元件結構與物理	Sedra/Smith 8e p.357 (PDF 387), Problem 6.21	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-22	Problem 6.22｜PNP 大訊號模型節點分析	homework	BJT 元件結構與物理	Sedra/Smith 8e p.357 (PDF 387), Problem 6.22	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-23	Problem 6.23｜PNP 射基極壓降與電流關係	homework	BJT 元件結構與物理	Sedra/Smith 8e p.357 (PDF 387), Problem 6.23	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-24	Problem 6.24｜射極定電流偏壓對 $\beta$ 之不敏感度	homework	BJT 元件結構與物理	Sedra/Smith 8e p.357 (PDF 387), Problem 6.24	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-25	Problem 6.25｜PNP 功率電晶體接面面積比較	homework	BJT 元件結構與物理	Sedra/Smith 8e p.357 (PDF 387), Problem 6.25	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-26	Problem 6.26｜補齊 PNP 兩種大訊號等效模型	homework	BJT 元件結構與物理	Sedra/Smith 8e p.357 (PDF 387), Problem 6.26	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-27	Problem 6.27｜PNP 飽和區等效電路	homework	BJT 元件結構與物理	Sedra/Smith 8e p.357 (PDF 387), Problem 6.27	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-28	Problem 6.28｜四組 BJT 電路量測反推	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.357 (PDF 387), Problem 6.28	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-29	Problem 6.29｜由實測節點電壓反推 $\beta$	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.358 (PDF 388), Problem 6.29	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-30	Problem 6.30｜簡易 NPN $\beta$ 量測電路設計	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.358 (PDF 388), Problem 6.30	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-31	Problem 6.31｜降壓電源之習題 6.13 重算	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.358 (PDF 388), Problem 6.31	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-32	Problem 6.32｜PNP 雙電源偏壓電阻設計	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.358 (PDF 388), Problem 6.32	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-33	Problem 6.33｜標準電阻誤差對 Example 6.2 影響	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.358 (PDF 388), Problem 6.33	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-34	Problem 6.34｜VE 6.1 對應偏壓設計	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.359 (PDF 389), Problem 6.34	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-35	Problem 6.35｜四組 BJT 直流工作點計算	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.359 (PDF 389), Problem 6.35	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-36	Problem 6.36｜反向漏電流 $I_{CBO}$ 隨溫度變化	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.359 (PDF 389), Problem 6.36	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-37	Problem 6.37｜含 $I_{CBO}$ 之 NPN 模型分析	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.359 (PDF 389), Problem 6.37	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-38	Problem 6.38｜固定射極電流之 $v_{BE}$ 溫度效應	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.359 (PDF 389), Problem 6.38	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-39	Problem 6.39｜PNP 溫度變化對電壓與電流影響	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.359 (PDF 389), Problem 6.39	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-40	Problem 6.40｜$i_C\text{–}v_{BE}$ 導通門檻斜率比	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.359 (PDF 389), Problem 6.40	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-41	Problem 6.41｜含 Early 效應之輸出特性曲線	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.359 (PDF 389), Problem 6.41	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-42	Problem 6.42｜射極節點溫度漂移分析	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.359–360 (PDF 389–390), Problem 6.42	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-43	Problem 6.43｜由輸出曲線斜率求 $r_o$ 與 $V_A$	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.359–360 (PDF 389–390), Problem 6.43	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-44	Problem 6.44｜不同集極電流下之輸出電阻	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.360 (PDF 390), Problem 6.44	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-45	Problem 6.45｜兩點量測反推 Early 電壓	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.360 (PDF 390), Problem 6.45	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-46	Problem 6.46｜PNP 對應之 Early 效應模型	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.360 (PDF 390), Problem 6.46	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-47	Problem 6.47｜直流 $\beta$ 與增量 $\beta_{ac}$ 區別	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.360 (PDF 390), Problem 6.47	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-48	Problem 6.48｜切換 NPN 操作模式之基極電壓	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.360 (PDF 390), Problem 6.48	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-49	Problem 6.49｜飽和區強迫 $\beta$ 與功耗最佳化設計	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.360 (PDF 390), Problem 6.49	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-50	Problem 6.50｜PNP 飽和驗證與臨界基極電阻	homework	BJT 電流-電壓特性	Sedra/Smith 8e p.360 (PDF 390), Problem 6.50	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-51	Problem 6.51｜不同基極電壓下之 NPN 節點電壓	homework	BJT 直流電路分析	Sedra/Smith 8e p.361 (PDF 391), Problem 6.51	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-52	Problem 6.52｜維持主動區之最高基極電壓	homework	BJT 直流電路分析	Sedra/Smith 8e p.361 (PDF 391), Problem 6.52	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-53	Problem 6.53｜雙電源 NPN 全區間模式分析	homework	BJT 直流電路分析	Sedra/Smith 8e p.361 (PDF 391), Problem 6.53	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-54	Problem 6.54｜雙電流源偏壓 NPN 邊界分析	homework	BJT 直流電路分析	Sedra/Smith 8e p.361 (PDF 391), Problem 6.54	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-55	Problem 6.55｜分壓偏壓設計與有限 $\beta$ 誤差	homework	BJT 直流電路分析	Sedra/Smith 8e p.361 (PDF 391), Problem 6.55	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-56	Problem 6.56｜由單一量測值反推 PNP 所有參數	homework	BJT 直流電路分析	Sedra/Smith 8e p.361 (PDF 391), Problem 6.56	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-57	Problem 6.57｜PNP 雙電阻偏壓與標準值選用	homework	BJT 直流電路分析	Sedra/Smith 8e p.362 (PDF 392), Problem 6.57	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-58	Problem 6.58｜基極電阻放大對節點電壓影響	homework	BJT 直流電路分析	Sedra/Smith 8e p.362 (PDF 392), Problem 6.58	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-59	Problem 6.59｜主動區驗證與最大集極電阻	homework	BJT 直流電路分析	Sedra/Smith 8e p.362 (PDF 392), Problem 6.59	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-60	Problem 6.60｜集極回授偏壓隨 $R_B$ 變化	homework	BJT 直流電路分析	Sedra/Smith 8e p.362 (PDF 392), Problem 6.60	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-61	Problem 6.61｜五組 BJT 節點電壓與電流（$\beta = \infty$）	homework	BJT 直流電路分析	Sedra/Smith 8e p.362–363 (PDF 392–393), Problem 6.61	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-62	Problem 6.62｜五組 BJT 節點分析（$\beta = 100$）	homework	BJT 直流電路分析	Sedra/Smith 8e p.363 (PDF 393), Problem 6.62	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-63	Problem 6.63｜限制 $\beta$ 漂移之強健偏壓設計	homework	BJT 直流電路分析	Sedra/Smith 8e p.363 (PDF 393), Problem 6.63	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-64	Problem 6.64｜PNP 集極電阻與 $\beta$ 倍增影響	homework	BJT 直流電路分析	Sedra/Smith 8e p.363 (PDF 393), Problem 6.64	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-65	Problem 6.65｜四電阻分壓偏壓設計	homework	BJT 直流電路分析	Sedra/Smith 8e p.363 (PDF 393), Problem 6.65	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-66	Problem 6.66｜雙級直接耦合 BJT 電路分析	homework	BJT 直流電路分析	Sedra/Smith 8e p.364 (PDF 394), Problem 6.66	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-67	Problem 6.67｜三級直接耦合 BJT 電路設計	homework	BJT 直流電路分析	Sedra/Smith 8e p.364 (PDF 394), Problem 6.67	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-68	Problem 6.68｜VE 6.4 對應基射極電壓分析	homework	BJT 直流電路分析	Sedra/Smith 8e p.364 (PDF 394), Problem 6.68	docs/electronics/practice-source/0029-chapter6-problems.md
+6	elec-ch6-problem-6-69	Problem 6.69｜三組飽和假設驗證與強迫 $\beta$	homework	BJT 直流電路分析	Sedra/Smith 8e p.364 (PDF 394), Problem 6.69	docs/electronics/practice-source/0029-chapter6-problems.md
+7	elec-ch7-example-7-1	Example 7.1｜MOS 放大器工作點、增益與最大擺幅	example	MOS 小訊號放大器	Sedra/Smith 8e p.373 (PDF 403), Example 7.1	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-2	Example 7.2｜BJT 放大器增益與線性操作範圍	example	BJT 小訊號放大器	Sedra/Smith 8e p.377 (PDF 407), Example 7.2	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-3	Example 7.3｜汲閘回授偏壓 MOSFET 放大器分析	example	MOS 小訊號模型	Sedra/Smith 8e p.388 (PDF 418), Example 7.3	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-ve-7-1	Video Example VE 7.1｜MOS 放大器偏壓電流與增益	example	MOS 小訊號模型	Sedra/Smith 8e p.393 (PDF 423), Video Example VE 7.1	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-4	Example 7.4｜源極輸入共閘極（CG）放大器 T 模型分析	example	MOS T 等效模型	Sedra/Smith 8e p.395 (PDF 425), Example 7.4	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-5	Example 7.5｜BJT 放大器五步驟小訊號分析	example	BJT 混合 π 模型	Sedra/Smith 8e p.408 (PDF 438), Example 7.5	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-6	Example 7.6｜三角波輸入下的最大線性振幅與波形	example	BJT 小訊號波形	Sedra/Smith 8e p.410 (PDF 440), Example 7.6	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-7	Example 7.7｜射極耦合共基極（CB）放大器 T 模型分析	example	BJT T 等效模型	Sedra/Smith 8e p.413 (PDF 443), Example 7.7	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-8	Example 7.8｜共射極（CE）放大器特徵參數計算	example	基本放大器組態	Sedra/Smith 8e p.425 (PDF 455), Example 7.8	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-9	Example 7.9｜具射極退化電阻 Re 的 CE 放大器	example	射極退化	Sedra/Smith 8e p.433 (PDF 463), Example 7.9	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-10	Example 7.10｜射極隨耦器緩衝放大器設計	example	隨耦器緩衝級	Sedra/Smith 8e p.443 (PDF 473), Example 7.10	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-11	Example 7.11｜古典三分法 MOSFET 偏壓電路設計	example	MOSFET 偏壓技術	Sedra/Smith 8e p.451 (PDF 481), Example 7.11	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-ve-7-2	Video Example VE 7.2｜9-V 電源古典 MOS 偏壓設計	example	MOSFET 偏壓技術	Sedra/Smith 8e p.454 (PDF 484), Video Example VE 7.2	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-7-12	Example 7.12｜BJT 古典分壓偏壓與基極電流修正	example	BJT 偏壓技術	Sedra/Smith 8e p.457 (PDF 487), Example 7.12	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-ve-7-3	Video Example VE 7.3｜分離式共射極放大器設計與分析	example	分離式放大器設計	Sedra/Smith 8e p.466 (PDF 496), Video Example VE 7.3	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-example-ve-7-4	Video Example VE 7.4｜恆流源偏壓 CE 射極退化放大器	example	分離式放大器設計	Sedra/Smith 8e p.468 (PDF 498), Video Example VE 7.4	docs/electronics/practice-source/0030-chapter7-examples.md
+7	elec-ch7-exercise-7-1	Exercise 7.1｜MOS 放大器 VTC 轉折點座標	exercise	放大器轉移特性	Sedra/Smith 8e p.369 (PDF 399), Exercise 7.1	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-d7-2	Exercise D7.2｜兩種達成 -10 倍增益的 MOS 設計	exercise	MOS 小訊號放大器	Sedra/Smith 8e p.375 (PDF 405), Exercise D7.2	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-3	Exercise 7.3｜BJT 放大器高增益 RC 與最大負擺幅	exercise	BJT 小訊號放大器	Sedra/Smith 8e p.378 (PDF 408), Exercise 7.3	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-4	Exercise 7.4｜MOS 小訊號增益與二次諧波失真	exercise	MOS 小訊號模型	Sedra/Smith 8e p.388 (PDF 418), Exercise 7.4	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-5	Exercise 7.5｜不同偏壓條件下的 gm 與 ro	exercise	MOS 小訊號模型	Sedra/Smith 8e p.388 (PDF 418), Exercise 7.5	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-6	Exercise 7.6｜由指定 ID 與 gm 求尺寸比與 VOV	exercise	MOS 小訊號模型	Sedra/Smith 8e p.388 (PDF 418), Exercise 7.6	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-7	Exercise 7.7｜PMOS 與 NMOS 等轉導寬度比	exercise	MOS 小訊號模型	Sedra/Smith 8e p.388 (PDF 418), Exercise 7.7	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-d7-10	Exercise D7.10｜汲閘回授 MOS 放大器設計	exercise	MOS 小訊號模型	Sedra/Smith 8e p.392 (PDF 422), Exercise D7.10	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-19	Exercise 7.19｜提高 CB 放大器集極電阻	exercise	BJT T 等效模型	Sedra/Smith 8e p.415 (PDF 445), Exercise 7.19	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-20	Exercise 7.20｜恆流源偏壓 BJT 小訊號混合 π 分析	exercise	BJT 混合 π 模型	Sedra/Smith 8e p.417 (PDF 447), Exercise 7.20	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-21	Exercise 7.21｜共源極（CS）放大器特徵參數	exercise	基本放大器組態	Sedra/Smith 8e p.423 (PDF 453), Exercise 7.21	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-22	Exercise 7.22｜降低 CE 偏壓電流的權衡分析	exercise	基本放大器組態	Sedra/Smith 8e p.426 (PDF 456), Exercise 7.22	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-25	Exercise 7.25｜共閘極（CG）放大器輸入匹配	exercise	共閘與共基放大器	Sedra/Smith 8e p.436 (PDF 466), Exercise 7.25	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-26	Exercise 7.26｜共基極（CB）放大器特徵參數	exercise	共閘與共基放大器	Sedra/Smith 8e p.437 (PDF 467), Exercise 7.26	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-27	Exercise 7.27｜匹配 50 Ω 同軸纜線的 CB 放大器	exercise	共閘與共基放大器	Sedra/Smith 8e p.437 (PDF 467), Exercise 7.27	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-d7-28	Exercise D7.28｜源極隨耦器緩衝放大器設計	exercise	隨耦器緩衝級	Sedra/Smith 8e p.440 (PDF 470), Exercise D7.28	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-d7-29	Exercise D7.29｜指定輸出電阻的源極隨耦器	exercise	隨耦器緩衝級	Sedra/Smith 8e p.440 (PDF 470), Exercise D7.29	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-30	Exercise 7.30｜射極隨耦器特徵參數與線性振幅	exercise	隨耦器緩衝級	Sedra/Smith 8e p.445 (PDF 475), Exercise 7.30	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-32	Exercise 7.32｜固定閘壓偏壓對 Vt 變動的敏感度	exercise	MOSFET 偏壓技術	Sedra/Smith 8e p.453 (PDF 483), Exercise 7.32	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-d7-33	Exercise D7.33｜雙電源 MOS 偏壓標準電阻設計	exercise	MOSFET 偏壓技術	Sedra/Smith 8e p.453 (PDF 483), Exercise D7.33	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-d7-34	Exercise D7.34｜汲閘回授 MOS 偏壓標準電阻設計	exercise	MOSFET 偏壓技術	Sedra/Smith 8e p.454 (PDF 484), Exercise D7.34	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-35	Exercise 7.35｜BJT 兩種偏壓設計對 β 變動的敏感度	exercise	BJT 偏壓技術	Sedra/Smith 8e p.459 (PDF 489), Exercise 7.35	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-d7-36	Exercise D7.36｜雙電源 CB 放大器最大增益偏壓設計	exercise	BJT 偏壓技術	Sedra/Smith 8e p.460 (PDF 490), Exercise D7.36	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-d7-37	Exercise D7.37｜集基回授電阻偏壓設計	exercise	BJT 偏壓技術	Sedra/Smith 8e p.461 (PDF 491), Exercise D7.37	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-d7-38	Exercise D7.38｜分離式 CS 放大器偏壓與小訊號參數	exercise	分離式放大器設計	Sedra/Smith 8e p.463 (PDF 493), Exercise D7.38	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-7-39	Exercise 7.39｜分離式 CS 放大器總增益	exercise	分離式放大器設計	Sedra/Smith 8e p.463 (PDF 493), Exercise 7.39	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-d7-44	Exercise D7.44｜分離式 CB 放大器 50 Ω 纜線匹配設計	exercise	分離式放大器設計	Sedra/Smith 8e p.469 (PDF 499), Exercise D7.44	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-exercise-d7-45	Exercise D7.45｜分離式射極隨耦器完整設計	exercise	分離式放大器設計	Sedra/Smith 8e p.472 (PDF 502), Exercise D7.45	docs/electronics/practice-source/0031-chapter7-exercises.md
+7	elec-ch7-problem-7-1	Problem 7.1｜MOS 放大器 VTC 主動區端點	homework	放大器基本原理	Sedra/Smith 8e p.475 (PDF 505), Problem 7.1	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-2	Problem 7.2｜指定 VTC 轉折點求 $R_D$	homework	放大器基本原理	Sedra/Smith 8e p.475 (PDF 505), Problem 7.2	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-3	Problem 7.3｜MOS 偏壓點 Q 與負向輸出擺幅	homework	放大器基本原理	Sedra/Smith 8e p.475 (PDF 505), Problem 7.3	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-4	Problem 7.4｜由增益反推 MOS 偏壓點	homework	放大器基本原理	Sedra/Smith 8e p.475 (PDF 505), Problem 7.4	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-5	Problem 7.5｜MOS 放大器 VTC、增益與失真誤差	homework	放大器基本原理	Sedra/Smith 8e p.475 (PDF 505), Problem 7.5	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-6	Problem 7.6｜由直流與小訊號量測反推 MOS 參數	homework	放大器基本原理	Sedra/Smith 8e p.475 (PDF 505), Problem 7.6	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-7	Problem 7.7｜MOS 負向輸出擺幅與增益權衡	homework	放大器基本原理	Sedra/Smith 8e p.475 (PDF 505), Problem 7.7	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-8	Problem 7.8｜指定輸出擺幅下最大增益 MOS 設計	homework	放大器基本原理	Sedra/Smith 8e p.475 (PDF 505), Problem 7.8	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-9	Problem 7.9｜二極體接法 NMOS 負載線性放大器	homework	放大器基本原理	Sedra/Smith 8e p.475–476 (PDF 505–506), Problem 7.9	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-10	Problem 7.10｜CE 放大器增益與最大負向擺幅	homework	放大器基本原理	Sedra/Smith 8e p.476 (PDF 506), Problem 7.10	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-11	Problem 7.11｜不同集極偏壓電流下增益與擺幅表	homework	放大器基本原理	Sedra/Smith 8e p.476 (PDF 506), Problem 7.11	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-12	Problem 7.12｜指定輸入峰值下最大化輸出擺幅	homework	放大器基本原理	Sedra/Smith 8e p.476 (PDF 506), Problem 7.12	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-13	Problem 7.13｜低壓 BJT 放大器增益極限比較	homework	放大器基本原理	Sedra/Smith 8e p.476 (PDF 506), Problem 7.13	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-14	Problem 7.14｜最小供電電壓 $V_{CC}$ 公式與數值	homework	放大器基本原理	Sedra/Smith 8e p.476 (PDF 506), Problem 7.14	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-15	Problem 7.15｜戴維寧等效轉換求 CE 增益	homework	放大器基本原理	Sedra/Smith 8e p.476–477 (PDF 506–507), Problem 7.15	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-16	Problem 7.16｜PNP 放大器電壓轉移特性曲線	homework	放大器基本原理	Sedra/Smith 8e p.477 (PDF 507), Problem 7.16	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-17	Problem 7.17｜含 Early 效應之 BJT 電壓增益推導	homework	放大器基本原理	Sedra/Smith 8e p.477 (PDF 507), Problem 7.17	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-18	Problem 7.18｜指數模型與小訊號近似比較	homework	放大器基本原理	Sedra/Smith 8e p.477 (PDF 507), Problem 7.18	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-19	Problem 7.19｜CE 放大器完整設計與波形分析	homework	放大器基本原理	Sedra/Smith 8e p.477 (PDF 507), Problem 7.19	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-20	Problem 7.20｜由增益式導出轉導 $g_m$	homework	放大器基本原理	Sedra/Smith 8e p.477 (PDF 507), Problem 7.20	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-21	Problem 7.21｜BJT 圖解負載線分析	homework	放大器基本原理	Sedra/Smith 8e p.477–478 (PDF 507–508), Problem 7.21	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-22	Problem 7.22｜含 Early 效應之圖解負載線求解	homework	放大器基本原理	Sedra/Smith 8e p.478 (PDF 508), Problem 7.22	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-23	Problem 7.23｜MOS 二次諧波失真公式推導	homework	小訊號操作與模型	Sedra/Smith 8e p.478 (PDF 508), Problem 7.23	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-24	Problem 7.24｜MOS 小訊號近似與失真計算	homework	小訊號操作與模型	Sedra/Smith 8e p.478 (PDF 508), Problem 7.24	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-25	Problem 7.25｜MOS 含通道長度調變之增益計算	homework	小訊號操作與模型	Sedra/Smith 8e p.478 (PDF 508), Problem 7.25	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-26	Problem 7.26｜指定增益與輸出擺幅之 NMOS 設計	homework	小訊號操作與模型	Sedra/Smith 8e p.478 (PDF 508), Problem 7.26	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-27	Problem 7.27｜NMOS 轉導與輸出電阻計算	homework	小訊號操作與模型	Sedra/Smith 8e p.478 (PDF 508), Problem 7.27	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-28	Problem 7.28｜MOS 小訊號參數表補齊	homework	小訊號操作與模型	Sedra/Smith 8e p.478–479 (PDF 508–509), Problem 7.28	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-29	Problem 7.29｜指定 $g_m$ 與 $I_D$ 之 NMOS 寬度設計	homework	小訊號操作與模型	Sedra/Smith 8e p.478 (PDF 508), Problem 7.29	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-30	Problem 7.30｜T 模型分析源極與汲極雙輸出	homework	小訊號操作與模型	Sedra/Smith 8e p.479 (PDF 509), Problem 7.30	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-31	Problem 7.31｜電流源偏壓 CS 放大器增益	homework	小訊號操作與模型	Sedra/Smith 8e p.479 (PDF 509), Problem 7.31	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-32	Problem 7.32｜0.18-μm NMOS 與 PMOS 小訊號參數比較	homework	小訊號操作與模型	Sedra/Smith 8e p.479 (PDF 509), Problem 7.32	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-33	Problem 7.33｜離散 CS 放大器完整直流與小訊號分析	homework	小訊號操作與模型	Sedra/Smith 8e p.479–480 (PDF 509–510), Problem 7.33	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-34	Problem 7.34｜BJT 指數式與小訊號近似誤差表	homework	小訊號操作與模型	Sedra/Smith 8e p.480 (PDF 510), Problem 7.34	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-35	Problem 7.35｜BJT 小訊號增益與指數驗證	homework	小訊號操作與模型	Sedra/Smith 8e p.480 (PDF 510), Problem 7.35	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-36	Problem 7.36｜BJT 小訊號參數 $g_m, r_\pi, r_e$	homework	小訊號操作與模型	Sedra/Smith 8e p.480 (PDF 510), Problem 7.36	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-37	Problem 7.37｜PNP 小訊號參數與輸出振幅	homework	小訊號操作與模型	Sedra/Smith 8e p.480 (PDF 510), Problem 7.37	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-38	Problem 7.38｜指定 $g_m$ 與輸入電阻之最小 $\beta$	homework	小訊號操作與模型	Sedra/Smith 8e p.480 (PDF 510), Problem 7.38	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-39	Problem 7.39｜$\beta$ 與電流漂移下輸入電阻範圍	homework	小訊號操作與模型	Sedra/Smith 8e p.480 (PDF 510), Problem 7.39	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-40	Problem 7.40｜BJT 放大器瞬時波形表示式	homework	小訊號操作與模型	Sedra/Smith 8e p.480 (PDF 510), Problem 7.40	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-41	Problem 7.41｜最大化集極訊號之偏壓條件證明	homework	小訊號操作與模型	Sedra/Smith 8e p.481 (PDF 511), Problem 7.41	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-42	Problem 7.42｜七顆 BJT 小訊號參數表補齊	homework	小訊號操作與模型	Sedra/Smith 8e p.481 (PDF 511), Problem 7.42	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-43	Problem 7.43｜繪製四種 BJT 小訊號等效模型	homework	小訊號操作與模型	Sedra/Smith 8e p.481 (PDF 511), Problem 7.43	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-44	Problem 7.44｜由 T 模型驗證基極輸入電阻 $r_\pi$	homework	小訊號操作與模型	Sedra/Smith 8e p.481 (PDF 511), Problem 7.44	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-45	Problem 7.45｜兩組 T 模型集極電流等價證明	homework	小訊號操作與模型	Sedra/Smith 8e p.481 (PDF 511), Problem 7.45	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-46	Problem 7.46｜混合 $\pi$ 模型增量等效性	homework	小訊號操作與模型	Sedra/Smith 8e p.481 (PDF 511), Problem 7.46	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-47	Problem 7.47｜T 模型增量等效性	homework	小訊號操作與模型	Sedra/Smith 8e p.481 (PDF 511), Problem 7.47	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-48	Problem 7.48｜共基極放大器直流與增益	homework	小訊號操作與模型	Sedra/Smith 8e p.481 (PDF 511), Problem 7.48	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-49	Problem 7.49｜由輸出反推基極小訊號	homework	小訊號操作與模型	Sedra/Smith 8e p.481 (PDF 511), Problem 7.49	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-50	Problem 7.50｜含訊號源內阻之 CE 增益推導	homework	小訊號操作與模型	Sedra/Smith 8e p.481–482 (PDF 511–512), Problem 7.50	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-51	Problem 7.51｜二極體接法 BJT 小訊號電阻	homework	小訊號操作與模型	Sedra/Smith 8e p.482 (PDF 512), Problem 7.51	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-52	Problem 7.52｜射極隨耦器公式推導	homework	小訊號操作與模型	Sedra/Smith 8e p.482 (PDF 512), Problem 7.52	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-53	Problem 7.53｜電流源偏壓 CB 放大器分析	homework	小訊號操作與模型	Sedra/Smith 8e p.482 (PDF 512), Problem 7.53	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-54	Problem 7.54｜PNP 共射極放大器分析	homework	小訊號操作與模型	Sedra/Smith 8e p.482–483 (PDF 512–513), Problem 7.54	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-55	Problem 7.55｜BJT 內稟增益極限	homework	小訊號操作與模型	Sedra/Smith 8e p.483 (PDF 513), Problem 7.55	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-56	Problem 7.56｜75-Ω 阻抗匹配 CB 放大器	homework	小訊號操作與模型	Sedra/Smith 8e p.483 (PDF 513), Problem 7.56	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-57	Problem 7.57｜100-Ω 匹配 CB 放大器設計	homework	小訊號操作與模型	Sedra/Smith 8e p.483 (PDF 513), Problem 7.57	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-58	Problem 7.58｜相分裂器雙輸出增益推導	homework	小訊號操作與模型	Sedra/Smith 8e p.483 (PDF 513), Problem 7.58	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-59	Problem 7.59｜雙埠放大器整體電壓與電流增益	homework	放大器基本組態	Sedra/Smith 8e p.483 (PDF 513), Problem 7.59	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-60	Problem 7.60｜指定損耗規格之雙埠放大器參數	homework	放大器基本組態	Sedra/Smith 8e p.483 (PDF 513), Problem 7.60	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-61	Problem 7.61｜由短路轉導求整體電壓增益	homework	放大器基本組態	Sedra/Smith 8e p.483–484 (PDF 513–514), Problem 7.61	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-62	Problem 7.62｜替代雙埠等效電路證明	homework	放大器基本組態	Sedra/Smith 8e p.484 (PDF 514), Problem 7.62	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-63	Problem 7.63｜含內部回授之非單向放大器分析	homework	放大器基本組態	Sedra/Smith 8e p.484–485 (PDF 514–515), Problem 7.63	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-64	Problem 7.64｜CS 放大器整體電壓增益	homework	放大器基本組態	Sedra/Smith 8e p.485 (PDF 515), Problem 7.64	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-65	Problem 7.65｜CS 放大器參數與輸入振幅	homework	放大器基本組態	Sedra/Smith 8e p.485 (PDF 515), Problem 7.65	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-66	Problem 7.66｜指定增益之 CS 放大器偏壓設計	homework	放大器基本組態	Sedra/Smith 8e p.485 (PDF 515), Problem 7.66	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-67	Problem 7.67｜兩級串接 CS 放大器增益	homework	放大器基本組態	Sedra/Smith 8e p.485 (PDF 515), Problem 7.67	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-68	Problem 7.68｜CE 放大器輸入輸出與線性振幅	homework	放大器基本組態	Sedra/Smith 8e p.485–486 (PDF 515–516), Problem 7.68	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-69	Problem 7.69｜$\beta$ 變異對 CE 增益穩定度影響	homework	放大器基本組態	Sedra/Smith 8e p.485 (PDF 515), Problem 7.69	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-70	Problem 7.70｜兩級串接 CE 放大器增益	homework	放大器基本組態	Sedra/Smith 8e p.485 (PDF 515), Problem 7.70	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-71	Problem 7.71｜源極退化電阻估算	homework	放大器基本組態	Sedra/Smith 8e p.485 (PDF 515), Problem 7.71	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-72	Problem 7.72｜以 $R_s$ 降低 CS 增益設計	homework	放大器基本組態	Sedra/Smith 8e p.485 (PDF 515), Problem 7.72	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-73	Problem 7.73｜由源極退化前後增益反推參數	homework	放大器基本組態	Sedra/Smith 8e p.485 (PDF 515), Problem 7.73	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-74	Problem 7.74｜含射極電阻 CE 放大器分析	homework	放大器基本組態	Sedra/Smith 8e p.485–486 (PDF 515–516), Problem 7.74	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-75	Problem 7.75｜指定輸入電阻與線性度之含 $R_e$ CE 設計	homework	放大器基本組態	Sedra/Smith 8e p.486 (PDF 516), Problem 7.75	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-76	Problem 7.76｜以 $R_e$ 改善 CE 增益對 $\beta$ 穩定度	homework	放大器基本組態	Sedra/Smith 8e p.486 (PDF 516), Problem 7.76	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-77	Problem 7.77｜CG 放大器輸入電阻與增益	homework	放大器基本組態	Sedra/Smith 8e p.486 (PDF 516), Problem 7.77	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-78	Problem 7.78｜由串聯電阻推算 CG 之 $g_m$	homework	放大器基本組態	Sedra/Smith 8e p.486 (PDF 516), Problem 7.78	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-79	Problem 7.79｜50-Ω 阻抗匹配 CB 放大器	homework	放大器基本組態	Sedra/Smith 8e p.486 (PDF 516), Problem 7.79	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-80	Problem 7.80｜電流驅動 CB 放大器輸出	homework	放大器基本組態	Sedra/Smith 8e p.486 (PDF 516), Problem 7.80	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-81	Problem 7.81｜CB 放大器整體增益與線性振幅	homework	放大器基本組態	Sedra/Smith 8e p.486 (PDF 516), Problem 7.81	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-82	Problem 7.82｜源極隨耦器輸出電阻與偏壓設計	homework	放大器基本組態	Sedra/Smith 8e p.486 (PDF 516), Problem 7.82	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-83	Problem 7.83｜源極隨耦器線性擺幅偏壓設計	homework	放大器基本組態	Sedra/Smith 8e p.486 (PDF 516), Problem 7.83	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-84	Problem 7.84｜射極隨耦器最小偏壓電流設計	homework	放大器基本組態	Sedra/Smith 8e p.487 (PDF 517), Problem 7.84	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-85	Problem 7.85｜射極隨耦器雙埠與級間分析	homework	放大器基本組態	Sedra/Smith 8e p.487 (PDF 517), Problem 7.85	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-86	Problem 7.86｜由輸出電阻變化推算射極隨耦增益	homework	放大器基本組態	Sedra/Smith 8e p.487 (PDF 517), Problem 7.86	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-87	Problem 7.87｜Darlington 隨耦器增益與輸出電阻	homework	放大器基本組態	Sedra/Smith 8e p.487 (PDF 517), Problem 7.87	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-88	Problem 7.88｜通用三組態 BJT 放大器公式推導	homework	放大器基本組態	Sedra/Smith 8e p.487 (PDF 517), Problem 7.88	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-89	Problem 7.89｜Early 效應修正 CE 放大器增益	homework	放大器基本組態	Sedra/Smith 8e p.487 (PDF 517), Problem 7.89	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-90	Problem 7.90｜含 $r_o$ 之源極隨耦器增益推導	homework	放大器基本組態	Sedra/Smith 8e p.487 (PDF 517), Problem 7.90	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-91	Problem 7.91｜偏壓電流與 $r_o$ 對 CE 增益影響	homework	放大器基本組態	Sedra/Smith 8e p.487 (PDF 517), Problem 7.91	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-92	Problem 7.92｜單電源四電阻 MOS 偏壓設計	homework	放大器偏壓設計	Sedra/Smith 8e p.487 (PDF 517), Problem 7.92	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-93	Problem 7.93｜雙電源 MOS 偏壓設計	homework	放大器偏壓設計	Sedra/Smith 8e p.488 (PDF 518), Problem 7.93	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-94	Problem 7.94｜製程誤差與短路故障對偏壓電流影響	homework	放大器偏壓設計	Sedra/Smith 8e p.488 (PDF 518), Problem 7.94	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-95	Problem 7.95｜$k_n$ 變異對固定閘壓含 $R_S$ 偏壓影響	homework	放大器偏壓設計	Sedra/Smith 8e p.488 (PDF 518), Problem 7.95	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-96	Problem 7.96｜門檻電壓下降對偏壓影響	homework	放大器偏壓設計	Sedra/Smith 8e p.488 (PDF 518), Problem 7.96	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-97	Problem 7.97｜雙電源 MOS 最大增益偏壓設計	homework	放大器偏壓設計	Sedra/Smith 8e p.488 (PDF 518), Problem 7.97	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-98	Problem 7.98｜PMOS 四電阻分壓偏壓設計	homework	放大器偏壓設計	Sedra/Smith 8e p.488 (PDF 518), Problem 7.98	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-99	Problem 7.99｜電流對 $K$ 的靈敏度函數推導	homework	放大器偏壓設計	Sedra/Smith 8e p.488 (PDF 518), Problem 7.99	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-100	Problem 7.100｜電流對 $V_t$ 的靈敏度函數推導	homework	放大器偏壓設計	Sedra/Smith 8e p.489 (PDF 519), Problem 7.100	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-101	Problem 7.101｜MOS 汲極回授偏壓工作點比較	homework	放大器偏壓設計	Sedra/Smith 8e p.489 (PDF 519), Problem 7.101	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-102	Problem 7.102｜回授偏壓汲極電阻設計	homework	放大器偏壓設計	Sedra/Smith 8e p.489 (PDF 519), Problem 7.102	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-103	Problem 7.103｜分壓式汲極回授偏壓設計	homework	放大器偏壓設計	Sedra/Smith 8e p.489 (PDF 519), Problem 7.103	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-104	Problem 7.104｜固定 $V_{BE}$ BJT 偏壓之敏感度	homework	放大器偏壓設計	Sedra/Smith 8e p.489 (PDF 519), Problem 7.104	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-105	Problem 7.105｜固定 $I_B$ BJT 偏壓之 $\beta$ 誤差	homework	放大器偏壓設計	Sedra/Smith 8e p.489 (PDF 519), Problem 7.105	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-106	Problem 7.106｜單電源四電阻 BJT 偏壓設計	homework	放大器偏壓設計	Sedra/Smith 8e p.489 (PDF 519), Problem 7.106	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-107	Problem 7.107｜BJT 單電源偏壓替代設計	homework	放大器偏壓設計	Sedra/Smith 8e p.490 (PDF 520), Problem 7.107	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-108	Problem 7.108｜限制 $I_E$ 漂移的 $R_B/R_E$ 比值設計	homework	放大器偏壓設計	Sedra/Smith 8e p.490 (PDF 520), Problem 7.108	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-109	Problem 7.109｜雙電源 BJT 偏壓設計	homework	放大器偏壓設計	Sedra/Smith 8e p.490 (PDF 520), Problem 7.109	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-110	Problem 7.110｜雙電源高溫漂移 BJT 偏壓分析	homework	放大器偏壓設計	Sedra/Smith 8e p.490 (PDF 520), Problem 7.110	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-111	Problem 7.111｜集極回授偏壓設計與 $\beta$ 漂移	homework	放大器偏壓設計	Sedra/Smith 8e p.490 (PDF 520), Problem 7.111	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-112	Problem 7.112｜改良型雙電阻回授偏壓設計	homework	放大器偏壓設計	Sedra/Smith 8e p.490 (PDF 520), Problem 7.112	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-113	Problem 7.113｜高增益電流源負載 BJT 偏壓設計	homework	放大器偏壓設計	Sedra/Smith 8e p.490 (PDF 520), Problem 7.113	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-114	Problem 7.114｜BJT 恆流源公式推導	homework	放大器偏壓設計	Sedra/Smith 8e p.491 (PDF 521), Problem 7.114	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-115	Problem 7.115｜$V_{BE}$ 補償型恆流源設計	homework	放大器偏壓設計	Sedra/Smith 8e p.491 (PDF 521), Problem 7.115	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-116	Problem 7.116｜PNP 簡易電流源設計	homework	放大器偏壓設計	Sedra/Smith 8e p.491 (PDF 521), Problem 7.116	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-117	Problem 7.117｜含 $r_o$ 之 CS 放大器整體增益	homework	離散電晶體放大器	Sedra/Smith 8e p.491 (PDF 521), Problem 7.117	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-118	Problem 7.118｜離散 CS 放大器完整分析與源極退化	homework	離散電晶體放大器	Sedra/Smith 8e p.491 (PDF 521), Problem 7.118	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-119	Problem 7.119｜PMOS 離散 CS 放大器設計	homework	離散電晶體放大器	Sedra/Smith 8e p.491–492 (PDF 521–522), Problem 7.119	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-120	Problem 7.120｜同軸電纜匹配之 CS-CG 放大鏈	homework	離散電晶體放大器	Sedra/Smith 8e p.492 (PDF 522), Problem 7.120	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-121	Problem 7.121｜多功能三端 NMOS 放大器分析	homework	離散電晶體放大器	Sedra/Smith 8e p.492 (PDF 522), Problem 7.121	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-122	Problem 7.122｜源極隨耦接 CG 級聯分析	homework	離散電晶體放大器	Sedra/Smith 8e p.493 (PDF 523), Problem 7.122	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-123	Problem 7.123｜MOS 反相回授放大器分析	homework	離散電晶體放大器	Sedra/Smith 8e p.493 (PDF 523), Problem 7.123	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-124	Problem 7.124｜MOS 非反相回授放大器分析	homework	離散電晶體放大器	Sedra/Smith 8e p.493–494 (PDF 523–524), Problem 7.124	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-125	Problem 7.125｜離散 CE 放大器完整分析	homework	離散電晶體放大器	Sedra/Smith 8e p.494 (PDF 524), Problem 7.125	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-126	Problem 7.126｜離散 CE 放大器標準電阻設計	homework	離散電晶體放大器	Sedra/Smith 8e p.494 (PDF 524), Problem 7.126	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-127	Problem 7.127｜電阻位準放大 3 倍對 CE 增益影響	homework	離散電晶體放大器	Sedra/Smith 8e p.494 (PDF 524), Problem 7.127	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-128	Problem 7.128｜電流源偏壓 CE 放大器設計	homework	離散電晶體放大器	Sedra/Smith 8e p.494 (PDF 524), Problem 7.128	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-129	Problem 7.129｜雙電源 CE 放大器設計	homework	離散電晶體放大器	Sedra/Smith 8e p.494–495 (PDF 524–525), Problem 7.129	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-130	Problem 7.130｜兩級級聯離散 CE 放大器分析	homework	離散電晶體放大器	Sedra/Smith 8e p.495 (PDF 525), Problem 7.130	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-131	Problem 7.131｜含未旁路 $R_e$ 之電流源偏壓 CE	homework	離散電晶體放大器	Sedra/Smith 8e p.495 (PDF 525), Problem 7.131	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-132	Problem 7.132｜集極回授含 $R_e$ 之 CE 放大器	homework	離散電晶體放大器	Sedra/Smith 8e p.496 (PDF 526), Problem 7.132	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-133	Problem 7.133｜匹配 75-Ω 之離散 CB 放大器設計	homework	離散電晶體放大器	Sedra/Smith 8e p.496 (PDF 526), Problem 7.133	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-134	Problem 7.134｜射極隨耦器對 $\beta$ 範圍之變化	homework	離散電晶體放大器	Sedra/Smith 8e p.496 (PDF 526), Problem 7.134	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-135	Problem 7.135｜PNP 射極隨耦器完整分析	homework	離散電晶體放大器	Sedra/Smith 8e p.496 (PDF 526), Problem 7.135	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-136	Problem 7.136｜自舉射極隨耦器優勢比較	homework	離散電晶體放大器	Sedra/Smith 8e p.497 (PDF 527), Problem 7.136	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-137	Problem 7.137｜雙級串接射極隨耦器分析	homework	離散電晶體放大器	Sedra/Smith 8e p.497 (PDF 527), Problem 7.137	docs/electronics/practice-source/0032-chapter7-problems.md
+7	elec-ch7-problem-7-138	Problem 7.138｜射極退化拓展 CE 頻寬計算	homework	離散電晶體放大器	Sedra/Smith 8e p.497 (PDF 527), Problem 7.138	docs/electronics/practice-source/0032-chapter7-problems.md
 8	elec-ch8-problem-8-1	Problem 8.1｜基本 NMOS 電流鏡設計	homework	IC 偏壓與電流鏡	Sedra/Smith 8e p.562 (PDF 592), Problem 8.1	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
 8	elec-ch8-problem-8-2	Problem 8.2｜MOS 電流源與輸出電阻	homework	IC 偏壓與電流鏡	Sedra/Smith 8e p.562 (PDF 592), Problem 8.2	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
 8	elec-ch8-problem-8-3	Problem 8.3｜限制變動率之電流源設計	homework	IC 偏壓與電流鏡	Sedra/Smith 8e p.562 (PDF 592), Problem 8.3	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md

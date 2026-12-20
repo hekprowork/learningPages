@@ -1,558 +1,915 @@
----
-title: Chapter 7 電晶體放大器綜合習題（自編）
----
+# 第七章 Problems 7.1–7.138
 
-# Chapter 7 電晶體放大器綜合習題（自編）
+<PracticeProgress :total="138" prefix="elec-ch7-problem-7-" />
 
-<PracticeCard id="elec-ch7-problem-7-1" title="NMOS 放大器 VTC 關鍵轉折點與線性區斜率" type="homework" source="自編習題 · Chapter 7" topic="放大器基本原理與 VTC">
+> 本頁依 Sedra & Smith《Microelectronic Circuits》第 8 版第七章（Transistor Amplifiers）章末習題編目，收錄 **138 題**（Problems 7.1–7.138）。題幹以繁體中文重新整理並標註頁碼來源、關鍵參數與裁切電路圖（`Figure P7.x`），不逐字複製教材英文原文。
 
-一個基本 NMOS 共源極放大器以 $V_{DD}=6\,\mathrm{V}$ 供電，$R_D=2\,\mathrm{k\Omega}$，源極接地。電晶體參數為 $k_n=4\,\mathrm{mA/V^2}$、$V_t=0.8\,\mathrm{V}$，忽略通道長度調變。(a) 求進入三極區的飽和邊界點 $(v_{GS,B}, v_{DS,B})$；(b) 若欲將靜態汲極電壓設於 $V_{DQ}=3.5\,\mathrm{V}$，求所需的直流 $V_{GSQ}$、轉導 $g_m$ 與小訊號電壓增益 $A_v$。
+<PracticeCard id="elec-ch7-problem-7-1" title="Problem 7.1｜MOS 放大器 VTC 主動區端點" type="homework" source="Sedra/Smith 8e p.475 (PDF 505), Problem 7.1" topic="放大器基本原理">
 
-<template #solution>
+**題意整理：** Fig. 7.2(a) 的 MOS 放大器參數為 $V_{DD} = 3\,\text{V}$、$V_t = 0.5\,\text{V}$、$k_n = 10\,\text{mA/V}^2$、$R_D = 15\,\text{k}\Omega$。求 VTC 主動區線段（AB）兩端點座標。
 
-(a) 飽和邊界滿足 $v_{DS,B}=V_{OV,B}=6-\frac{1}{2}(4)(2)V_{OV,B}^2$，整理得 $4V_{OV,B}^2+V_{OV,B}-6=0$。取正根 $V_{OV,B}=(-1+\sqrt{97})/8\approx1.1061\,\mathrm{V}$，故 $v_{GS,B}=0.8+1.1061\approx1.906\,\mathrm{V}$、$v_{DS,B}\approx1.106\,\mathrm{V}$。
-
-(b) $V_{DQ}=3.5\,\mathrm{V}$ 時，$I_{DQ}=(6-3.5)/2=1.25\,\mathrm{mA}$，$V_{OV,Q}=\sqrt{2(1.25)/4}\approx0.7906\,\mathrm{V}$，因此 $V_{GSQ}\approx1.591\,\mathrm{V}$。此時 $g_m=k_nV_{OV,Q}\approx3.162\,\mathrm{mA/V}$，$A_v=-g_mR_D\approx-6.325\,\mathrm{V/V}$。因 $V_{DQ}=3.5\,\mathrm{V}>V_{OV,Q}$，確在飽和區。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-2" title="固定電流下過驅動電壓對轉導與尺寸的取捨" type="homework" source="自編習題 · Chapter 7" topic="MOSFET 轉導設計取捨">
+<PracticeCard id="elec-ch7-problem-7-2" title="Problem 7.2｜指定 VTC 轉折點求 $R_D$" type="homework" source="Sedra/Smith 8e p.475 (PDF 505), Problem 7.2" topic="放大器基本原理">
 
-一顆飽和區 NMOS 必須偏壓於固定直流電流 $I_D=1.0\,\mathrm{mA}$，製程參數 $k_n'=0.25\,\mathrm{mA/V^2}$。分別在 $V_{OV}=0.25\,\mathrm{V}$ 與 $V_{OV}=0.50\,\mathrm{V}$ 兩種設計下，計算所需的寬長比 $W/L$ 與轉導 $g_m$，並說明固定功耗下提高 $g_m$ 所付出的面積代價。
+**題意整理：** Fig. 7.2(a) 設 $V_{DD} = 3\,\text{V}$、$k_n = 5\,\text{mA/V}^2$，欲使端點 B 位於 $V_{DS} = 0.3\,\text{V}$，求 $R_D$；若將電晶體換成 $k_n$ 加倍的元件，求新的 $R_D$。
 
-<template #solution>
-
-利用 $g_m=2I_D/V_{OV}$ 與 $W/L=2I_D/(k_n'V_{OV}^2)$：
-
-- $V_{OV}=0.25\,\mathrm{V}$：$g_m=8.0\,\mathrm{mA/V}$，$W/L=2/(0.25\times0.0625)=128$。
-- $V_{OV}=0.50\,\mathrm{V}$：$g_m=4.0\,\mathrm{mA/V}$，$W/L=2/(0.25\times0.25)=32$。
-
-在固定偏壓電流下，欲將 $g_m$ 提高為 $2$ 倍，必須將 $V_{OV}$ 減半，而 $W/L$ 需放大為原來的 $4$ 倍（面積與寄生電容同步增加）。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-3" title="MOSFET 小訊號波形與二階失真比例估算" type="homework" source="自編習題 · Chapter 7" topic="MOSFET 小訊號與失真">
+<PracticeCard id="elec-ch7-problem-7-3" title="Problem 7.3｜MOS 偏壓點 Q 與負向輸出擺幅" type="homework" source="Sedra/Smith 8e p.475 (PDF 505), Problem 7.3" topic="放大器基本原理">
 
-一個源極接地的 NMOS 放大器以 $V_{DD}=5\,\mathrm{V}$ 供電，$R_D=4\,\mathrm{k\Omega}$，電晶體參數為 $k_n=4\,\mathrm{mA/V^2}$、$V_t=1.0\,\mathrm{V}$、$V_A=50\,\mathrm{V}$。閘極施加 $v_{GS}(t)=1.5+0.05\sin(\omega t)\,\mathrm{V}$。(a) 直流分析忽略通道長度調變，求 $I_D$ 與 $V_D$；(b) 納入 $r_o$ 求小訊號電壓增益 $A_v$ 與輸出交流振幅；(c) 估算汲極電流中二次諧波成分與基頻成分振幅之比（$\hat{V}_{gs}/(4V_{OV})$）。
+**題意整理：** 參考 Fig. 7.3，欲偏壓於 $V_{OV} = 0.2\,\text{V}$、$V_{DS} = 1\,\text{V}$（$V_{DD} = 3\,\text{V}, V_t = 0.5\,\text{V}, k_n = 10\,\text{mA/V}^2$）。求 $R_D$、端點 B 座標、小訊號電壓增益、最大允許負向輸出擺幅及對應輸入峰值。
 
-<template #solution>
-
-(a) $V_{OV}=1.5-1.0=0.5\,\mathrm{V}$，故 $I_D=\frac{1}{2}(4)(0.5)^2=0.50\,\mathrm{mA}$，$V_D=5-(0.5)(4)=3.0\,\mathrm{V}$。
-
-(b) $g_m=k_nV_{OV}=2.0\,\mathrm{mA/V}$，$r_o=V_A/I_D=50/0.5=100\,\mathrm{k\Omega}$。小訊號增益 $A_v=-g_m(R_D\parallel r_o)=-2(4\parallel100)\approx-7.692\,\mathrm{V/V}$，故輸出交流振幅為 $7.692\times0.05\approx0.3846\,\mathrm{V}$。
-
-(c) 展開 $i_D=\frac{1}{2}k_n(V_{OV}+\hat{V}_{gs}\sin\omega t)^2$，基頻振幅為 $k_nV_{OV}\hat{V}_{gs}$，二次諧波振幅為 $\frac{1}{4}k_n\hat{V}_{gs}^2$，兩者比值為 $\hat{V}_{gs}/(4V_{OV})=0.05/2.0=2.5\%$。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-4" title="固定集極電流下 beta 變動對小訊號參數的影響" type="homework" source="自編習題 · Chapter 7" topic="BJT 小訊號模型">
+<PracticeCard id="elec-ch7-problem-7-4" title="Problem 7.4｜由增益反推 MOS 偏壓點" type="homework" source="Sedra/Smith 8e p.475 (PDF 505), Problem 7.4" topic="放大器基本原理">
 
-一顆主動區 NPN 電晶體以定電流源偏壓於 $I_C=2.0\,\mathrm{mA}$，Early 電壓 $V_A=80\,\mathrm{V}$，熱電壓 $V_T=25\,\mathrm{mV}$。分別針對 $\beta=50$ 與 $\beta=200$ 兩顆元件，計算 $g_m$、$r_o$、$r_\pi$ 與 $r_e$，並指出哪些參數對 $\beta$ 敏感。
+**題意整理：** Fig. 7.4(a) 在 $V_{DD} = 2\,\text{V}$ 時最大增益量值為 $14\,\text{V/V}$。求使電壓增益為 $-12\,\text{V/V}$ 的 $V_{OV}$ 與 $V_{DS}$。
 
-<template #solution>
-
-$g_m=2.0/0.025=80\,\mathrm{mA/V}$ 與 $r_o=80/2.0=40\,\mathrm{k\Omega}$ 皆僅取決於 $I_C$，與 $\beta$ 無關。
-
-- $\beta=50$：$r_\pi=50/80=625\,\Omega$，$\alpha=50/51\approx0.9804$，$r_e=\alpha/g_m\approx12.26\,\Omega$。
-- $\beta=200$：$r_\pi=200/80=2.50\,\mathrm{k\Omega}$，$\alpha=200/201\approx0.9950$，$r_e=\alpha/g_m\approx12.44\,\Omega$。
-
-$\beta$ 增加為 $4$ 倍時，$r_\pi$ 同步增為 $4$ 倍；$r_e$ 僅微幅變動約 $1.5\%$，而 $g_m$ 與 $r_o$ 保持不變。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-5" title="同偏壓電流下 MOSFET 與 BJT 放大能力比較" type="homework" source="自編習題 · Chapter 7" topic="MOSFET 與 BJT 小訊號比較">
+<PracticeCard id="elec-ch7-problem-7-5" title="Problem 7.5｜MOS 放大器 VTC、增益與失真誤差" type="homework" source="Sedra/Smith 8e p.475 (PDF 505), Problem 7.5" topic="放大器基本原理">
 
-在相同直流偏壓電流 $1.0\,\mathrm{mA}$ 下，比較一顆 MOSFET（$V_{OV}=0.25\,\mathrm{V}$、$V_A=25\,\mathrm{V}$）與一顆 BJT（$\beta=100$、$V_T=25\,\mathrm{mV}$、$V_A=100\,\mathrm{V}$）之轉導 $g_m$、輸出電阻 $r_o$、本質增益 $A_0$ 與中頻小訊號輸入電阻（指閘極／基極端）。
+**題意整理：** Fig. 7.4(a) 設 $V_{DD} = 5\,\text{V}$、$R_D = 24\,\text{k}\Omega$、$k'_n(W/L) = 1\,\text{mA/V}^2$、$V_t = 1\,\text{V}$。(a) 求端點 A、B 座標。(b) 在 $V_{OV} = 0.5\,\text{V}$ 下求 Q 點座標、$I_D$ 與增量增益 $A_v$。(c) 求維持飽和的最大輸入正弦波振幅、輸出振幅及與小訊號增益的百分比差異。
 
-<template #solution>
-
-- **MOSFET**：$g_m=2(1)/0.25=8.0\,\mathrm{mA/V}$，$r_o=25/1=25\,\mathrm{k\Omega}$，$A_0=200\,\mathrm{V/V}$，低中頻輸入電阻 $R_{\mathrm{in}}\to\infty$。
-- **BJT**：$g_m=1/0.025=40\,\mathrm{mA/V}$，$r_o=100/1=100\,\mathrm{k\Omega}$，$A_0=4000\,\mathrm{V/V}$，基極輸入電阻 $r_\pi=100/40=2.5\,\mathrm{k\Omega}$。
-
-在相同直流電流下，BJT 擁有 $5$ 倍的轉導與 $20$ 倍的本質增益，但須承擔有限的基極輸入電阻；MOSFET 則具備極高的閘極輸入電阻。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-6" title="電容耦合分壓偏壓共源極放大器完整分析" type="homework" source="自編習題 · Chapter 7" topic="離散式 CS 放大器">
+<PracticeCard id="elec-ch7-problem-7-6" title="Problem 7.6｜由直流與小訊號量測反推 MOS 參數" type="homework" source="Sedra/Smith 8e p.475 (PDF 505), Problem 7.6" topic="放大器基本原理">
 
-如圖所示之分壓偏壓 NMOS 共源極放大器，採用 $V_{DD}=12\,\mathrm{V}$ 供電，電阻值為 $R_{G1}=3\,\mathrm{M\Omega}$、$R_{G2}=1\,\mathrm{M\Omega}$、$R_D=4\,\mathrm{k\Omega}$、$R_S=1\,\mathrm{k\Omega}$、$R_L=12\,\mathrm{k\Omega}$、$R_{\mathrm{sig}}=50\,\mathrm{k\Omega}$。所有電容在中頻段均視為短路。電晶體參數為 $k_n=2\,\mathrm{mA/V^2}$、$V_t=1\,\mathrm{V}$、$V_A=100\,\mathrm{V}$。
+**題意整理：** 某 NMOS 放大器 $R_D = 20\,\text{k}\Omega$。實測 $V_{RD} = 2\,\text{V}$、$V_{GS} = 0.75\,\text{V}$，小訊號增益為 $-16\,\text{V/V}$。求 $V_t$；若 $k'_n = 400\,\mu\text{A/V}^2$，求 $W/L$。
 
-![自編分壓偏壓共源極放大器電路](../assets/images/ch7-original-p6.svg)
-
-(a) 忽略通道長度調變求直流工作點 $(I_D, V_S, V_D)$ 並驗證飽和區；  
-(b) 納入 $r_o$ 求中頻段之 $R_{\mathrm{in}}$、$R_o$（不含 $R_L$）、$A_v$ 與整體電壓增益 $G_v$。
-
-<template #solution>
-
-(a) 直流下 $I_G=0$，分壓得 $V_G=12\times\frac{1}{3+1}=3.0\,\mathrm{V}$，$V_{GS}=3-I_DR_S=3-I_D$（$I_D$ 單位為 $\mathrm{mA}$）。代入飽和電流式：
-
-$$
-I_D=\frac{1}{2}(2)(3-I_D-1)^2=(2-I_D)^2 \implies I_D^2-5I_D+4=0
-$$
-
-解得 $I_D=1.0\,\mathrm{mA}$ 或 $4.0\,\mathrm{mA}$；後者使 $V_{GS}=-1\,\mathrm{V}<V_t$ 不合理，故取 $I_D=1.0\,\mathrm{mA}$。得 $V_S=1.0\,\mathrm{V}$、$V_{GS}=2.0\,\mathrm{V}$、$V_{OV}=1.0\,\mathrm{V}$、$V_D=12-4(1)=8.0\,\mathrm{V}$。因 $V_{DS}=7.0\,\mathrm{V}>V_{OV}$，確在飽和區。
-
-(b) 小訊號參數：$g_m=k_nV_{OV}=2.0\,\mathrm{mA/V}$，$r_o=100/1=100\,\mathrm{k\Omega}$。$C_S$ 將源極交流接地，故
-
-$$
-R_{\mathrm{in}}=R_{G1}\parallel R_{G2}=3\parallel1=750\,\mathrm{k\Omega},\qquad R_o=R_D\parallel r_o=4\parallel100\approx3.846\,\mathrm{k\Omega}
-$$
-
-$$
-A_v=-g_m(R_D\parallel R_L\parallel r_o)=-2(4\parallel12\parallel100)\approx-5.825\,\mathrm{V/V}
-$$
-
-$$
-G_v=\frac{750}{750+50}(-5.8252)\approx-5.461\,\mathrm{V/V}
-$$
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-7" title="源極旁路與未旁路 CS 放大器的增益與線性範圍比較" type="homework" source="自編習題 · Chapter 7" topic="源極退化 CS 放大器">
+<PracticeCard id="elec-ch7-problem-7-7" title="Problem 7.7｜MOS 負向輸出擺幅與增益權衡" type="homework" source="Sedra/Smith 8e p.475 (PDF 505), Problem 7.7" topic="放大器基本原理">
 
-一個共源極放大器的電晶體偏壓於 $V_{OV}=0.4\,\mathrm{V}$、$g_m=3\,\mathrm{mA/V}$、$r_o=\infty$，元件為 $R_D=5\,\mathrm{k\Omega}$、$R_L=10\,\mathrm{k\Omega}$、$R_S=500\,\Omega$。比較「$R_S$ 完全旁路」與「$R_S$ 完全未旁路」兩種情況下的 (a) 帶載電壓增益 $A_v$；(b) 在維持小訊號條件 $|v_{gs}|\le0.2V_{OV}$ 下，允許的最大輸入振幅 $|v_i|_{\max}$ 與對應的輸出振幅 $|v_o|_{\max}$。
+**題意整理：** 證明維持飽和時最大負向輸出峰值滿足 $\hat{v}_o = (V_{DS}-V_{OV})/(1 + 1/|A_v|)$。對 $V_{DD}=5\,\text{V}, V_{OV}=0.5\,\text{V}$ 列出 $V_{DS}=1, 1.5, 2, 2.5\,\text{V}$ 的 $A_v, \hat{v}_o, \hat{v}_i$；若 $k'_n(W/L)=1\,\text{mA/V}^2$，求 $V_{DS}=1\,\text{V}$ 時的 $I_D, R_D$。
 
-<template #solution>
-
-等效負載 $R_L'=R_D\parallel R_L=5\parallel10=3.333\,\mathrm{k\Omega}$，且 $|v_{gs}|_{\max}=0.2(0.4)=80\,\mathrm{mV}$。
-
-- **完全旁路**：$A_v=-g_mR_L'=-10.0\,\mathrm{V/V}$；$|v_i|_{\max}=|v_{gs}|_{\max}=80\,\mathrm{mV}$，$|v_o|_{\max}=10\times0.08=0.80\,\mathrm{V}$。
-- **完全未旁路**：退化因子 $1+g_mR_S=1+3(0.5)=2.5$，故 $A_v=-10/2.5=-4.0\,\mathrm{V/V}$；$|v_i|_{\max}=2.5\times80=200\,\mathrm{mV}$，$|v_o|_{\max}=4\times0.20=0.80\,\mathrm{V}$。
-
-未旁路源極電阻雖將增益縮減為 $1/2.5$，但能容許 $2.5$ 倍的輸入訊號，並在相同線性失真門檻下維持相同的最大線性輸出振幅。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-8" title="汲極回授偏壓 CS 放大器的輸入電阻與增益" type="homework" source="自編習題 · Chapter 7" topic="汲極回授偏壓 CS">
+<PracticeCard id="elec-ch7-problem-7-8" title="Problem 7.8｜指定輸出擺幅下最大增益 MOS 設計" type="homework" source="Sedra/Smith 8e p.475 (PDF 505), Problem 7.8" topic="放大器基本原理">
 
-一個汲極回授偏壓 NMOS 放大器以 $V_{DD}=9\,\mathrm{V}$ 供電，源極接地，$R_D=6\,\mathrm{k\Omega}$，閘極透過回授電阻 $R_G=100\,\mathrm{k\Omega}$ 接至汲極。電晶體參數為 $k_n=0.5\,\mathrm{mA/V^2}$、$V_t=1.0\,\mathrm{V}$、$r_o=\infty$。輸入端以耦合電容接至 $R_{\mathrm{sig}}=10\,\mathrm{k\Omega}$ 訊號源，輸出端以耦合電容接至 $R_L=12\,\mathrm{k\Omega}$。(a) 求直流工作點 $(I_D, V_D)$ 與 $g_m$；(b) 考慮回授電阻 $R_G$ 的交流電流，求精確的 $A_v$、輸入電阻 $R_{\mathrm{in}}$ 與整體增益 $G_v$。
+**題意整理：** 設計 Fig. 7.4(a) 在 $V_{DD} = 2\,\text{V}$、$V_{OV} \simeq 0.2\,\text{V}$ 下允許至少 $\pm 0.2\,\text{V}$ 輸出擺幅並最大化增益。求 $V_{DS}$、增益與對應 $\hat{v}_{gs}$，以及 $I_D=100\,\mu\text{A}, k'_n=400\,\mu\text{A/V}^2$ 時的 $R_D$ 與 $W/L$。
 
-<template #solution>
-
-(a) 直流下 $I_G=0$，故 $V_{GS}=V_D=9-6I_D$。代入飽和電流式：
-
-$$
-I_D=\frac{1}{2}(0.5)(9-6I_D-1)^2=(4-3I_D)^2 \implies 9I_D^2-25I_D+16=0
-$$
-
-因式分解為 $(I_D-1)(9I_D-16)=0$。$I_D=16/9\,\mathrm{mA}$ 會使 $V_D<V_t$，故唯一合理解為 $I_D=1.0\,\mathrm{mA}$、$V_D=V_{GS}=3.0\,\mathrm{V}$、$V_{OV}=2.0\,\mathrm{V}$、$g_m=k_nV_{OV}=1.0\,\mathrm{mA/V}$。
-
-(b) 中頻等效負載 $R_L'=R_D\parallel R_L=6\parallel12=4\,\mathrm{k\Omega}$。對汲極節點列 KCL：
-
-$$
-\frac{v_o-v_i}{R_G}+g_mv_i+\frac{v_o}{R_L'}=0 \implies A_v=\frac{v_o}{v_i}=-\left(g_m-\frac{1}{R_G}\right)(R_G\parallel R_L')
-$$
-
-代入 $g_m=1\,\mathrm{mA/V}$、$R_G=100\,\mathrm{k\Omega}$、$R_G\parallel R_L'=100\parallel4=3.8462\,\mathrm{k\Omega}$：
-
-$$
-A_v=-(1-0.01)(3.8462)\approx-3.808\,\mathrm{V/V}
-$$
-
-由米勒等效得輸入電阻 $R_{\mathrm{in}}=\frac{R_G}{1-A_v}=\frac{100}{1+3.8077}\approx20.80\,\mathrm{k\Omega}$，整體增益 $G_v=\frac{20.80}{30.80}(-3.8077)\approx-2.571\,\mathrm{V/V}$。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-9" title="含有限 ro 的共閘極放大器精確分析" type="homework" source="自編習題 · Chapter 7" topic="共閘極放大器 (CG)">
+<PracticeCard id="elec-ch7-problem-7-9" title="Problem 7.9｜二極體接法 NMOS 負載線性放大器" type="homework" source="Sedra/Smith 8e p.475–476 (PDF 505–506), Problem 7.9" topic="放大器基本原理">
 
-一個共閘極（CG）放大器的參數為 $g_m=4\,\mathrm{mA/V}$、$r_o=20\,\mathrm{k\Omega}$、$R_D=5\,\mathrm{k\Omega}$、$R_L=5\,\mathrm{k\Omega}$、$R_{\mathrm{sig}}=200\,\Omega$。(a) 納入有限 $r_o$ 推導並計算精確輸入電阻 $R_{\mathrm{in}}$，並與忽略 $r_o$ 時的 $1/g_m$ 比較；(b) 求精確的帶載電壓增益 $A_v$ 與整體電壓增益 $G_v$。
+**題意整理：** Fig. P7.9 以二極體接法 $Q_2$ 取代 $R_D$。證明 $Q_1$ 在 $V_{t1} \le v_I \le v_O + V_{t1}$ 區間處於飽和區並推導線性輸出 $v_O$ 公式；若 $(W/L)_1 = 50/0.5$、$(W/L)_2 = 5/0.5$，求電壓增益。
 
-<template #solution>
+![Figure P7.9 二極體負載 NMOS 放大器](../assets/images/ch7-fig-p7-9.png)
 
-等效交流負載 $R_L'=R_D\parallel R_L=2.5\,\mathrm{k\Omega}$。
-
-(a) 閘極交流接地時，$v_{gs}=-v_i$，對汲極列 KCL 得 $\frac{v_o-v_i}{r_o}+\frac{v_o}{R_L'}-g_mv_i=0$，因此 $A_v=\frac{(1+g_mr_o)R_L'}{r_o+R_L'}$。又輸入電流 $i_i=v_o/R_L'$，故
-
-$$
-R_{\mathrm{in}}=\frac{v_i}{i_i}=\frac{R_L'}{A_v}=\frac{r_o+R_L'}{1+g_mr_o}=\frac{20+2.5}{1+80}\approx277.8\,\Omega
-$$
-
-相較忽略 $r_o$ 時的 $1/g_m=250\,\Omega$，輸入電阻因負載經 $r_o$ 反射而高出約 $11.1\%$。
-
-(b) $A_v=R_L'/R_{\mathrm{in}}=2500/277.78=9.00\,\mathrm{V/V}$；整體增益 $G_v=\frac{277.78}{277.78+200}(9.00)\approx5.233\,\mathrm{V/V}$。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-10" title="源極跟隨器驅動低阻負載的增益與輸出電阻" type="homework" source="自編習題 · Chapter 7" topic="源極跟隨器 (CD)">
+<PracticeCard id="elec-ch7-problem-7-10" title="Problem 7.10｜CE 放大器增益與最大負向擺幅" type="homework" source="Sedra/Smith 8e p.476 (PDF 506), Problem 7.10" topic="放大器基本原理">
 
-一個 NMOS 源極跟隨器具有 $g_m=4\,\mathrm{mA/V}$、$r_o=50\,\mathrm{k\Omega}$、$R_G=1\,\mathrm{M\Omega}$、$R_{\mathrm{sig}}=10\,\mathrm{k\Omega}$，並透過大耦合電容驅動低阻負載 $R_L=500\,\Omega$。求帶載電壓增益 $A_v$、整體電壓增益 $G_v$ 與輸出電阻 $R_o$（不含 $R_L$）。
+**題意整理：** Fig. 7.6 的 BJT 放大器操作於 $V_{CC} = +3\,\text{V}$、$V_{CE} = +0.5\,\text{V}$。求電壓增益、不進入飽和的最大負向輸出擺幅與對應最大輸入訊號。
 
-<template #solution>
-
-等效負載 $R_L'=R_L\parallel r_o=0.5\parallel50\approx0.49505\,\mathrm{k\Omega}$。
-
-$$
-A_v=\frac{g_mR_L'}{1+g_mR_L'}=\frac{4(0.49505)}{1+4(0.49505)}\approx0.6645\,\mathrm{V/V}
-$$
-
-$$
-G_v=\frac{1000}{1010}(0.6645)\approx0.6579\,\mathrm{V/V},\qquad R_o=\frac{1}{g_m}\parallel r_o=250\,\Omega\parallel50\,\mathrm{k\Omega}\approx248.8\,\Omega
-$$
-
-由於 $1/g_m=250\,\Omega$ 已達 $R_L$ 的一半，源極跟隨器驅動 $500\,\Omega$ 負載時仍有明顯的分壓衰減。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-11" title="PMOS 共源極放大器的直流偏壓與小訊號分析" type="homework" source="自編習題 · Chapter 7" topic="PMOS 共源極放大器">
+<PracticeCard id="elec-ch7-problem-7-11" title="Problem 7.11｜不同集極偏壓電流下增益與擺幅表" type="homework" source="Sedra/Smith 8e p.476 (PDF 506), Problem 7.11" topic="放大器基本原理">
 
-一個分壓偏壓 PMOS 共源極放大器以 $V_{DD}=9\,\mathrm{V}$ 供電：閘極由 $R_{G1}=300\,\mathrm{k\Omega}$（接 $V_{DD}$）與 $R_{G2}=600\,\mathrm{k\Omega}$（接地）偏壓；源極經 $R_S=1\,\mathrm{k\Omega}$（並聯大旁路電容 $C_S$）接至 $V_{DD}$；汲極經 $R_D=4\,\mathrm{k\Omega}$ 接地。輸入與輸出分別以大耦合電容接至 $R_{\mathrm{sig}}=20\,\mathrm{k\Omega}$ 與 $R_L=12\,\mathrm{k\Omega}$。電晶體參數為 $k_p=2\,\mathrm{mA/V^2}$、$|V_{tp}|=1\,\mathrm{V}$、$r_o=\infty$。求直流工作點 $(I_D, V_S, V_D)$ 與中頻段之 $R_{\mathrm{in}}$、$A_v$、$G_v$。
+**題意整理：** Fig. 7.6 設 $V_{CC} = +5\,\text{V}$、$R_C = 1\,\text{k}\Omega$。在 $I_C = 0.5, 1, 2.5, 4, 4.5\,\text{mA}$ 下分別求 $V_{CE}$、電壓增益與最大正／負向輸出擺幅。
 
-<template #solution>
-
-**直流分析**：$V_G=9\times\frac{600}{900}=6.0\,\mathrm{V}$，$V_S=9-I_DR_S=9-I_D$，故 $V_{SG}=V_S-V_G=3-I_D$。代入 PMOS 飽和式：
-
-$$
-I_D=\frac{1}{2}(2)(3-I_D-1)^2=(2-I_D)^2 \implies I_D=1.0\,\mathrm{mA}
-$$
-
-得 $V_S=8.0\,\mathrm{V}$、$V_{SG}=2.0\,\mathrm{V}$、$V_{OV}=1.0\,\mathrm{V}$、$V_D=I_DR_D=4.0\,\mathrm{V}$。因 $V_{SD}=4.0\,\mathrm{V}>V_{OV}$，確在飽和區。
-
-**小訊號分析**：$g_m=k_pV_{OV}=2.0\,\mathrm{mA/V}$。PMOS 的中頻小訊號模型與 NMOS 相同，$R_{\mathrm{in}}=300\parallel600=200\,\mathrm{k\Omega}$，
-
-$$
-A_v=-g_m(R_D\parallel R_L)=-2(4\parallel12)=-6.0\,\mathrm{V/V},\qquad G_v=\frac{200}{220}(-6)\approx-5.455\,\mathrm{V/V}
-$$
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-12" title="離散式分壓偏壓 CE 放大器含 ro 完整分析" type="homework" source="自編習題 · Chapter 7" topic="離散式 CE 放大器">
+<PracticeCard id="elec-ch7-problem-7-12" title="Problem 7.12｜指定輸入峰值下最大化輸出擺幅" type="homework" source="Sedra/Smith 8e p.476 (PDF 506), Problem 7.12" topic="放大器基本原理">
 
-一個分壓偏壓 NPN 共射極放大器採 $V_{CC}=15\,\mathrm{V}$ 供電，$R_1=80\,\mathrm{k\Omega}$、$R_2=20\,\mathrm{k\Omega}$、$R_E=1.5\,\mathrm{k\Omega}$（完全旁路）、$R_C=4\,\mathrm{k\Omega}$、$R_L=4\,\mathrm{k\Omega}$、$R_{\mathrm{sig}}=1\,\mathrm{k\Omega}$。已知 $\beta=100$、$V_{BE}=0.7\,\mathrm{V}$、$V_A=100\,\mathrm{V}$、$V_T=25\,\mathrm{mV}$。(a) 直流分析忽略 Early 效應求 $I_C$ 與 $V_C$；(b) 納入 $r_o$ 求中頻段 $R_{\mathrm{in}}$、$R_o$（不含 $R_L$）、$A_v$ 與 $G_v$。
+**題意整理：** Fig. 7.6 設 $V_{CC} = +3\,\text{V}$、輸入峰值 $\hat{v}_{be} = 5\,\text{mV}$。求在 $v_{CE} \ge 0.3\,\text{V}$ 下可獲得最大輸出振幅的偏壓點 $V_{CE}$、輸出峰值與增益。
 
-<template #solution>
-
-(a) $V_{TH}=15\times\frac{20}{100}=3.0\,\mathrm{V}$，$R_{TH}=80\parallel20=16\,\mathrm{k\Omega}$。
-
-$$
-I_B=\frac{3.0-0.7}{16+101(1.5)}=\frac{2.3}{167.5}\approx13.73\,\mu\mathrm{A},\qquad I_C=100I_B\approx1.373\,\mathrm{mA}
-$$
-
-$V_E=101I_B(1.5)\approx2.080\,\mathrm{V}$，$V_C=15-1.3731(4)\approx9.508\,\mathrm{V}>V_B\approx2.780\,\mathrm{V}$，為主動區。
-
-(b) $g_m=1.3731/0.025\approx54.93\,\mathrm{mA/V}$，$r_\pi=100/54.925\approx1.821\,\mathrm{k\Omega}$，$r_o=100/1.3731\approx72.83\,\mathrm{k\Omega}$。
-
-$$
-R_{\mathrm{in}}=16\parallel1.8207\approx1.635\,\mathrm{k\Omega},\qquad R_o=4\parallel72.83\approx3.792\,\mathrm{k\Omega}
-$$
-
-$$
-A_v=-g_m(R_C\parallel R_L\parallel r_o)=-54.925(2\parallel72.83)\approx-106.9\,\mathrm{V/V}
-$$
-
-$$
-G_v=\frac{1.6346}{2.6346}(-106.915)\approx-66.33\,\mathrm{V/V}
-$$
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-13" title="含部分旁路射極電阻的 CE 放大器完整分析" type="homework" source="自編習題 · Chapter 7" topic="部分旁路 CE 放大器">
+<PracticeCard id="elec-ch7-problem-7-13" title="Problem 7.13｜低壓 BJT 放大器增益極限比較" type="homework" source="Sedra/Smith 8e p.476 (PDF 506), Problem 7.13" topic="放大器基本原理">
 
-如圖所示之部分旁路 NPN 共射極放大器以 $V_{CC}=12\,\mathrm{V}$ 供電，$R_1=75\,\mathrm{k\Omega}$、$R_2=25\,\mathrm{k\Omega}$、$R_{E1}=200\,\Omega$（未旁路）、$R_{E2}=1.8\,\mathrm{k\Omega}$（由 $C_E$ 旁路）、$R_C=3.6\,\mathrm{k\Omega}$、$R_L=7.2\,\mathrm{k\Omega}$、$R_{\mathrm{sig}}=1\,\mathrm{k\Omega}$。已知 $\beta=100$、$V_{BE}=0.7\,\mathrm{V}$、$V_T=25\,\mathrm{mV}$、$r_o=\infty$。
+**題意整理：** 對 $V_{CC} = 1.0, 1.5, 2.0, 3.0\,\text{V}$（$V_{CE\text{sat}} = 0.3\,\text{V}$），分別求最大可能增益、偏壓於 $V_{CE} = V_{CC}/2$ 時的增益，以及需保留 $0.4\,\text{V}$ 負向擺幅時的偏壓 $V_{CE}$ 與增益。
 
-![自編部分旁路射極退化 CE 放大器電路](../assets/images/ch7-original-p13.svg)
-
-(a) 求直流工作點 $(I_C, V_C)$ 並驗證主動區；(b) 求中頻段 $R_{ib}$、$R_{\mathrm{in}}$、$A_v$ 與整體電壓增益 $G_v$。
-
-<template #solution>
-
-(a) 直流下 $R_{E,\mathrm{DC}}=R_{E1}+R_{E2}=2.0\,\mathrm{k\Omega}$，$V_{TH}=12\times\frac{25}{100}=3.0\,\mathrm{V}$，$R_{TH}=75\parallel25=18.75\,\mathrm{k\Omega}$。
-
-$$
-I_B=\frac{3.0-0.7}{18.75+101(2.0)}=\frac{2.3}{220.75}\approx10.42\,\mu\mathrm{A},\qquad I_C\approx1.042\,\mathrm{mA}
-$$
-
-$V_E=101I_B(2.0)\approx2.105\,\mathrm{V}$，$V_C=12-1.0419(3.6)\approx8.249\,\mathrm{V}>V_B\approx2.805\,\mathrm{V}$，確在主動區。
-
-(b) $g_m=1.0419/0.025\approx41.68\,\mathrm{mA/V}$，$r_\pi=100/41.676\approx2.400\,\mathrm{k\Omega}$。中頻下僅 $R_{E1}=200\,\Omega$ 留在交流路徑：
-
-$$
-R_{ib}=r_\pi+(\beta+1)R_{E1}=2.400+101(0.2)\approx22.60\,\mathrm{k\Omega},\qquad R_{\mathrm{in}}=18.75\parallel22.60\approx10.25\,\mathrm{k\Omega}
-$$
-
-等效交流負載 $R_L'=3.6\parallel7.2=2.4\,\mathrm{k\Omega}$，故
-
-$$
-A_v=-\frac{\beta R_L'}{R_{ib}}=-\frac{100(2.4)}{22.60}\approx-10.62\,\mathrm{V/V},\qquad G_v=\frac{10.248}{11.248}(-10.620)\approx-9.676\,\mathrm{V/V}
-$$
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-14" title="集極回授偏壓 CE 放大器的交流輸入電阻與增益" type="homework" source="自編習題 · Chapter 7" topic="集極回授偏壓 CE">
+<PracticeCard id="elec-ch7-problem-7-14" title="Problem 7.14｜最小供電電壓 $V_{CC}$ 公式與數值" type="homework" source="Sedra/Smith 8e p.476 (PDF 506), Problem 7.14" topic="放大器基本原理">
 
-一個集極回授偏壓 NPN 放大器以 $V_{CC}=10\,\mathrm{V}$ 供電，射極接地，$R_C=3\,\mathrm{k\Omega}$，基極經 $R_B=162\,\mathrm{k\Omega}$ 接回集極。輸入與輸出以大耦合電容分別接至 $R_{\mathrm{sig}}=1\,\mathrm{k\Omega}$ 與 $R_L=6\,\mathrm{k\Omega}$。已知 $\beta=100$、$V_{BE}=0.7\,\mathrm{V}$、$V_T=25\,\mathrm{mV}$、$r_o=\infty$。(a) 求直流工作點 $(I_B, I_C, V_C)$；(b) 考慮回授電阻 $R_B$ 的交流米勒效應，求中頻段之 $A_v$、$R_{\mathrm{in}}$ 與 $G_v$。
+**題意整理：** 證明 Fig. 7.6 需提供峰值 $P$ 輸出與增益 $A_v$ 時的最小供電電壓為 $V_{CC} = V_{CE\text{sat}} + P + |A_v|V_T$，並計算題列 7 組 $(A_v, P)$（情況 a–g）所需取至 $0.5\,\text{V}$ 的 $V_{CC}$。
 
-<template #solution>
-
-(a) 由集極回授迴路 $10=(\beta+1)I_BR_C+I_BR_B+0.7$：
-
-$$
-I_B=\frac{9.3}{162+101(3)}=\frac{9.3}{465}=20.0\,\mu\mathrm{A},\qquad I_C=2.00\,\mathrm{mA}
-$$
-
-$V_C=10-2.02(3)=3.94\,\mathrm{V}>0.7\,\mathrm{V}$，確在主動區。
-
-(b) $g_m=2.00/0.025=80\,\mathrm{mA/V}$，$r_\pi=100/80=1.25\,\mathrm{k\Omega}$，$R_L'=3\parallel6=2.0\,\mathrm{k\Omega}$。對集極節點列 KCL：
-
-$$
-A_v=-\left(g_m-\frac{1}{R_B}\right)(R_B\parallel R_L')=-\left(80-\frac{1}{162}\right)(162\parallel2)\approx-158.0\,\mathrm{V/V}
-$$
-
-受米勒效應影響，$R_B$ 等效並聯於輸入端為 $R_B/(1-A_v)=162/159.04\approx1.019\,\mathrm{k\Omega}$，故
-
-$$
-R_{\mathrm{in}}=r_\pi\parallel\frac{R_B}{1-A_v}=1.25\parallel1.0186\approx561.3\,\Omega,\qquad G_v=\frac{0.5613}{1.5613}(-158.04)\approx-56.81\,\mathrm{V/V}
-$$
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-15" title="考量 ro 時帶射極退化 CE 放大器的輸出電阻" type="homework" source="自編習題 · Chapter 7" topic="射極退化輸出電阻">
+<PracticeCard id="elec-ch7-problem-7-15" title="Problem 7.15｜戴維寧等效轉換求 CE 增益" type="homework" source="Sedra/Smith 8e p.476–477 (PDF 506–507), Problem 7.15" topic="放大器基本原理">
 
-一個 NPN 電晶體偏壓於 $I_C=1\,\mathrm{mA}$，$\beta=100$、$V_A=100\,\mathrm{V}$、$V_T=25\,\mathrm{mV}$，基極交流接地（$R_{\mathrm{sig}}=0$），射極接未旁路退化電阻 $R_e=500\,\Omega$，集極接 $R_C=5\,\mathrm{k\Omega}$。(a) 求從集極看入電晶體本身的輸出電阻 $R_{o,\mathrm{tr}}$；(b) 求併入 $R_C$ 後的總輸出電阻 $R_o$，並說明射極退化為何大幅提升 $R_{o,\mathrm{tr}}$。
+**題意整理：** Fig. P7.15 的 BJT 偏壓於 $I_C = 0.2\,\text{mA}$。利用戴維寧等效將輸出級轉化為 Fig. 7.6 形式後求電壓增益。
 
-<template #solution>
+![Figure P7.15 含分壓負載 CE 放大器](../assets/images/ch7-fig-p7-15.png)
 
-(a) $g_m=40\,\mathrm{mA/V}$，$r_\pi=2.5\,\mathrm{k\Omega}$，$r_o=100\,\mathrm{k\Omega}$。設 $R_e'=R_e\parallel r_\pi=0.5\parallel2.5\approx0.4167\,\mathrm{k\Omega}$，則射極退化輸出電阻公式給出
-
-$$
-R_{o,\mathrm{tr}}=r_o+R_e'(1+g_mr_o)=100+0.41667(1+4000)\approx1.767\,\mathrm{M\Omega}
-$$
-
-(b) 併入集極電阻後，$R_o=R_C\parallel R_{o,\mathrm{tr}}=5\,\mathrm{k\Omega}\parallel1.767\,\mathrm{M\Omega}\approx4.986\,\mathrm{k\Omega}$。當集極電壓上升使集極電流略增時，射極電壓隨之抬升而減小 $v_{be}$，形成電流串聯負回授，因而把電晶體輸出電阻放大約 $(1+g_mR_e')\approx17.7$ 倍。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-16" title="共基極放大器搭配低內阻訊號源的阻抗匹配" type="homework" source="自編習題 · Chapter 7" topic="共基極放大器 (CB)">
+<PracticeCard id="elec-ch7-problem-7-16" title="Problem 7.16｜PNP 放大器電壓轉移特性曲線" type="homework" source="Sedra/Smith 8e p.477 (PDF 507), Problem 7.16" topic="放大器基本原理">
 
-一個高頻共基極（CB）放大器需與 $R_{\mathrm{sig}}=50\,\Omega$ 的同軸訊號源達成輸入阻抗匹配（即 $R_{\mathrm{in}}=r_e=50\,\Omega$）。已知 $\beta=100$、$V_T=25\,\mathrm{mV}$、$r_o=\infty$，集極電阻 $R_C=4\,\mathrm{k\Omega}$，外接負載 $R_L=4\,\mathrm{k\Omega}$。求所需的直流射極偏壓電流 $I_E$、直流集極電流 $I_C$，以及阻抗匹配時的整體電壓增益 $G_v$。
+**題意整理：** 繪製並標註 Fig. P7.16 中 PNP 放大器之電壓轉移特性曲線（VTC）。
 
-<template #solution>
+![Figure P7.16 PNP 放大器電路](../assets/images/ch7-fig-p7-16.png)
 
-由 $r_e=V_T/I_E=50\,\Omega$，得所需直流射極電流：
-
-$$
-I_E=\frac{25\,\mathrm{mV}}{50\,\Omega}=0.50\,\mathrm{mA},\qquad I_C=\alpha I_E=\frac{100}{101}(0.50)\approx0.4950\,\mathrm{mA}
-$$
-
-等效交流負載 $R_L'=4\parallel4=2\,\mathrm{k\Omega}$，故整體電壓增益為
-
-$$
-G_v=\frac{\alpha R_L'}{R_{\mathrm{sig}}+r_e}=\frac{(100/101)(2000)}{50+50}\approx19.80\,\mathrm{V/V}
-$$
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-17" title="射極跟隨器含偏壓電阻與 ro 的完整緩衝分析" type="homework" source="自編習題 · Chapter 7" topic="射極跟隨器 (CC)">
+<PracticeCard id="elec-ch7-problem-7-17" title="Problem 7.17｜含 Early 效應之 BJT 電壓增益推導" type="homework" source="Sedra/Smith 8e p.477 (PDF 507), Problem 7.17" topic="放大器基本原理">
 
-一個 NPN 射極跟隨器偏壓於 $I_C=2\,\mathrm{mA}$，$\beta=100$、$V_A=100\,\mathrm{V}$、$V_T=25\,\mathrm{mV}$。中頻等效電路中，基極等效偏壓電阻 $R_B=100\,\mathrm{k\Omega}$，射極偏壓電阻 $R_E=2\,\mathrm{k\Omega}$，透過耦合電容接負載 $R_L=500\,\Omega$，並由 $R_{\mathrm{sig}}=5\,\mathrm{k\Omega}$ 訊號源驅動。求 $R_{ib}$、總輸入電阻 $R_{\mathrm{in}}$、$A_v$、$G_v$ 與不含 $R_L$ 的輸出電阻 $R_o$。
+**題意整理：** 考量 Early 效應推導修正後的 CE 電壓增益式 $A_v = -\frac{(V_{CC}-V_{CE})/V_T}{1 + (V_{CC}-V_{CE})/(V_A+V_{CE})}$，並比較 $V_{CC}=5\,\text{V}, V_{CE}=2\,\text{V}, V_A=50\,\text{V}$ 下忽略與計入 Early 效應的增益。
 
-<template #solution>
-
-$g_m=80\,\mathrm{mA/V}$，$r_\pi=1.25\,\mathrm{k\Omega}$，$r_o=50\,\mathrm{k\Omega}$。射極總交流負載為 $R_L'=R_E\parallel R_L\parallel r_o=2\parallel0.5\parallel50\approx0.3968\,\mathrm{k\Omega}$。
-
-$$
-R_{ib}=r_\pi+(\beta+1)R_L'=1.25+101(0.39683)\approx41.33\,\mathrm{k\Omega},\qquad R_{\mathrm{in}}=100\parallel41.329\approx29.24\,\mathrm{k\Omega}
-$$
-
-$$
-A_v=\frac{(\beta+1)R_L'}{R_{ib}}=\frac{40.079}{41.329}\approx0.9698\,\mathrm{V/V},\qquad G_v=\frac{29.243}{34.243}(0.9698)\approx0.8282\,\mathrm{V/V}
-$$
-
-移除 $R_L$ 並將訊號源短路，基極側等效源電阻為 $R_{\mathrm{sig}}'=R_{\mathrm{sig}}\parallel R_B=5\parallel100\approx4.762\,\mathrm{k\Omega}$，故
-
-$$
-R_o=R_E\parallel r_o\parallel\frac{R_{\mathrm{sig}}'+r_\pi}{\beta+1}=2000\parallel50000\parallel\frac{6011.9}{101}\approx57.74\,\Omega
-$$
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-18" title="雙電源 PNP 共射極放大器的直流與小訊號分析" type="homework" source="自編習題 · Chapter 7" topic="PNP 共射極放大器">
+<PracticeCard id="elec-ch7-problem-7-18" title="Problem 7.18｜指數模型與小訊號近似比較" type="homework" source="Sedra/Smith 8e p.477 (PDF 507), Problem 7.18" topic="放大器基本原理">
 
-一個雙電源 PNP 共射極放大器連接如下：射極經 $R_E=4\,\mathrm{k\Omega}$（並聯大旁路電容 $C_E$）接至 $+9\,\mathrm{V}$；基極經 $R_B=20\,\mathrm{k\Omega}$ 接地；集極經 $R_C=3\,\mathrm{k\Omega}$ 接至 $-9\,\mathrm{V}$。輸入與輸出以大耦合電容分別接至 $R_{\mathrm{sig}}=1\,\mathrm{k\Omega}$ 與 $R_L=6\,\mathrm{k\Omega}$。已知 $\beta=100$、$V_{EB}=0.7\,\mathrm{V}$、$V_T=25\,\mathrm{mV}$、$r_o=\infty$。求直流工作點 $(I_C, V_B, V_C)$ 與中頻段之 $R_{\mathrm{in}}$、$A_v$、$G_v$。
+**題意整理：** Fig. 7.6 設 $V_{CC}=3\,\text{V}, R_C=2\,\text{k}\Omega, V_C=+1\,\text{V}$。求 $I_C$ 與小訊號增益，並針對 $\Delta v_{BE} = +5\,\text{mV}$ 與 $-5\,\text{mV}$ 分別用指數公式與小訊號增益計算 $\Delta v_O$。
 
-<template #solution>
-
-**直流分析**：PNP 基極電流流出基極經 $R_B$ 至地，故 $V_B=+I_BR_B$。由 $+9\,\mathrm{V}$ 經射極與基極至地列 KVL：
-
-$$
-9=I_ER_E+V_{EB}+I_BR_B=I_B[101(4)+20]+0.7 \implies I_B=\frac{8.3}{424}\approx19.58\,\mu\mathrm{A}
-$$
-
-$I_C=100I_B\approx1.958\,\mathrm{mA}$，$V_B=I_BR_B\approx+0.392\,\mathrm{V}$，$V_E\approx1.092\,\mathrm{V}$，$V_C=-9+1.9575(3)\approx-3.127\,\mathrm{V}$。因 $V_C<V_B$，PNP 確在主動區。
-
-**中頻交流分析**：PNP 小訊號模型與 NPN 完全相同，$g_m=1.9575/0.025\approx78.30\,\mathrm{mA/V}$，$r_\pi=100/78.302\approx1.277\,\mathrm{k\Omega}$。
-
-$$
-R_{\mathrm{in}}=20\parallel1.2771\approx1.201\,\mathrm{k\Omega},\qquad A_v=-g_m(R_C\parallel R_L)=-78.302(2)\approx-156.6\,\mathrm{V/V}
-$$
-
-$$
-G_v=\frac{1.2005}{2.2005}(-156.60)\approx-85.43\,\mathrm{V/V}
-$$
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-19" title="單級 CE 放大器的正負擺幅與截波輸入限制" type="homework" source="自編習題 · Chapter 7" topic="最大訊號擺幅">
+<PracticeCard id="elec-ch7-problem-7-19" title="Problem 7.19｜CE 放大器完整設計與波形分析" type="homework" source="Sedra/Smith 8e p.477 (PDF 507), Problem 7.19" topic="放大器基本原理">
 
-一個旁路射極的 NPN 共射極放大器採 $V_{CC}=12\,\mathrm{V}$ 供電，已知直流工作點 $I_{CQ}=1.5\,\mathrm{mA}$、$V_{EQ}=2.0\,\mathrm{V}$，元件為 $R_C=3\,\mathrm{k\Omega}$、$R_L=6\,\mathrm{k\Omega}$，飽和壓降 $V_{CE,\mathrm{sat}}=0.3\,\mathrm{V}$，$\beta=100$、$V_T=25\,\mathrm{mV}$、$r_o=\infty$。(a) 求直流 $V_{CQ}$ 與 $V_{CEQ}$；(b) 求正負半週不失真輸出上限與最大對稱輸出振幅；(c) 依小訊號增益反算達到截波時所需的輸入振幅，並討論此數值與 BJT 線性小訊號條件的關係。
+**題意整理：** 針對 Fig. 7.6（$V_{CC}=+3\,\text{V}, I_S=10^{-15}\,\text{A}, \beta=100$），依序求最大理論增益、實現 $-60\,\text{V/V}$ 所需的 $V_{CE}$、$I_C=0.5\,\text{mA}$ 所需的 $R_C$ 與 $V_{BE}$、疊加 $5\,\text{mV}$ 峰值正弦訊號後的 $v_{ce}, i_c, I_B, i_b$、輸入電阻及關聯波形圖。
 
-<template #solution>
-
-(a) $V_{CQ}=12-1.5(3)=7.5\,\mathrm{V}$，$V_{CEQ}=7.5-2.0=5.5\,\mathrm{V}$。
-
-(b) 等效交流負載 $R_{AC}=3\parallel6=2.0\,\mathrm{k\Omega}$。正半週截止上限為 $I_{CQ}R_{AC}=1.5(2)=3.0\,\mathrm{V}$；負半週飽和上限為 $V_{CEQ}-V_{CE,\mathrm{sat}}=5.5-0.3=5.2\,\mathrm{V}$。故最大對稱輸出振幅受限於截止區，為 $3.0\,\mathrm{V}$。
-
-(c) $g_m=1.5/0.025=60\,\mathrm{mA/V}$，$|A_v|=60\times2=120\,\mathrm{V/V}$。若線性外推至 $3.0\,\mathrm{V}$ 截波，對應輸入振幅為 $3.0/120=25\,\mathrm{mV}$；但此值遠大於 $5\,\mathrm{mV}$ 的小訊號線性門檻，代表在尚未硬截波前，指數特性早已產生明顯的諧波失真。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-20" title="射極跟隨器驅動低阻負載的負半週截止限制" type="homework" source="自編習題 · Chapter 7" topic="射極跟隨器擺幅限制">
+<PracticeCard id="elec-ch7-problem-7-20" title="Problem 7.20｜由增益式導出轉導 $g_m$" type="homework" source="Sedra/Smith 8e p.477 (PDF 507), Problem 7.20" topic="放大器基本原理">
 
-一個雙電源（$\pm10\,\mathrm{V}$）NPN 射極跟隨器的集極接 $+10\,\mathrm{V}$，射極經 $R_E=5\,\mathrm{k\Omega}$ 接至 $-10\,\mathrm{V}$。調整直流基極偏壓使靜態射極電壓 $V_{EQ}=0\,\mathrm{V}$，並在射極接上接地負載電阻 $R_L=1\,\mathrm{k\Omega}$。(a) 求靜態射極電流 $I_{EQ}$；(b) 當輸出向負半週擺動至 $v_o=-|v_o|$ 時，求使電晶體恰好進入截止區（$i_E=0$）的最大負向輸出振幅，並解釋為何它遠小於 $-10\,\mathrm{V}$。
+**題意整理：** 利用小訊號增益公式 Eq. (7.20) 推導 BJT 轉導 $g_m$ 的表示式，並計算 $I_C = 0.5\,\text{mA}$ 時的 $g_m$。
 
-<template #solution>
-
-(a) 靜態時 $V_{EQ}=0\,\mathrm{V}$，負載無直流電流，故 $I_{EQ}=\frac{0-(-10)}{5\,\mathrm{k\Omega}}=2.0\,\mathrm{mA}$。
-
-(b) 當輸出為負值 $v_o=-|v_o|$ 時，負載電流由地流入射極節點（大小 $|v_o|/R_L$），而電晶體僅能單向輸出電流（$i_E\ge0$）。當 $i_E=0$ 時，全數負載電流必須由 $R_E$ 吸收：
-
-$$
-\frac{|v_o|}{R_L}=\frac{10-|v_o|}{R_E} \implies \frac{|v_o|}{1}=\frac{10-|v_o|}{5} \implies |v_o|=\frac{10}{6}\approx1.667\,\mathrm{V}
-$$
-
-亦可用 $I_{EQ}(R_E\parallel R_L)=2\times(5\parallel1)=1.667\,\mathrm{V}$ 快速驗算。因為 $R_E$ 下拉電流受限於靜態偏壓電流，驅動低阻負載時負半週極易提早截止截波。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-21" title="兩級直接耦合 CS-CE 放大器的直流與級聯增益" type="homework" source="自編習題 · Chapter 7" topic="多級直接耦合放大器">
+<PracticeCard id="elec-ch7-problem-7-21" title="Problem 7.21｜BJT 圖解負載線分析" type="homework" source="Sedra/Smith 8e p.477–478 (PDF 507–508), Problem 7.21" topic="放大器基本原理">
 
-如圖所示之兩級直接耦合放大器以 $V_{DD}=10\,\mathrm{V}$ 供電：第一級為 NMOS 共源極（$Q_1$：$k_n=2\,\mathrm{mA/V^2}$、$V_t=1\,\mathrm{V}$，源極接地，閘極直流偏壓固定於 $V_{G1}=2\,\mathrm{V}$，$R_{D1}=3\,\mathrm{k\Omega}$）；第二級為 PNP 共射極（$Q_2$：$\beta_2=100$、$V_{EB2}=0.7\,\mathrm{V}$，基極直接接至 $Q_1$ 汲極，射極經 $R_{E2}=2.2\,\mathrm{k\Omega}$ 與大旁路電容接至 $V_{DD}$，集極經 $R_{C2}=3\,\mathrm{k\Omega}$ 接地，輸出經大耦合電容接 $R_L=6\,\mathrm{k\Omega}$）。兩級均忽略 $r_o$，取 $V_T=25\,\mathrm{mV}$。
+**題意整理：** 參考 Fig. P7.21（$\beta=100, V_{CC}=5\,\text{V}, R_C=1\,\text{k}\Omega$），繪出 $i_B=10, 20, 30, 40\,\mu\text{A}$ 之 $i_C\text{–}v_{CE}$ 曲線與負載線。求 $i_B$ 在 $10$–$40\,\mu\text{A}$ 擺動時的輸出峰對峰值，以及偏壓於 $V_{CE}=V_{CC}/2$（$V_{BE}=0.7\,\text{V}, R_B=100\,\text{k}\Omega$）所需的 $I_C, I_B, V_{BB}$。
 
-![自編兩級直接耦合 CS-CE 放大器電路](../assets/images/ch7-original-p21.svg)
+![Figure P7.21 CE 圖解分析電路](../assets/images/ch7-fig-p7-21.png)
 
-(a) 納入 $Q_2$ 基極電流求兩級直流工作點 $(I_{D1}, I_{C2}, V_{D1}, V_{C2})$；(b) 求第一級增益 $A_{v1}$、第二級增益 $A_{v2}$ 與總電壓增益 $A_v=v_o/v_i$。
-
-<template #solution>
-
-(a) $Q_1$ 源極接地、$V_{GS1}=2\,\mathrm{V}$，故 $I_{D1}=\frac{1}{2}(2)(2-1)^2=1.0\,\mathrm{mA}$。在 $D_1/B_2$ 節點，PNP 基極電流 $I_{B2}$ 流出 $B_2$ 並匯入 $Q_1$ 汲極，故流經 $R_{D1}$ 之電流為 $I_{D1}-I_{B2}$。由 $V_{D1}=V_{B2}=V_{E2}-0.7$ 得
-
-$$
-10-(1.0-I_{B2})(3)=10-101I_{B2}(2.2)-0.7 \implies 225.2I_{B2}=2.3 \implies I_{B2}\approx10.21\,\mu\mathrm{A}
-$$
-
-故 $I_{C2}=100I_{B2}\approx1.021\,\mathrm{mA}$，$V_{D1}=V_{B2}\approx7.031\,\mathrm{V}$，$V_{E2}\approx7.731\,\mathrm{V}$，$V_{C2}=I_{C2}R_{C2}\approx3.064\,\mathrm{V}$。驗證 $Q_1$ 滿足 $V_{DS1}=7.031>1\,\mathrm{V}$（飽和區），$Q_2$ 滿足 $V_{C2}<V_{B2}$（主動區）。
-
-(b) $g_{m1}=2(1)=2.0\,\mathrm{mA/V}$，$g_{m2}=1.0213/0.025\approx40.85\,\mathrm{mA/V}$，$r_{\pi2}=100/40.853\approx2.448\,\mathrm{k\Omega}$。
-
-$$
-A_{v1}=-g_{m1}(R_{D1}\parallel r_{\pi2})=-2(3\parallel2.4478)\approx-2.696\,\mathrm{V/V}
-$$
-
-$$
-A_{v2}=-g_{m2}(R_{C2}\parallel R_L)=-40.853(3\parallel6)\approx-81.71\,\mathrm{V/V}
-$$
-
-總電壓增益 $A_v=A_{v1}A_{v2}=(-2.6959)(-81.705)\approx+220.3\,\mathrm{V/V}$（經兩次反相後整體為非反相）。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-22" title="CE-EF 兩級放大器改善低阻負載衰減" type="homework" source="自編習題 · Chapter 7" topic="多級放大器與緩衝級">
+<PracticeCard id="elec-ch7-problem-7-22" title="Problem 7.22｜含 Early 效應之圖解負載線求解" type="homework" source="Sedra/Smith 8e p.478 (PDF 508), Problem 7.22" topic="放大器基本原理">
 
-一個 CE 放大級具有 $g_{m1}=40\,\mathrm{mA/V}$、$R_{C1}=4\,\mathrm{k\Omega}$、$r_{o1}=\infty$，必須驅動低阻負載 $R_L=200\,\Omega$。(a) 若將 $R_L$ 直接耦合至 CE 級輸出，求電壓增益 $A_{v,\mathrm{alone}}$；(b) 若在 CE 級與 $R_L$ 之間插入一級射極跟隨器（$I_{C2}=5\,\mathrm{mA}$、$\beta_2=100$、$V_T=25\,\mathrm{mV}$、$r_{o2}=\infty$，忽略偏壓電阻負載），求緩衝級輸入電阻 $R_{\mathrm{in2}}$、兩級增益 $A_{v1}, A_{v2}$ 與總增益 $A_{v,\mathrm{tot}}$，並計算增益提升倍數。
+**題意整理：** 針對 $\beta=100, V_A=100\,\text{V}$ 的 NPN 繪出 $i_B=20, 50, 80, 100\,\mu\text{A}$ 特性曲線與 $V_{CC}=10\,\text{V}, R_C=1\,\text{k}\Omega$ 負載線；聯立求解 $I_B=50\,\mu\text{A}$ 時的 $V_{CE}, I_C$ 及疊加 $30\,\mu\text{A}$ 正弦基極訊號的輸出成分。
 
-<template #solution>
-
-(a) 直接驅動時，$A_{v,\mathrm{alone}}=-g_{m1}(R_{C1}\parallel R_L)=-40(4\parallel0.2)\approx-7.619\,\mathrm{V/V}$。
-
-(b) 射極跟隨器參數：$g_{m2}=5/0.025=200\,\mathrm{mA/V}$，$r_{\pi2}=100/200=500\,\Omega$。
-
-$$
-R_{\mathrm{in2}}=r_{\pi2}+(\beta_2+1)R_L=0.5+101(0.2)=20.7\,\mathrm{k\Omega}
-$$
-
-$$
-A_{v1}=-g_{m1}(R_{C1}\parallel R_{\mathrm{in2}})=-40(4\parallel20.7)\approx-134.1\,\mathrm{V/V},\qquad A_{v2}=\frac{101(0.2)}{20.7}\approx0.9758\,\mathrm{V/V}
-$$
-
-總增益 $A_{v,\mathrm{tot}}=A_{v1}A_{v2}\approx-130.9\,\mathrm{V/V}$，相較未加緩衝級提升了 $130.85/7.619\approx17.2$ 倍。
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-23" title="達靈頓射極跟隨器的小訊號輸入電阻與增益" type="homework" source="自編習題 · Chapter 7" topic="達靈頓放大器小訊號分析">
+<PracticeCard id="elec-ch7-problem-7-23" title="Problem 7.23｜MOS 二次諧波失真公式推導" type="homework" source="Sedra/Smith 8e p.478 (PDF 508), Problem 7.23" topic="小訊號操作與模型">
 
-一個達靈頓（Darlington）NPN 射極跟隨器由 $Q_1$（$\beta_1=50$）與 $Q_2$（$\beta_2=100$）構成，直流偏壓使 $I_{E2}=5.0\,\mathrm{mA}$，輸出接負載 $R_L=500\,\Omega$。忽略兩顆電晶體之 $r_o$，取 $V_T=25\,\mathrm{mV}$。求兩級之 $r_{\pi1}, r_{\pi2}$、從 $Q_2$ 基極看入之 $R_{\mathrm{in2}}$、從 $Q_1$ 基極看入之總輸入電阻 $R_{\mathrm{in1}}$，以及整體電壓增益 $A_v=v_o/v_{b1}$。
+**題意整理：** 將 $v_{gs} = V_{gs}\sin\omega t$ 代入 MOSFET 汲極電流式，證明二次諧波失真百分比為 $\frac{1}{4}(V_{gs}/V_{OV})\times 100\%$。當 $V_{gs} = 10\,\text{mV}$ 時，求使失真低於 $1\%$ 的最小 $V_{OV}$。
 
-<template #solution>
-
-因 $Q_1$ 的射極電流即為 $Q_2$ 的基極電流，得 $I_{E1}=I_{B2}=5.0/101\approx49.50\,\mu\mathrm{A}$。使用 $r_e=V_T/I_E$ 與 $r_\pi=(\beta+1)r_e$：
-
-$$
-r_{e2}=\frac{25\,\mathrm{mV}}{5.0\,\mathrm{mA}}=5.0\,\Omega \implies r_{\pi2}=101(5.0)=505\,\Omega
-$$
-
-$$
-r_{e1}=\frac{25\,\mathrm{mV}}{0.049505\,\mathrm{mA}}=505\,\Omega \implies r_{\pi1}=51(505)\approx25.76\,\mathrm{k\Omega}
-$$
-
-由後往前反射阻抗：
-
-$$
-R_{\mathrm{in2}}=r_{\pi2}+(\beta_2+1)R_L=0.505+101(0.5)=51.005\,\mathrm{k\Omega}
-$$
-
-$$
-R_{\mathrm{in1}}=r_{\pi1}+(\beta_1+1)R_{\mathrm{in2}}=25.755+51(51.005)\approx2.627\,\mathrm{M\Omega}
-$$
-
-整體電壓增益為
-
-$$
-A_v=\frac{(\beta_1+1)(\beta_2+1)R_L}{R_{\mathrm{in1}}}=\frac{51\times101\times0.5}{2627.01}\approx0.9804\,\mathrm{V/V}
-$$
-
-</template>
 </PracticeCard>
 
-<PracticeCard id="elec-ch7-problem-7-24" title="極大化 CE 放大器對稱輸出擺幅的工作點設計" type="homework" source="自編習題 · Chapter 7" topic="放大器工作點與擺幅設計">
+<PracticeCard id="elec-ch7-problem-7-24" title="Problem 7.24｜MOS 小訊號近似與失真計算" type="homework" source="Sedra/Smith 8e p.478 (PDF 508), Problem 7.24" topic="小訊號操作與模型">
 
-設計一個旁路射極的 NPN 共射極放大器以極大化對稱不失真輸出擺幅。已知 $V_{CC}=12\,\mathrm{V}$、靜態射極電壓固定於 $V_{EQ}=2.0\,\mathrm{V}$、集極電阻 $R_C=3\,\mathrm{k\Omega}$、外接交流耦合負載 $R_L=6\,\mathrm{k\Omega}$，電晶體飽和壓降 $V_{CE,\mathrm{sat}}=0.2\,\mathrm{V}$。求最佳直流集極電流 $I_{CQ}$、對應之 $V_{CEQ}$ 與 $V_{CQ}$，以及可達到的最大對稱輸出振幅與峰對峰值。
+**題意整理：** Fig. 7.10 設 $V_{DD}=2\,\text{V}, R_D=15\,\text{k}\Omega, V_t=0.5\,\text{V}, k'_n=0.4\,\text{mA/V}^2, W/L=12.5, V_{GS}=0.7\,\text{V}, \lambda=0$。求 $I_D, V_{DS}, g_m, A_v$，以及輸入 $v_{gs}=0.015\sin\omega t$ 時的 $v_{ds}$、$v_{DS}$ 範圍與二次諧波失真百分比。
 
-<template #solution>
+</PracticeCard>
 
-等效交流負載 $R_{AC}=R_C\parallel R_L=3\parallel6=2.0\,\mathrm{k\Omega}$。靜態集射電壓為
+<PracticeCard id="elec-ch7-problem-7-25" title="Problem 7.25｜MOS 含通道長度調變之增益計算" type="homework" source="Sedra/Smith 8e p.478 (PDF 508), Problem 7.25" topic="小訊號操作與模型">
 
-$$
-V_{CEQ}=V_{CC}-V_{EQ}-I_{CQ}R_C=10-3I_{CQ}
-$$
+**題意整理：** Fig. 7.10 設 $V_t=0.4\,\text{V}, k_n=10\,\text{mA/V}^2, V_{GS}=0.6\,\text{V}, V_{DD}=1.8\,\text{V}, R_D=6.8\,\text{k}\Omega$。求 $I_D, V_{DS}, g_m, A_v$，以及計入 $\lambda = 0.2\,\text{V}^{-1}$ 時的 $r_o$ 與修正後增益。
 
-正半週截止上限為 $I_{CQ}R_{AC}=2I_{CQ}$，負半週飽和上限為 $V_{CEQ}-V_{CE,\mathrm{sat}}=9.8-3I_{CQ}$。欲使對稱擺幅最大化，令兩者相等：
+</PracticeCard>
 
-$$
-2I_{CQ}=9.8-3I_{CQ} \implies 5I_{CQ}=9.8 \implies I_{CQ}=1.96\,\mathrm{mA}
-$$
+<PracticeCard id="elec-ch7-problem-7-26" title="Problem 7.26｜指定增益與輸出擺幅之 NMOS 設計" type="homework" source="Sedra/Smith 8e p.478 (PDF 508), Problem 7.26" topic="小訊號操作與模型">
 
-此時 $V_{CEQ}=10-3(1.96)=4.12\,\mathrm{V}$，$V_{CQ}=4.12+2.0=6.12\,\mathrm{V}$。驗算正半週上限 $1.96\times2=3.92\,\mathrm{V}$，負半週上限 $4.12-0.2=3.92\,\mathrm{V}$，兩側完全對稱，最大對稱輸出振幅為 $3.92\,\mathrm{V}$（峰對峰值 $7.84\,\mathrm{V}$）。
+**題意整理：** 設計 Fig. 7.10（$V_{DD}=1.8\,\text{V}, R_D=10\,\text{k}\Omega$）使其提供 $0.2\,\text{V}$ 輸出峰值與 $-10\,\text{V/V}$ 增益且儘量靠近飽和區邊緣。求 $g_m, V_{OV}, I_D$；若 $k'_n=380\,\mu\text{A/V}^2, V_t=0.4\,\text{V}$，求 $W/L$ 與 $V_{GS}$。
 
-</template>
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-27" title="Problem 7.27｜NMOS 轉導與輸出電阻計算" type="homework" source="Sedra/Smith 8e p.478 (PDF 508), Problem 7.27" topic="小訊號操作與模型">
+
+**題意整理：** 某 NMOS 參數為 $\mu_n C_{ox}=400\,\mu\text{A/V}^2, W/L=20, V_t=0.5\,\text{V}, V_A=5\,\text{V}$。分別求 (a) $V_{GS}=0.75\,\text{V}$ 與 (b) $I_D=0.5\,\text{mA}$ 時的 $g_m$ 與 $r_o$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-28" title="Problem 7.28｜MOS 小訊號參數表補齊" type="homework" source="Sedra/Smith 8e p.478–479 (PDF 508–509), Problem 7.28" topic="小訊號操作與模型">
+
+**題意整理：** 依據課本 p.479 表格（假設 $\mu_n=500\,\text{cm}^2/\text{V}\cdot\text{s}, \mu_p=250\,\text{cm}^2/\text{V}\cdot\text{s}, C_{ox}=0.4\,\text{fF}/\mu\text{m}^2$），盡可能補齊 12 組 MOS（a–l）的所有欄位與 $g_m$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-29" title="Problem 7.29｜指定 $g_m$ 與 $I_D$ 之 NMOS 寬度設計" type="homework" source="Sedra/Smith 8e p.478 (PDF 508), Problem 7.29" topic="小訊號操作與模型">
+
+**題意整理：** 某 NMOS 製程參數為 $\mu_n C_{ox}=400\,\mu\text{A/V}^2, V_t=0.5\,\text{V}, V'_A=6\,\text{V}/\mu\text{m}, L=0.5\,\mu\text{m}$。欲在 $I_D=0.25\,\text{mA}$ 下獲得 $g_m=2\,\text{mA/V}$，求 $W, r_o$ 與 $V_{GS}$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-30" title="Problem 7.30｜T 模型分析源極與汲極雙輸出" type="homework" source="Sedra/Smith 8e p.479 (PDF 509), Problem 7.30" topic="小訊號操作與模型">
+
+**題意整理：** 將 Fig. P7.30 中的 NMOS 換成 T 等效模型（$\lambda=0$），推導電壓增益 $v_s/v_i$ 與 $v_d/v_i$。
+
+![Figure P7.30 源汲雙輸出 NMOS 電路](../assets/images/ch7-fig-p7-30.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-31" title="Problem 7.31｜電流源偏壓 CS 放大器增益" type="homework" source="Sedra/Smith 8e p.479 (PDF 509), Problem 7.31" topic="小訊號操作與模型">
+
+**題意整理：** Fig. P7.31 中 NMOS 的 $|V_t|=0.8\,\text{V}, V_A=20\,\text{V}$ 且 $V_D=1\,\text{V}$。求 $v_o/v_i$；若偏壓電流 $I$ 增至 $1\,\text{mA}$，求新的 $V_D$ 與增益。（對應影片例題 VE 7.1）
+
+![Figure P7.31 電流源偏壓 CS 電路](../assets/images/ch7-fig-p7-31.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-32" title="Problem 7.32｜0.18-μm NMOS 與 PMOS 小訊號參數比較" type="homework" source="Sedra/Smith 8e p.479 (PDF 509), Problem 7.32" topic="小訊號操作與模型">
+
+**題意整理：** 某 $0.18\,\mu\text{m}$ CMOS 製程參數為 $V_{tn}=-V_{tp}=0.5\,\text{V}, \mu_n C_{ox}=400\,\mu\text{A/V}^2, \mu_p C_{ox}=100\,\mu\text{A/V}^2, V_{An}=5L, |V_{Ap}|=6L$。比較兩顆 $W/L=5/0.5$、$I_D=100\,\mu\text{A}$ 的 NMOS 與 PMOS 之 $g_m, r_o$ 及 $|V_{OV}|$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-33" title="Problem 7.33｜離散 CS 放大器完整直流與小訊號分析" type="homework" source="Sedra/Smith 8e p.479–480 (PDF 509–510), Problem 7.33" topic="小訊號操作與模型">
+
+**題意整理：** 參考 Fig. P7.33（$V_t=1\,\text{V}, k_n=4\,\text{mA/V}^2, V_A=100\,\text{V}$）。(a) 驗證 $V_{GS}=1.5\,\text{V}, I_D=0.5\,\text{mA}, V_D=+7.0\,\text{V}$。(b) 求 $g_m, r_o$。(c) 繪出小訊號等效電路。(d) 求 $R_{\text{in}}, v_{gs}/v_{\text{sig}}, v_o/v_{gs}, v_o/v_{\text{sig}}$。
+
+![Figure P7.33 離散 CS 放大器電路](../assets/images/ch7-fig-p7-33.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-34" title="Problem 7.34｜BJT 指數式與小訊號近似誤差表" type="homework" source="Sedra/Smith 8e p.480 (PDF 510), Problem 7.34" topic="小訊號操作與模型">
+
+**題意整理：** 針對主動區 BJT，當 $v_{be}$ 為 $\pm 1, \pm 2, \pm 5, \pm 8, \pm 10, \pm 12\,\text{mV}$ 時，分別以指數特性與小訊號近似計算 $i_c/I_C$，整理誤差表並說明小訊號近似有效範圍。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-35" title="Problem 7.35｜BJT 小訊號增益與指數驗證" type="homework" source="Sedra/Smith 8e p.480 (PDF 510), Problem 7.35" topic="小訊號操作與模型">
+
+**題意整理：** 射極接地 NPN 在 $V_{BE}=0.700\,\text{V}$ 時 $I_C=1\,\text{mA}$，集極經 $2\,\text{k}\Omega$ 接 $+5\,\text{V}$。求 $V_C$；當 $v_{BE}$ 升至 $705\,\text{mV}$ 時以指數式求 $i_C, v_C, v_{be}, v_c$ 與增益，並與 $-g_m R_C$ 比較。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-36" title="Problem 7.36｜BJT 小訊號參數 $g_m, r_\pi, r_e$" type="homework" source="Sedra/Smith 8e p.480 (PDF 510), Problem 7.36" topic="小訊號操作與模型">
+
+**題意整理：** 某 BJT 設 $\beta=100$，分別計算操作在 $I_C=0.4\,\text{mA}$ 與 $40\,\mu\text{A}$ 時的 $g_m, r_\pi, r_e$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-37" title="Problem 7.37｜PNP 小訊號參數與輸出振幅" type="homework" source="Sedra/Smith 8e p.480 (PDF 510), Problem 7.37" topic="小訊號操作與模型">
+
+**題意整理：** 某 PNP 操作於 $I_C=0.5\,\text{mA}, \beta=100$。求 $g_m, r_e, r_\pi$；若集極接 $5\,\text{k}\Omega$ 且基射極施加 $5\,\text{mV}$ 峰值訊號，求輸出電壓。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-38" title="Problem 7.38｜指定 $g_m$ 與輸入電阻之最小 $\beta$" type="homework" source="Sedra/Smith 8e p.480 (PDF 510), Problem 7.38" topic="小訊號操作與模型">
+
+**題意整理：** 設計 BJT 放大器使其 $g_m=20\,\text{mA/V}$ 且基極輸入電阻至少 $4000\,\Omega$。求所需的集極偏壓電流與電晶體最小容許 $\beta$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-39" title="Problem 7.39｜$\beta$ 與電流漂移下輸入電阻範圍" type="homework" source="Sedra/Smith 8e p.480 (PDF 510), Problem 7.39" topic="小訊號操作與模型">
+
+**題意整理：** 某電晶體標稱 $g_m=40\,\text{mA/V}$，$\beta$ 介於 $60$ 至 $150$ 且偏壓電流允許 $\pm 10\%$ 誤差。求基極看入的輸入電阻極值。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-40" title="Problem 7.40｜BJT 放大器瞬時波形表示式" type="homework" source="Sedra/Smith 8e p.480 (PDF 510), Problem 7.40" topic="小訊號操作與模型">
+
+**題意整理：** Fig. 7.21 中 $V_{CC}=3\,\text{V}, R_C=2\,\text{k}\Omega, V_C=1\,\text{V}, \beta=100$。疊加 $v_{be}=0.005\sin\omega t\,\text{V}$ 後，寫出 $i_C(t), v_C(t), i_B(t)$ 的總瞬時表示式與電壓增益。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-41" title="Problem 7.41｜最大化集極訊號之偏壓條件證明" type="homework" source="Sedra/Smith 8e p.481 (PDF 511), Problem 7.41" topic="小訊號操作與模型">
+
+**題意整理：** 對固定 $V_{CC}$ 與最大線性輸入 $\hat{V}_{be}$ 的 Fig. 7.21 電路，證明最大化輸出擺幅的條件為 $R_C I_C = (V_{CC}-0.3)/(1+\hat{V}_{be}/V_T)$；並計算 $V_{CC}=3\,\text{V}, \hat{V}_{be}=5\,\text{mV}$ 下的 $V_C$、輸出振幅與增益。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-42" title="Problem 7.42｜七顆 BJT 小訊號參數表補齊" type="homework" source="Sedra/Smith 8e p.481 (PDF 511), Problem 7.42" topic="小訊號操作與模型">
+
+**題意整理：** 依據課本 p.481 表格，補齊七顆電晶體（a–g）缺少的 $\alpha, \beta, I_C, I_E, I_B, g_m, r_e, r_\pi$ 欄位。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-43" title="Problem 7.43｜繪製四種 BJT 小訊號等效模型" type="homework" source="Sedra/Smith 8e p.481 (PDF 511), Problem 7.43" topic="小訊號操作與模型">
+
+**題意整理：** 某 BJT 主動區操作於 $I_C=0.5\,\text{mA}, \beta=100, V_A=100\,\text{V}$。畫出 Figs. 7.26 與 7.28 四種小訊號等效模型並標註所有元件數值。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-44" title="Problem 7.44｜由 T 模型驗證基極輸入電阻 $r_\pi$" type="homework" source="Sedra/Smith 8e p.481 (PDF 511), Problem 7.44" topic="小訊號操作與模型">
+
+**題意整理：** 利用 Fig. 7.27(a) 的 T 模型，證明從基極看向射極之間的輸入電阻等於 $r_\pi$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-45" title="Problem 7.45｜兩組 T 模型集極電流等價證明" type="homework" source="Sedra/Smith 8e p.481 (PDF 511), Problem 7.45" topic="小訊號操作與模型">
+
+**題意整理：** 證明 Fig. 7.27(b) T 模型所產生的集極電流與 Fig. 7.27(a) 模型相等。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-46" title="Problem 7.46｜混合 $\pi$ 模型增量等效性" type="homework" source="Sedra/Smith 8e p.481 (PDF 511), Problem 7.46" topic="小訊號操作與模型">
+
+**題意整理：** 證明 Fig. 7.25(b) 的混合 $\pi$ 模型為 Fig. 6.5(d) 大訊號模型的增量線性化版本。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-47" title="Problem 7.47｜T 模型增量等效性" type="homework" source="Sedra/Smith 8e p.481 (PDF 511), Problem 7.47" topic="小訊號操作與模型">
+
+**題意整理：** 證明 Fig. 7.27(b) 的 T 模型為 Fig. 6.5(b) 大訊號模型的增量線性化版本。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-48" title="Problem 7.48｜共基極放大器直流與增益" type="homework" source="Sedra/Smith 8e p.481 (PDF 511), Problem 7.48" topic="小訊號操作與模型">
+
+**題意整理：** Fig. P7.48 假設 $\beta$ 很大。求直流集極電壓 $V_C$ 與 $r_e$，並以 Fig. 7.27(b) T 模型求解電壓增益 $v_c/v_i$。
+
+![Figure P7.48 共基極放大器電路](../assets/images/ch7-fig-p7-48.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-49" title="Problem 7.49｜由輸出反推基極小訊號" type="homework" source="Sedra/Smith 8e p.481 (PDF 511), Problem 7.49" topic="小訊號操作與模型">
+
+**題意整理：** Fig. 7.24 設 $R_C=5\,\text{k}\Omega, g_m=20\,\text{mA/V}, \beta=100$。若集極測得 $0.5\,\text{V}$ 峰對峰值，求 $v_{be}$ 與 $i_b$ 的峰對峰值。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-50" title="Problem 7.50｜含訊號源內阻之 CE 增益推導" type="homework" source="Sedra/Smith 8e p.481–482 (PDF 511–512), Problem 7.50" topic="小訊號操作與模型">
+
+**題意整理：** 對 Fig. P7.50 以混合 $\pi$ 模型求 $R_{\text{in}}, v_\pi/v_{\text{sig}}, v_o/v_\pi$，並證明整體增益 $v_o/v_{\text{sig}} = -\beta R_C / (r_\pi + R_{\text{sig}})$。
+
+![Figure P7.50 含源內阻 CE 電路](../assets/images/ch7-fig-p7-50.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-51" title="Problem 7.51｜二極體接法 BJT 小訊號電阻" type="homework" source="Sedra/Smith 8e p.482 (PDF 512), Problem 7.51" topic="小訊號操作與模型">
+
+**題意整理：** 利用 Fig. 7.27(b) T 模型證明 Fig. P7.51 的二極體接法 BJT 小訊號電阻等於 $r_e$。
+
+![Figure P7.51 二極體接法 BJT](../assets/images/ch7-fig-p7-51.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-52" title="Problem 7.52｜射極隨耦器公式推導" type="homework" source="Sedra/Smith 8e p.482 (PDF 512), Problem 7.52" topic="小訊號操作與模型">
+
+**題意整理：** 將 Fig. P7.52 的 BJT 換為 T 模型，證明 $R_{\text{in}} = (\beta+1)(r_e+R_e)$ 與 $v_o/v_i = R_e/(R_e+r_e)$。
+
+![Figure P7.52 射極隨耦器電路](../assets/images/ch7-fig-p7-52.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-53" title="Problem 7.53｜電流源偏壓 CB 放大器分析" type="homework" source="Sedra/Smith 8e p.482 (PDF 512), Problem 7.53" topic="小訊號操作與模型">
+
+**題意整理：** 針對 Fig. P7.53（$\alpha = 0.99$）畫出含數值之完整 T 模型小訊號等效電路，並求輸入電阻 $R_{\text{in}}$ 與整體電壓增益 $v_o/v_{\text{sig}}$。
+
+![Figure P7.53 電流源偏壓 CB 電路](../assets/images/ch7-fig-p7-53.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-54" title="Problem 7.54｜PNP 共射極放大器分析" type="homework" source="Sedra/Smith 8e p.482–483 (PDF 512–513), Problem 7.54" topic="小訊號操作與模型">
+
+**題意整理：** Fig. P7.54 的 BJT 設 $\beta = 200$。求直流集極電壓，以混合 $\pi$ 模型（忽略 $r_o$）求 $R_{ib}, R_{\text{in}}, v_o/v_{\text{sig}}$，以及產生 $\pm 0.3\,\text{V}$ 輸出所需的 $v_{\text{sig}}$ 與 $v_b$。
+
+![Figure P7.54 PNP CE 放大器](../assets/images/ch7-fig-p7-54.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-55" title="Problem 7.55｜BJT 內稟增益極限" type="homework" source="Sedra/Smith 8e p.483 (PDF 513), Problem 7.55" topic="小訊號操作與模型">
+
+**題意整理：** 使用 Fig. 7.26(a) 增強型混合 $\pi$ 模型求空載下 BJT 可達的最大電壓增益式，並計算 $V_A=20\,\text{V}$ 與 $120\,\text{V}$ 時的數值。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-56" title="Problem 7.56｜75-Ω 阻抗匹配 CB 放大器" type="homework" source="Sedra/Smith 8e p.483 (PDF 513), Problem 7.56" topic="小訊號操作與模型">
+
+**題意整理：** 將 Fig. 7.31(a) 電阻同乘倍率 $n$ 使輸入電阻匹配至 $75\,\Omega$，求對應的電壓增益變化。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-57" title="Problem 7.57｜100-Ω 匹配 CB 放大器設計" type="homework" source="Sedra/Smith 8e p.483 (PDF 513), Problem 7.57" topic="小訊號操作與模型">
+
+**題意整理：** 採用 $\pm 5\,\text{V}$ 電源與 Fig. 7.31(a) 架構匹配 $100\,\Omega$ 訊號源，並在 $v_{be}\le 5\,\text{mV}$ 下最大化增益與輸出擺幅。求 $R_E, R_C$ 與實際整體增益。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-58" title="Problem 7.58｜相分裂器雙輸出增益推導" type="homework" source="Sedra/Smith 8e p.483 (PDF 513), Problem 7.58" topic="小訊號操作與模型">
+
+**題意整理：** Fig. P7.58 假設 $\beta$ 很大。求直流集極電流 $I_C$，以 T 模型證明 $v_{o1}/v_i = R_E/(R_E+r_e)$ 與 $v_{o2}/v_i = -\alpha R_C/(R_E+r_e)$ 並計算數值；若 $v_{o1}$ 接地求 $v_{o2}/v_i$。
+
+![Figure P7.58 相分裂器放大器電路](../assets/images/ch7-fig-p7-58.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-59" title="Problem 7.59｜雙埠放大器整體電壓與電流增益" type="homework" source="Sedra/Smith 8e p.483 (PDF 513), Problem 7.59" topic="放大器基本組態">
+
+**題意整理：** 某放大器 $R_{\text{in}}=200\,\text{k}\Omega, A_{vo}=100\,\text{V/V}, R_o=200\,\Omega$，接於 $20\,\text{k}\Omega$ 訊號源與 $2\,\text{k}\Omega$ 負載間。求整體電壓增益 $G_v$ 與電流增益。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-60" title="Problem 7.60｜指定損耗規格之雙埠放大器參數" type="homework" source="Sedra/Smith 8e p.483 (PDF 513), Problem 7.60" topic="放大器基本組態">
+
+**題意整理：** 某放大器接 $10\,\text{k}\Omega$ 源與 $1\,\text{k}\Omega$ 負載，需滿足輸入損耗不逾 $5\%$、負載減半至 $0.5\,\text{k}\Omega$ 時輸出變動不逾 $5\%$ 且標稱 $G_v=100\,\text{V/V}$。求 $R_{\text{in}}, A_{vo}, R_o$ 規格。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-61" title="Problem 7.61｜由短路轉導求整體電壓增益" type="homework" source="Sedra/Smith 8e p.483–484 (PDF 513–514), Problem 7.61" topic="放大器基本組態">
+
+**題意整理：** 某放大器 $R_{\text{in}}=100\,\text{k}\Omega, G_{m}=10\,\text{mA/V}, R_o=100\,\text{k}\Omega$。求開路增益 $A_{vo}$，以及接 $R_{\text{sig}}=R_L=100\,\text{k}\Omega$ 時的整體增益 $G_v$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-62" title="Problem 7.62｜替代雙埠等效電路證明" type="homework" source="Sedra/Smith 8e p.484 (PDF 514), Problem 7.62" topic="放大器基本組態">
+
+**題意整理：** 參考 Fig. P7.62 替代等效電路，證明 $G_{vo} = \frac{R_i}{R_i+R_{\text{sig}}}A_{vo}$ 以及 $G_v = G_{vo}\frac{R_L}{R_L+R_{\text{out}}}$。
+
+![Figure P7.62 放大器替代雙埠模型](../assets/images/ch7-fig-p7-62.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-63" title="Problem 7.63｜含內部回授之非單向放大器分析" type="homework" source="Sedra/Smith 8e p.484–485 (PDF 514–515), Problem 7.63" topic="放大器基本組態">
+
+**題意整理：** 針對 Fig. P7.63 推導含回授電阻 $R_f$ 的 $R_{\text{in}}, A_{vo}, R_o$ 表示式；再代入 $R_1=100\,\text{k}\Omega, R_f=1\,\text{M}\Omega, g_m=100\,\text{mA/V}, R_2=100\,\Omega, R_L=1\,\text{k}\Omega, R_{\text{sig}}=100\,\text{k}\Omega$ 比較有無 $R_f$ 的差異。
+
+![Figure P7.63 非單向放大器等效模型](../assets/images/ch7-fig-p7-63.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-64" title="Problem 7.64｜CS 放大器整體電壓增益" type="homework" source="Sedra/Smith 8e p.485 (PDF 515), Problem 7.64" topic="放大器基本組態">
+
+**題意整理：** 某 CS 放大器由 $1\,\text{M}\Omega$ 訊號源驅動並接 $20\,\text{k}\Omega$ 負載。若 $g_m=2\,\text{mA/V}, R_D=20\,\text{k}\Omega$，求整體增益 $G_v$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-65" title="Problem 7.65｜CS 放大器參數與輸入振幅" type="homework" source="Sedra/Smith 8e p.485 (PDF 515), Problem 7.65" topic="放大器基本組態">
+
+**題意整理：** 某 CS 放大器 $\mu_n C_{ox}=400\,\mu\text{A/V}^2, W/L=10, I_D=0.5\,\text{mA}, R_D=10\,\text{k}\Omega$。求 $R_{\text{in}}, A_{vo}, R_o$，以及接 $10\,\text{k}\Omega$ 負載時的 $G_v$ 與輸出 $0.5\,\text{V}$ 峰值所需的 $\hat{v}_{\text{sig}}$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-66" title="Problem 7.66｜指定增益之 CS 放大器偏壓設計" type="homework" source="Sedra/Smith 8e p.485 (PDF 515), Problem 7.66" topic="放大器基本組態">
+
+**題意整理：** 某 CS 放大器操作於 $V_{OV}=0.2\,\text{V}$，負載 $R_L=10\,\text{k}\Omega$ 且取 $R_D=2R_L$。欲得 $G_v=-10\,\text{V/V}$，求 $g_m, I_D$；若將 $R_D$ 減為 $R_L$ 則 $G_v$ 變為何？
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-67" title="Problem 7.67｜兩級串接 CS 放大器增益" type="homework" source="Sedra/Smith 8e p.485 (PDF 515), Problem 7.67" topic="放大器基本組態">
+
+**題意整理：** 兩級相同 CS 放大器（$I_D=0.2\,\text{mA}, V_{OV}=0.2\,\text{V}, R_D=10\,\text{k}\Omega$）串接，$R_{\text{sig}}=100\,\text{k}\Omega, R_L=10\,\text{k}\Omega$。繪出等效電路並求整體增益 $G_v$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-68" title="Problem 7.68｜CE 放大器輸入輸出與線性振幅" type="homework" source="Sedra/Smith 8e p.485–486 (PDF 515–516), Problem 7.68" topic="放大器基本組態">
+
+**題意整理：** 某 CE 放大器 $\beta=160, I_C=0.4\,\text{mA}, R_C=10\,\text{k}\Omega$。求 $R_{\text{in}}, R_o, A_{vo}$；接 $R_{\text{sig}}=10\,\text{k}\Omega, R_L=15\,\text{k}\Omega$（p.485 前段 $10\,\text{k}\Omega$）時求 $A_v, G_v$，以及 $\hat{v}_{be}\le 5\,\text{mV}$ 下的最大 $\hat{v}_{\text{sig}}$ 與負載輸出電壓。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-69" title="Problem 7.69｜$\beta$ 變異對 CE 增益穩定度影響" type="homework" source="Sedra/Smith 8e p.485 (PDF 515), Problem 7.69" topic="放大器基本組態">
+
+**題意整理：** 設 $R'_L=R_L\|R_C=10\,\text{k}\Omega, R_{\text{sig}}=10\,\text{k}\Omega, I_C=1\,\text{mA}$, 標稱 $\beta=100$。(a) 求標稱 $|G_v|$。(b) 求 $\beta\in[50,150]$ 的 $|G_v|$ 範圍。(c) 求維持 $|G_v|$ 在 $\pm 20\%$ 內允許的 $\beta$ 範圍。(d) 若無法限制 $\beta$，求可達成 $\pm 20\%$ 穩定度的 $I_C$ 與新標稱 $|G_v|$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-70" title="Problem 7.70｜兩級串接 CE 放大器增益" type="homework" source="Sedra/Smith 8e p.485 (PDF 515), Problem 7.70" topic="放大器基本組態">
+
+**題意整理：** 兩級相同 CE 放大器（$I_C=0.2\,\text{mA}, \beta=120, R_C=10\,\text{k}\Omega$）串接，$R_{\text{sig}}=10\,\text{k}\Omega, R_L=10\,\text{k}\Omega$。繪出等效電路並求整體電壓增益 $v_{o2}/v_{\text{sig}}$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-71" title="Problem 7.71｜源極退化電阻估算" type="homework" source="Sedra/Smith 8e p.485 (PDF 515), Problem 7.71" topic="放大器基本組態">
+
+**題意整理：** 某 CS 放大器原本 $g_m=5\,\text{mA/V}$，源極串入電阻 $R_s$ 後有效轉導降至 $2.5\,\text{mA/V}$。估算 $R_s$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-72" title="Problem 7.72｜以 $R_s$ 降低 CS 增益設計" type="homework" source="Sedra/Smith 8e p.485 (PDF 515), Problem 7.72" topic="放大器基本組態">
+
+**題意整理：** 某 NMOS CS 放大器 $g_m=4\,\text{mA/V}$、增益為 $-20\,\text{V/V}$。欲將整體增益降至 $-10\,\text{V/V}$，求源極需串入的電阻 $R_s$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-73" title="Problem 7.73｜由源極退化前後增益反推參數" type="homework" source="Sedra/Smith 8e p.485 (PDF 515), Problem 7.73" topic="放大器基本組態">
+
+**題意整理：** 某 CS 放大器串入 $R_s=200\,\Omega$ 時增益為 $-10\,\text{V/V}$，將 $R_s$ 短路後增益加倍。求 $g_m, R_D$，以及欲得 $-16\,\text{V/V}$ 增益所需的 $R_s$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-74" title="Problem 7.74｜含射極電阻 CE 放大器分析" type="homework" source="Sedra/Smith 8e p.485–486 (PDF 515–516), Problem 7.74" topic="放大器基本組態">
+
+**題意整理：** 某 CE 放大器 $\beta=100, I_C=0.5\,\text{mA}, R_C=15\,\text{k}\Omega, R_e=200\,\Omega$。求 $R_{\text{in}}, A_{vo}, R_o$；接 $R_{\text{sig}}=10\,\text{k}\Omega, R_L=15\,\text{k}\Omega$ 時求 $A_v, G_v$ 及 $\hat{v}_{be}\le 5\,\text{mV}$ 下的 $\hat{v}_{\text{sig}}$ 與負載輸出。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-75" title="Problem 7.75｜指定輸入電阻與線性度之含 $R_e$ CE 設計" type="homework" source="Sedra/Smith 8e p.486 (PDF 516), Problem 7.75" topic="放大器基本組態">
+
+**題意整理：** 設計含 $R_e$ 之 CE 放大器（$\beta=74$），使其 $R_{\text{in}}=50\,\text{k}\Omega$，並在 $R_{\text{sig}}=50\,\text{k}\Omega, \hat{v}_{\text{sig}}=0.1\,\text{V}$ 下維持 $\hat{v}_\pi=5\,\text{mV}$。求 $R_e, I_C$ 及總集極電阻 $10\,\text{k}\Omega$ 時的 $G_v$ 與輸出峰值。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-76" title="Problem 7.76｜以 $R_e$ 改善 CE 增益對 $\beta$ 穩定度" type="homework" source="Sedra/Smith 8e p.486 (PDF 516), Problem 7.76" topic="放大器基本組態">
+
+**題意整理：** 某 CE 放大器 $R_{\text{sig}}=10\,\text{k}\Omega, R_C\|R_L=10\,\text{k}\Omega, I_C=1\,\text{mA}, \beta\in[50,150]$（標稱 $100$）。先求無 $R_e$ 時 $|G_v|$ 的標稱值與範圍，再選取 $R_e$ 使 $|G_v|$ 誤差控制在 $\pm 20\%$ 內並求新 $|G_v|$ 範圍。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-77" title="Problem 7.77｜CG 放大器輸入電阻與增益" type="homework" source="Sedra/Smith 8e p.486 (PDF 516), Problem 7.77" topic="放大器基本組態">
+
+**題意整理：** 某 CG 放大器 $g_m=5\,\text{mA/V}, R_D=R_L=5\,\text{k}\Omega, R_{\text{sig}}=250\,\Omega$。求 $R_{\text{in}}$ 與整體增益 $G_v$，以及欲使 $R_{\text{in}}$ 匹配 $R_{\text{sig}}$ 時偏壓電流 $I_D$ 需調整的倍率。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-78" title="Problem 7.78｜由串聯電阻推算 CG 之 $g_m$" type="homework" source="Sedra/Smith 8e p.486 (PDF 516), Problem 7.78" topic="放大器基本組態">
+
+**題意整理：** 某 CG 放大器在 $R_{\text{sig}}=100\,\Omega$ 時 $G_v=12\,\text{V/V}$；在訊號源串入 $100\,\Omega$ 後 $G_v$ 降至 $10\,\text{V/V}$。求 $g_m$，以及 $I_D=0.25\,\text{mA}$ 時對應的過驅動電壓。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-79" title="Problem 7.79｜50-Ω 阻抗匹配 CB 放大器" type="homework" source="Sedra/Smith 8e p.486 (PDF 516), Problem 7.79" topic="放大器基本組態">
+
+**題意整理：** 某 CB 放大器 $R_L=R_C=5\,\text{k}\Omega, R_{\text{sig}}=50\,\Omega$（$\alpha\simeq 1$）。求使 $R_{\text{in}}=R_{\text{sig}}$ 所需的 $I_C$ 及整體電壓增益。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-80" title="Problem 7.80｜電流驅動 CB 放大器輸出" type="homework" source="Sedra/Smith 8e p.486 (PDF 516), Problem 7.80" topic="放大器基本組態">
+
+**題意整理：** 針對 Fig. P7.80（設 $R_{\text{sig}}\gg r_e, \alpha\simeq 1$），求輸出電壓 $v_o$ 的表示式。
+
+![Figure P7.80 電流驅動 CB 電路](../assets/images/ch7-fig-p7-80.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-81" title="Problem 7.81｜CB 放大器整體增益與線性振幅" type="homework" source="Sedra/Smith 8e p.486 (PDF 516), Problem 7.81" topic="放大器基本組態">
+
+**題意整理：** 某 CB 放大器偏壓於 $I_E=0.2\,\text{mA}$，$R_C=R_L=10\,\text{k}\Omega, R_{\text{sig}}=0.5\,\text{k}\Omega$（$\alpha\simeq 1$）。求整體增益 $G_v$，以及基射極小訊號振幅限於 $10\,\text{mV}$ 時的 $v_{\text{sig}}$ 與 $v_o$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-82" title="Problem 7.82｜源極隨耦器輸出電阻與偏壓設計" type="homework" source="Sedra/Smith 8e p.486 (PDF 516), Problem 7.82" topic="放大器基本組態">
+
+**題意整理：** 某源極隨耦器驅動標稱 $2\,\text{k}\Omega$（變動範圍 $1.5$–$5\,\text{k}\Omega$）之負載，要求輸出電壓穩定在標稱值 $\pm 10\%$ 以內。求最大允許輸出電阻，以及 $k_n=10\,\text{mA/V}^2$ 時所需的 $I_D$ 與 $V_{OV}$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-83" title="Problem 7.83｜源極隨耦器線性擺幅偏壓設計" type="homework" source="Sedra/Smith 8e p.486 (PDF 516), Problem 7.83" topic="放大器基本組態">
+
+**題意整理：** 某源極隨耦器需向 $2\,\text{k}\Omega$ 負載提供 $0.5\,\text{V}$ 峰值正弦訊號，且 $\hat{v}_{gs}\le 50\,\text{mV}$。若 $k_n=5\,\text{mA/V}^2$，求最低允許 $I_D$、正負峰值處電流以及所需 $\hat{v}_{\text{sig}}$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-84" title="Problem 7.84｜射極隨耦器最小偏壓電流設計" type="homework" source="Sedra/Smith 8e p.487 (PDF 517), Problem 7.84" topic="放大器基本組態">
+
+**題意整理：** 某射極隨耦器（$\beta=100$）需向 $2\,\text{k}\Omega$ 負載提供 $0.5\,\text{V}$ 峰值訊號且 $\hat{v}_{be}\le 5\,\text{mV}$。求最低 $I_E$、正負峰值處電流，以及 $R_{\text{sig}}=200\,\text{k}\Omega$ 時的 $G_v$ 與所需 $\hat{v}_{\text{sig}}$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-85" title="Problem 7.85｜射極隨耦器雙埠與級間分析" type="homework" source="Sedra/Smith 8e p.487 (PDF 517), Problem 7.85" topic="放大器基本組態">
+
+**題意整理：** 某射極隨耦器 $I_C=5\,\text{mA}, \beta=200, R_{\text{sig}}=10\,\text{k}\Omega, R_L=200\,\Omega$。求 $R_{\text{in}}, v_b/v_{\text{sig}}, v_o/v_{\text{sig}}$、$\hat{v}_{be}\le 10\,\text{mV}$ 時的振幅，以及利用 $G_{vo}, R_{\text{out}}$ 驗證並計算 $R_L=150\,\Omega$ 的 $G_v$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-86" title="Problem 7.86｜由輸出電阻變化推算射極隨耦增益" type="homework" source="Sedra/Smith 8e p.487 (PDF 517), Problem 7.86" topic="放大器基本組態">
+
+**題意整理：** 某射極隨耦器在 $R_{\text{sig}}=10\,\text{k}\Omega$ 時輸出電阻為 $125\,\Omega$，將 $R_{\text{sig}}$ 加倍後輸出電阻升至 $225\,\Omega$。求接 $R_{\text{sig}}=10\,\text{k}\Omega$ 與 $R_L=1\,\text{k}\Omega$ 時的整體電壓增益。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-87" title="Problem 7.87｜Darlington 隨耦器增益與輸出電阻" type="homework" source="Sedra/Smith 8e p.487 (PDF 517), Problem 7.87" topic="放大器基本組態">
+
+**題意整理：** Fig. 7.48(b) 的 Darlington 隨耦器設 $I_{C2}=10\,\text{mA}, \beta_1=\beta_2=100, R_{\text{sig}}=1\,\text{M}\Omega, R_L=1\,\text{k}\Omega$。求 $G_{vo}, R_{\text{out}}, G_v$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-88" title="Problem 7.88｜通用三組態 BJT 放大器公式推導" type="homework" source="Sedra/Smith 8e p.487 (PDF 517), Problem 7.88" topic="放大器基本組態">
+
+**題意整理：** 針對 Fig. P7.88（忽略 Early 效應）：(a) 求 $v_e/v_{\text{sig}}$ 與 $v_c/v_{\text{sig}}$。(b) 若 X 端接地、$v_{\text{sig}}$ 改接至 Y 端，求新的 $v_c/v_{\text{sig}}$ 表示式。
+
+![Figure P7.88 通用 BJT 放大器組態](../assets/images/ch7-fig-p7-88.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-89" title="Problem 7.89｜Early 效應修正 CE 放大器增益" type="homework" source="Sedra/Smith 8e p.487 (PDF 517), Problem 7.89" topic="放大器基本組態">
+
+**題意整理：** 某 CE 放大器（$R_C=10\,\text{k}\Omega, I_C=1\,\text{mA}, V_A=125\,\text{V}$）忽略 Early 效應時算得 $G_v=-100\,\text{V/V}$。計入 $r_o$ 後重新估算增益。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-90" title="Problem 7.90｜含 $r_o$ 之源極隨耦器增益推導" type="homework" source="Sedra/Smith 8e p.487 (PDF 517), Problem 7.90" topic="放大器基本組態">
+
+**題意整理：** 證明計入 $r_o$ 後源極隨耦器增益為 $G_v = \frac{R_L\|r_o}{(R_L\|r_o) + 1/g_m}$。若空載時 $G_v=0.98$、接 $R_L=500\,\Omega$ 後增益減半，反推 $g_m$ 與 $r_o$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-91" title="Problem 7.91｜偏壓電流與 $r_o$ 對 CE 增益影響" type="homework" source="Sedra/Smith 8e p.487 (PDF 517), Problem 7.91" topic="放大器基本組態">
+
+**題意整理：** 設 $R_{\text{sig}}=10\,\text{k}\Omega, R_C\|R_L=10\,\text{k}\Omega, \beta=100, V_A=25\,\text{V}$。計入 $r_o$ 後計算 $I_C=0.1, 0.2, 0.5, 1.0, 1.25\,\text{mA}$ 時的 $|G_v|$，並求達成 $|G_v|=50\,\text{V/V}$ 的 $I_C$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-92" title="Problem 7.92｜單電源四電阻 MOS 偏壓設計" type="homework" source="Sedra/Smith 8e p.487 (PDF 517), Problem 7.92" topic="放大器偏壓設計">
+
+**題意整理：** 採 Fig. 7.50(c) 架構與 $9\,\text{V}$ 電源（$V_t=0.7\,\text{V}, \lambda=0, k_n=5\,\text{mA/V}^2$），設計 $I_D=0.2\,\text{mA}$ 且 $R_S, R_D$ 各跨約三分之一電源電壓（較大閘極電阻取 $22\,\text{M}\Omega$）。求四個電阻值與飽和邊際。（對應影片例題 VE 7.2）
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-93" title="Problem 7.93｜雙電源 MOS 偏壓設計" type="homework" source="Sedra/Smith 8e p.488 (PDF 518), Problem 7.93" topic="放大器偏壓設計">
+
+**題意整理：** 採 Fig. 7.50(e) 與 $\pm 5\,\text{V}$ 電源（$V_t=0.7\,\text{V}, \lambda=0, k_n=5\,\text{mA/V}^2, R_G=10\,\text{M}\Omega$），設計 $I_D=0.2\,\text{mA}$ 且 $V_D$ 位於截止與三極區邊界中點。求 $R_S, R_D$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-94" title="Problem 7.94｜製程誤差與短路故障對偏壓電流影響" type="homework" source="Sedra/Smith 8e p.488 (PDF 518), Problem 7.94" topic="放大器偏壓設計">
+
+**題意整理：** Fig. 7.50(c) 若因故障使 $R_S=0$（$V_{DD}=15\,\text{V}, R_{G1}=10\,\text{M}\Omega, R_{G2}=5.1\,\text{M}\Omega, k_n\in[0.2,0.3]\,\text{mA/V}^2, V_t\in[1.0,1.5]\,\text{V}$），求 $V_G$ 與極端 $I_D$ 範圍；並設計 $R_S$ 限制最大 $I_D\le 1.5\,\text{mA}$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-95" title="Problem 7.95｜$k_n$ 變異對固定閘壓含 $R_S$ 偏壓影響" type="homework" source="Sedra/Smith 8e p.488 (PDF 518), Problem 7.95" topic="放大器偏壓設計">
+
+**題意整理：** Fig. 7.50(c) 設 $V_G=4\,\text{V}, R_S=15\,\text{k}\Omega, V_t=0.7\,\text{V}, k_n=2\,\text{mA/V}^2$。求偏壓電流 $I_D$，以及 $k_n$ 升高 $50\%$ 時的電流增加百分比。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-96" title="Problem 7.96｜門檻電壓下降對偏壓影響" type="homework" source="Sedra/Smith 8e p.488 (PDF 518), Problem 7.96" topic="放大器偏壓設計">
+
+**題意整理：** Fig. 7.50(c) 設 $V_G=5\,\text{V}, R_S=2\,\text{k}\Omega, k_n=2\,\text{mA/V}^2$，測得 $V_S=2\,\text{V}$。求 $V_t$；若換成 $V_t$ 低 $0.5\,\text{V}$ 的元件，求新的 $V_S$ 與 $I_D$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-97" title="Problem 7.97｜雙電源 MOS 最大增益偏壓設計" type="homework" source="Sedra/Smith 8e p.488 (PDF 518), Problem 7.97" topic="放大器偏壓設計">
+
+**題意整理：** 設計 Fig. 7.50(e)（$V_t=0.6\,\text{V}, k_n=5\,\text{mA/V}^2, V_{DD}=V_{SS}=3\,\text{V}, I_D=0.4\,\text{mA}$），在允許 $1.2\,\text{V}$ 峰對峰擺幅下最大化增益與 $R_D$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-98" title="Problem 7.98｜PMOS 四電阻分壓偏壓設計" type="homework" source="Sedra/Smith 8e p.488 (PDF 518), Problem 7.98" topic="放大器偏壓設計">
+
+**題意整理：** 設計 Fig. P7.98 的 PMOS 偏壓（$I_D=1\,\text{mA}, V_D=3\,\text{V}$、距三極區邊界 $1\,\text{V}$、分壓電流 $10\,\mu\text{A}$）。分別對 (a) $|V_t|=1\,\text{V}, k'_p W/L=0.5\,\text{mA/V}^2$ 與 (b) $|V_t|=2\,\text{V}, k'_p W/L=1.25\,\text{mA/V}^2$ 求所有電阻與節點電壓。
+
+![Figure P7.98 PMOS 四電阻偏壓電路](../assets/images/ch7-fig-p7-98.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-99" title="Problem 7.99｜電流對 $K$ 的靈敏度函數推導" type="homework" source="Sedra/Smith 8e p.488 (PDF 518), Problem 7.99" topic="放大器偏壓設計">
+
+**題意整理：** (a) 證明固定 $V_t$ 下 $S_K^{I_D} = 1/(1+2\sqrt{KI_D}R_S)$。(b) 對 $K=100\,\mu\text{A/V}^2\pm 10\%, V_t=1\,\text{V}$，設計 $R_S$ 使 $I_D=100\,\mu\text{A}\pm 1\%$ 並求 $V_{GS}, V_{SS}$。(c) 改用 $V_{SS}=5\,\text{V}$ 求 $R_S$ 與電流變異。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-100" title="Problem 7.100｜電流對 $V_t$ 的靈敏度函數推導" type="homework" source="Sedra/Smith 8e p.489 (PDF 519), Problem 7.100" topic="放大器偏壓設計">
+
+**題意整理：** (a) 證明固定 $V_{GS}$ 時 $S_{V_t}^{I_D} = -2V_t/V_{OV}$ 並求 $V_t=0.5\,\text{V}\pm 5\%, V_{OV}=0.25\,\text{V}$ 的電流變異。(b) 證明含 $R_S$ 時 $S_{V_t}^{I_D} = -2V_t/(V_{OV}+2I_D R_S)$，並求限制變異在 $\pm 5\%$ 內所需的 $I_D R_S, V_G, R_S$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-101" title="Problem 7.101｜MOS 汲極回授偏壓工作點比較" type="homework" source="Sedra/Smith 8e p.489 (PDF 519), Problem 7.101" topic="放大器偏壓設計">
+
+**題意整理：** Fig. 7.52 設 $R_G=10\,\text{M}\Omega, R_D=5\,\text{k}\Omega, V_{DD}=5\,\text{V}$。分別求 (a) $V_t=0.7\,\text{V}, k_n=5\,\text{mA/V}^2$ 與 (b) $V_t=1.5\,\text{V}, k_n=10\,\text{mA/V}^2$ 時的 $V_D$ 與 $V_G$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-102" title="Problem 7.102｜回授偏壓汲極電阻設計" type="homework" source="Sedra/Smith 8e p.489 (PDF 519), Problem 7.102" topic="放大器偏壓設計">
+
+**題意整理：** 參考 Fig. 7.52（$V_{DD}=3\,\text{V}, V_t=0.75\,\text{V}, k_n=3.2\,\text{mA/V}^2$），求建立 $I_D=0.2\,\text{mA}$ 所需的 $R_D$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-103" title="Problem 7.103｜分壓式汲極回授偏壓設計" type="homework" source="Sedra/Smith 8e p.489 (PDF 519), Problem 7.103" topic="放大器偏壓設計">
+
+**題意整理：** 設計 Fig. P7.103（$V_{DD}=3\,\text{V}, V_t=0.8\,\text{V}, k_n=4\,\text{mA/V}^2, \lambda=0$），偏壓在 $I_D=0.5\,\text{mA}$ 且允許 $1\,\text{V}$ 負向擺幅；最大回授電阻採 $13\,\text{M}\Omega$，求 $R_D, R_{G1}, R_{G2}$。
+
+![Figure P7.103 分壓回授 NMOS 電路](../assets/images/ch7-fig-p7-103.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-104" title="Problem 7.104｜固定 $V_{BE}$ BJT 偏壓之敏感度" type="homework" source="Sedra/Smith 8e p.489 (PDF 519), Problem 7.104" topic="放大器偏壓設計">
+
+**題意整理：** Fig. 7.53(a)（$V_{CC}=3\,\text{V}, R_C=2\,\text{k}\Omega, I_C=1\,\text{mA}$ 時 $V_{BE}=0.710\,\text{V}$）。求 $R_{B1}/R_{B2}$，並分析兩電阻各含 $\pm 1\%$ 誤差時的 $V_{BE}, I_C, V_{CE}$ 範圍。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-105" title="Problem 7.105｜固定 $I_B$ BJT 偏壓之 $\beta$ 誤差" type="homework" source="Sedra/Smith 8e p.489 (PDF 519), Problem 7.105" topic="放大器偏壓設計">
+
+**題意整理：** Fig. 7.53(b)（$V_{CC}=3\,\text{V}, R_C=2\,\text{k}\Omega$, 標稱 $\beta=100$、範圍 $50$–$150$）。求使標稱 $I_C=1\,\text{mA}$ 的 $R_B$，以及對應的 $I_C$ 與 $V_{CE}$ 範圍。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-106" title="Problem 7.106｜單電源四電阻 BJT 偏壓設計" type="homework" source="Sedra/Smith 8e p.489 (PDF 519), Problem 7.106" topic="放大器偏壓設計">
+
+**題意整理：** 採 Fig. 7.54(a) 與 $9\,\text{V}$ 電源平均分配 $R_C, V_{CE}, R_E$（$I_C=0.5\,\text{mA}$, 最小 $\beta=80$, 分壓電流約 $I_E/10$）。選用 $5\%$ 標準電阻，再以 $\beta=80$ 驗算最終 $V_B, V_E, V_C, I_C$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-107" title="Problem 7.107｜BJT 單電源偏壓替代設計" type="homework" source="Sedra/Smith 8e p.490 (PDF 520), Problem 7.107" topic="放大器偏壓設計">
+
+**題意整理：** 改以最小 $\beta=80$ 直接起算重做 Problem 7.106（$V_{CC}=9\,\text{V}, I_C=0.5\,\text{mA}$, 分壓電流約 $I_C/10$），選用 $5\%$ 標準電阻並求最終 $I_E, I_C, V_B, V_C$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-108" title="Problem 7.108｜限制 $I_E$ 漂移的 $R_B/R_E$ 比值設計" type="homework" source="Sedra/Smith 8e p.490 (PDF 520), Problem 7.108" topic="放大器偏壓設計">
+
+**題意整理：** 針對 Fig. 7.54(a)（標稱 $\beta=100$、範圍 $50$–$150$），求使 $I_E$ 穩定在 $\pm 5\%$ 內的最大 $R_B/R_E$ 與對應 $V_{BB}$；並在 $V_{CC}=5\,\text{V}, I_E=0.5\,\text{mA}, V_{CE}=1.0\,\text{V}$ 下求所有電阻並驗證。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-109" title="Problem 7.109｜雙電源 BJT 偏壓設計" type="homework" source="Sedra/Smith 8e p.490 (PDF 520), Problem 7.109" topic="放大器偏壓設計">
+
+**題意整理：** Fig. 7.55 採 $\pm 1.5\,\text{V}$ 電源（$I_C=0.2\,\text{mA}, V_C-V_E=1\,\text{V}$, 最小 $\beta=50$, $R_B$ 壓降限於 $R_E$ 壓降十分之一）。選用 $5\%$ 標準電阻並驗算 $\beta=\infty$ 與 $\beta=50$ 的工作點。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-110" title="Problem 7.110｜雙電源高溫漂移 BJT 偏壓分析" type="homework" source="Sedra/Smith 8e p.490 (PDF 520), Problem 7.110" topic="放大器偏壓設計">
+
+**題意整理：** Fig. 7.55 採 $\pm 3\,\text{V}$ 電源與 $R_B=0$（$I_E=0.2\,\text{mA}, \beta=50$），在允許 $\pm 1\,\text{V}$ 擺幅下求 $R_E, R_C$；再估算溫度從 $25^\circ\text{C}$ 升至 $125^\circ\text{C}$ 時的集極電流變異百分比。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-111" title="Problem 7.111｜集極回授偏壓設計與 $\beta$ 漂移" type="homework" source="Sedra/Smith 8e p.490 (PDF 520), Problem 7.111" topic="放大器偏壓設計">
+
+**題意整理：** 採 Fig. 7.56 與 $3\,\text{V}$ 電源（$I_E=0.5\,\text{mA}$, 標稱 $\beta=100$, 擺幅 $\pm 1\,\text{V}$）並選用 $5\%$ 標準電阻，分別驗算 $\beta=50$ 與 $\beta=150$ 時的 $I_E$ 與允許擺幅。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-112" title="Problem 7.112｜改良型雙電阻回授偏壓設計" type="homework" source="Sedra/Smith 8e p.490 (PDF 520), Problem 7.112" topic="放大器偏壓設計">
+
+**題意整理：** 先以 $3\,\text{V}$ 電源設計 Fig. 7.56（$I_C=1\,\text{mA}, V_C=V_{CC}/2, \beta=100$）並比較 $\beta=\infty$；再改用 Fig. P7.112 加入 $R_{B2}$（流經電流等於 $I_B$），求 $\beta=100$ 與 $\beta=\infty$ 下的 $V_C, I_C$。
+
+![Figure P7.112 改良型雙電阻回授偏壓](../assets/images/ch7-fig-p7-112.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-113" title="Problem 7.113｜高增益電流源負載 BJT 偏壓設計" type="homework" source="Sedra/Smith 8e p.490 (PDF 520), Problem 7.113" topic="放大器偏壓設計">
+
+**題意整理：** 設計 Fig. P7.113（$\beta=100$）中的電流源 $I$ 與 $R_B$，使 $I_C=0.5\,\text{mA}$ 且 $V_C=1.5\,\text{V}$。
+
+![Figure P7.113 電流源負載 BJT 電路](../assets/images/ch7-fig-p7-113.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-114" title="Problem 7.114｜BJT 恆流源公式推導" type="homework" source="Sedra/Smith 8e p.491 (PDF 521), Problem 7.114" topic="放大器偏壓設計">
+
+**題意整理：** 證明 Fig. P7.114 恆流源輸出電流滿足 $I_O = \alpha\frac{V_{CC}[R_2/(R_1+R_2)]-V_{BE}}{R_E+(R_1\|R_2)/(\beta+1)}$。
+
+![Figure P7.114 BJT 恆流源電路](../assets/images/ch7-fig-p7-114.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-115" title="Problem 7.115｜$V_{BE}$ 補償型恆流源設計" type="homework" source="Sedra/Smith 8e p.491 (PDF 521), Problem 7.115" topic="放大器偏壓設計">
+
+**題意整理：** 針對 Fig. P7.115（完全匹配且 $\beta=\infty$），推導當 $R_1=R_2$ 時 $I_O = V_{CC}/(2R_E)$ 與 $V_{BE}$ 無關；並對 $V_{CC}=10\,\text{V}, V_{BE}=0.7\,\text{V}$ 設計 $I_O=0.5\,\text{mA}$ 與最低集極電壓。
+
+![Figure P7.115 $V_{BE}$ 補償恆流源](../assets/images/ch7-fig-p7-115.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-116" title="Problem 7.116｜PNP 簡易電流源設計" type="homework" source="Sedra/Smith 8e p.491 (PDF 521), Problem 7.116" topic="放大器偏壓設計">
+
+**題意整理：** 參考 Fig. P7.116（$|V_{BE}|=0.7\,\text{V}$），求產生 $I_O\simeq 0.5\,\text{mA}$ 的電阻 $R$，以及集極允許的最高電壓。
+
+![Figure P7.116 PNP 簡易電流源](../assets/images/ch7-fig-p7-116.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-117" title="Problem 7.117｜含 $r_o$ 之 CS 放大器整體增益" type="homework" source="Sedra/Smith 8e p.491 (PDF 521), Problem 7.117" topic="離散電晶體放大器">
+
+**題意整理：** 某 CS 放大器 $g_m=5\,\text{mA/V}, r_o=50\,\text{k}\Omega, R_D=10\,\text{k}\Omega, R_{G1}\|R_{G2}=10\,\text{M}\Omega, R_{\text{sig}}=1\,\text{M}\Omega, R_L=20\,\text{k}\Omega$，求整體增益 $G_v$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-118" title="Problem 7.118｜離散 CS 放大器完整分析與源極退化" type="homework" source="Sedra/Smith 8e p.491 (PDF 521), Problem 7.118" topic="離散電晶體放大器">
+
+**題意整理：** Fig. 7.57(a) 設 $V_t=0.75\,\text{V}, V_A=50\,\text{V}, V_{DD}=5\,\text{V}, R_{G1}=750\,\text{k}\Omega, R_{G2}=500\,\text{k}\Omega, R_D=10\,\text{k}\Omega, R_S=4\,\text{k}\Omega, R_{\text{sig}}=100\,\text{k}\Omega, R_L=10\,\text{k}\Omega$。驗證 $I_D=0.25\,\text{mA}, V_{OV}=0.25\,\text{V}$ 並求 $k_n, V_D, R_{\text{in}}, G_v$、最大飽和輸入峰值，以及將輸入容量加倍所需的未旁路源極電阻 $R$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-119" title="Problem 7.119｜PMOS 離散 CS 放大器設計" type="homework" source="Sedra/Smith 8e p.491–492 (PDF 521–522), Problem 7.119" topic="離散電晶體放大器">
+
+**題意整理：** Fig. P7.119 的 PMOS 參數為 $V_{tp}=-0.75\,\text{V}$、$|V_A|$ 很大。(a) 選 $R_S$ 使 $I_D=0.5\,\text{mA}, |V_{OV}|=0.25\,\text{V}$。(b) 選 $R_D$ 使 $G_v=-12\,\text{V/V}$。(c) 求維持飽和的最大 $\hat{v}_{\text{sig}}$ 與輸出。(d) 若限 $\hat{v}_{\text{sig}}=50\,\text{mV}$，求可提升的最大 $R_D$ 與新增益。
+
+![Figure P7.119 PMOS 離散 CS 放大器](../assets/images/ch7-fig-p7-119.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-120" title="Problem 7.120｜同軸電纜匹配之 CS-CG 放大鏈" type="homework" source="Sedra/Smith 8e p.492 (PDF 522), Problem 7.120" topic="離散電晶體放大器">
+
+**題意整理：** Fig. P7.120 以 CS 級 $Q_1$、$50\,\Omega$ 同軸電纜與 CG 級 $Q_2$ 放大脈衝訊號。要求 $Q_2$ 輸入電阻匹配 $50\,\Omega$，求 $g_{m2}$、$Q_1$ 汲極電流與電壓脈衝振幅，以及產生 $1\,\text{V}$ 輸出所需的 $R_D$。
+
+![Figure P7.120 同軸電纜 CS-CG 放大器](../assets/images/ch7-fig-p7-120.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-121" title="Problem 7.121｜多功能三端 NMOS 放大器分析" type="homework" source="Sedra/Smith 8e p.492 (PDF 522), Problem 7.121" topic="離散電晶體放大器">
+
+**題意整理：** Fig. P7.121 設 $V_t=0.8\,\text{V}, k_n=5\,\text{mA/V}^2, V_A=40\,\text{V}$。設計 $R_S, R_D, R_G$ 使 $I_D=0.4\,\text{mA}$、汲極擺幅達 $\pm 0.8\,\text{V}$ 且 $R_{\text{in}}=10\,\text{M}\Omega$；再分別依 X/Y/Z 端接地條件計算 CS、源極隨耦與 CG 三組態增益與輸出電阻。
+
+![Figure P7.121 多功能三端 NMOS 電路](../assets/images/ch7-fig-p7-121.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-122" title="Problem 7.122｜源極隨耦接 CG 級聯分析" type="homework" source="Sedra/Smith 8e p.493 (PDF 523), Problem 7.122" topic="離散電晶體放大器">
+
+**題意整理：** Fig. P7.122 設兩顆 NMOS 皆為 $g_m=5\,\text{mA/V}$ 且 $r_o$ 很大。分別求 (a) 源極隨耦的開路增益與輸出電阻、(b) CG 的輸入電阻與增益，以及 (c) 兩者級聯的整體增益 $v_o/v_i$。
+
+![Figure P7.122 源極隨耦與 CG 級聯](../assets/images/ch7-fig-p7-122.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-123" title="Problem 7.123｜MOS 反相回授放大器分析" type="homework" source="Sedra/Smith 8e p.493 (PDF 523), Problem 7.123" topic="離散電晶體放大器">
+
+**題意整理：** Fig. P7.123 設 $V_t=0.6\,\text{V}, k_n=5\,\text{mA/V}^2, V_A=60\,\text{V}$。(a) 在 $V_{OV}=0.2\,\text{V}$ 下求 $V_D, I_D, R_D$。(b) 求 $g_m, r_o$。(c) 證明閉迴路增益式 $v_o/v_{\text{sig}} = -\frac{R_2/R_1}{1 + \frac{1+R_2/R_1}{g_m(R_D\|r_o\|R_2)(1-1/g_mR_2)}}$ 並求數值。
+
+![Figure P7.123 MOS 反相回授放大器](../assets/images/ch7-fig-p7-123.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-124" title="Problem 7.124｜MOS 非反相回授放大器分析" type="homework" source="Sedra/Smith 8e p.493–494 (PDF 523–524), Problem 7.124" topic="離散電晶體放大器">
+
+**題意整理：** Fig. P7.124 設 $V_t=0.6\,\text{V}, k_n=5\,\text{mA/V}^2$（忽略 Early 效應）。求 $V_{OV}=0.2\,\text{V}$ 下之 $V_D, I_D, R_D, g_m$，並證明 $v_o/v_{\text{sig}}$ 與 $R_{\text{in}}$ 表示式後代入計算數值。
+
+![Figure P7.124 MOS 非反相回授放大器](../assets/images/ch7-fig-p7-124.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-125" title="Problem 7.125｜離散 CE 放大器完整分析" type="homework" source="Sedra/Smith 8e p.494 (PDF 524), Problem 7.125" topic="離散電晶體放大器">
+
+**題意整理：** Fig. 7.58(a) 設 $V_{CC}=9\,\text{V}, R_{B1}=120\,\text{k}\Omega, R_{B2}=62\,\text{k}\Omega, R_E=4.7\,\text{k}\Omega, R_C=10\,\text{k}\Omega, \beta=100, R_{\text{sig}}=5\,\text{k}\Omega, R_L=5\,\text{k}\Omega$。求 $I_C, R_{\text{in}}$ 與整體增益 $v_o/v_{\text{sig}}$。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-126" title="Problem 7.126｜離散 CE 放大器標準電阻設計" type="homework" source="Sedra/Smith 8e p.494 (PDF 524), Problem 7.126" topic="離散電晶體放大器">
+
+**題意整理：** 採 Fig. 7.58(a) 架構與 $15\,\text{V}$ 電源，在 $R_{\text{sig}}=R_L=2\,\text{k}\Omega$ 間設計 $G_v\simeq -40\,\text{V/V}$、$I_E\simeq 2\,\text{mA}$、分壓電流約 $I_E/10$、$V_B\simeq V_{CC}/3$（$\beta=100$），並選用 $5\%$ 標準電阻。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-127" title="Problem 7.127｜電阻位準放大 3 倍對 CE 增益影響" type="homework" source="Sedra/Smith 8e p.494 (PDF 524), Problem 7.127" topic="離散電晶體放大器">
+
+**題意整理：** 將 Problem 7.125 各電阻放大約 3 倍至 $R_{B1}=360\,\text{k}\Omega, R_{B2}=180\,\text{k}\Omega, R_E=15\,\text{k}\Omega, R_C=30\,\text{k}\Omega$（$V_{CC}=9\,\text{V}, R_{\text{sig}}=R_L=5\,\text{k}\Omega, \beta=100$），重算增益並評析改善效果。
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-128" title="Problem 7.128｜電流源偏壓 CE 放大器設計" type="homework" source="Sedra/Smith 8e p.494 (PDF 524), Problem 7.128" topic="離散電晶體放大器">
+
+**題意整理：** 設計 Fig. P7.128（$V_{CC}=5\,\text{V}, \beta=100$）滿足 $R_{\text{in}}\simeq 10\,\text{k}\Omega$、$R_B$ 直流壓降約 $0.2\,\text{V}$、並在 $\hat{v}_{be}=5\,\text{mV}$ 且 $V_{CB}\ge -0.4\,\text{V}$ 下最大化開路增益。求 $I, R_B, R_C$（$5\%$ 標準值）與 $R_{\text{sig}}=R_L=20\,\text{k}\Omega$ 時的整體增益。
+
+![Figure P7.128 電流源偏壓 CE 電路](../assets/images/ch7-fig-p7-128.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-129" title="Problem 7.129｜雙電源 CE 放大器設計" type="homework" source="Sedra/Smith 8e p.494–495 (PDF 524–525), Problem 7.129" topic="離散電晶體放大器">
+
+**題意整理：** Fig. P7.129 設 $\beta=100$。求使 $I_E\simeq 0.2\,\text{mA}$ 的 $R_E$、使 $V_C\simeq +0.5\,\text{V}$ 的 $R_C$，以及 $R_L=10\,\text{k}\Omega$ 時的整體電壓增益。（對應影片例題 VE 7.3）
+
+![Figure P7.129 雙電源 CE 放大器](../assets/images/ch7-fig-p7-129.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-130" title="Problem 7.130｜兩級級聯離散 CE 放大器分析" type="homework" source="Sedra/Smith 8e p.495 (PDF 525), Problem 7.130" topic="離散電晶體放大器">
+
+**題意整理：** Fig. P7.130 設 $V_{CC}=15\,\text{V}, R_1=100\,\text{k}\Omega, R_2=47\,\text{k}\Omega, R_E=3.9\,\text{k}\Omega, R_C=6.8\,\text{k}\Omega, \beta=100, R_{\text{sig}}=5\,\text{k}\Omega, R_L=2\,\text{k}\Omega$。依序求直流工作點、小訊號等效電路、$R_{\text{in1}}, v_{b1}/v_{\text{sig}}, R_{\text{in2}}, v_{b2}/v_{b1}, v_o/v_{b2}$ 與整體增益 $v_o/v_{\text{sig}}$。
+
+![Figure P7.130 兩級級聯離散 CE 放大器](../assets/images/ch7-fig-p7-130.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-131" title="Problem 7.131｜含未旁路 $R_e$ 之電流源偏壓 CE" type="homework" source="Sedra/Smith 8e p.495 (PDF 525), Problem 7.131" topic="離散電晶體放大器">
+
+**題意整理：** Fig. P7.131 設 $\beta=100$。求 $R_{\text{in}}$ 與增益 $v_o/v_{\text{sig}}$，以及 $\hat{v}_{be}\le 5\,\text{mV}$ 下的最大輸入與對應輸出訊號。（對應影片例題 VE 7.4）
+
+![Figure P7.131 含未旁路電阻 CE 電路](../assets/images/ch7-fig-p7-131.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-132" title="Problem 7.132｜集極回授含 $R_e$ 之 CE 放大器" type="homework" source="Sedra/Smith 8e p.496 (PDF 526), Problem 7.132" topic="離散電晶體放大器">
+
+**題意整理：** Fig. P7.132 設 $\beta=100$。求直流集極電流與集極電壓，並以 T 模型畫出小訊號等效電路計算 $v_o/v_i$。
+
+![Figure P7.132 回授含射極電阻 CE 電路](../assets/images/ch7-fig-p7-132.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-133" title="Problem 7.133｜匹配 75-Ω 之離散 CB 放大器設計" type="homework" source="Sedra/Smith 8e p.496 (PDF 526), Problem 7.133" topic="離散電晶體放大器">
+
+**題意整理：** 針對 Fig. P7.133（$\beta=100$），求使 $R_{\text{in}}=R_{\text{sig}}=75\,\Omega$ 所需的偏壓電流 $I$ 與對應的電壓增益 $v_o/v_{\text{sig}}$。
+
+![Figure P7.133 匹配 75-Ω 離散 CB 電路](../assets/images/ch7-fig-p7-133.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-134" title="Problem 7.134｜射極隨耦器對 $\beta$ 範圍之變化" type="homework" source="Sedra/Smith 8e p.496 (PDF 526), Problem 7.134" topic="離散電晶體放大器">
+
+**題意整理：** 針對 Fig. P7.134 的射極隨耦器，分別在 $\beta=80$ 與 $\beta=180$ 下求 $I_E, V_E, V_B$、輸入電阻 $R_{\text{in}}$ 與整體增益 $v_o/v_{\text{sig}}$。
+
+![Figure P7.134 射極隨耦器電路](../assets/images/ch7-fig-p7-134.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-135" title="Problem 7.135｜PNP 射極隨耦器完整分析" type="homework" source="Sedra/Smith 8e p.496 (PDF 526), Problem 7.135" topic="離散電晶體放大器">
+
+**題意整理：** 針對 Fig. P7.135 的 PNP 射極隨耦器（$\beta=100$, 忽略 $r_o$），求直流射極電流、輸入電阻 $R_{\text{in}}$、電壓增益 $v_o/v_{\text{sig}}$、電流增益 $i_o/i_i$ 與輸出電阻 $R_{\text{out}}$。
+
+![Figure P7.135 PNP 射極隨耦器](../assets/images/ch7-fig-p7-135.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-136" title="Problem 7.136｜自舉射極隨耦器優勢比較" type="homework" source="Sedra/Smith 8e p.497 (PDF 527), Problem 7.136" topic="離散電晶體放大器">
+
+**題意整理：** 針對 Fig. P7.136 自舉隨耦器（$\beta=100$），求 $I_E, g_m, r_e, r_\pi$；並以 T 模型比較電容 $C_B$ 短路與開路兩種情況下的 $R_{\text{in}}$ 與 $v_o/v_{\text{sig}}$。
+
+![Figure P7.136 自舉射極隨耦器](../assets/images/ch7-fig-p7-136.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-137" title="Problem 7.137｜雙級串接射極隨耦器分析" type="homework" source="Sedra/Smith 8e p.497 (PDF 527), Problem 7.137" topic="離散電晶體放大器">
+
+**題意整理：** Fig. P7.137 設 $\beta_1=50, \beta_2=100, V_{BE}=0.7\,\text{V}$。求兩級射極電流與 $V_{B1}, V_{B2}$；接 $R_L=1\,\text{k}\Omega$ 時求 $v_o/v_{b2}, R_{ib2}, R_{\text{in}}, v_{e1}/v_{b1}$，以及 $R_{\text{sig}}=100\,\text{k}\Omega$ 時的 $v_{b1}/v_{\text{sig}}$ 與整體增益。
+
+![Figure P7.137 雙級射極隨耦器電路](../assets/images/ch7-fig-p7-137.png)
+
+</PracticeCard>
+
+<PracticeCard id="elec-ch7-problem-7-138" title="Problem 7.138｜射極退化拓展 CE 頻寬計算" type="homework" source="Sedra/Smith 8e p.497 (PDF 527), Problem 7.138" topic="離散電晶體放大器">
+
+**題意整理：** 某 CE 放大器中頻增益 $|A_M|=100\,\text{V/V}$、下截止頻率 $f_L=100\,\text{Hz}$、上截止頻率 $f_H=500\,\text{kHz}$、$I_C=1\,\text{mA}$。已知加入 $R_e$ 會使 $f_L, A_M$ 下降且 $f_H$ 提升 $(1+g_m R_e)$ 倍，求使 $f_H \ge 2\,\text{MHz}$ 所需的 $R_e$ 與新 $f_L, A_M$。
+
 </PracticeCard>
