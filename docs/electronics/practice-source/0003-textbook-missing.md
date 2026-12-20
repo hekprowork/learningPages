@@ -267,7 +267,7 @@ $A_{vo}=100\text{ V/V}$；負載功率增益約 **44 dB**。
 </template>
 </PracticeCard>
 
-<PracticeCard type="practice" id="elec-ch1-missing-problem-1-1" title="歐姆定律：由兩個電路量求第三量" source="Chapter 1 Problem 1.1 · 教材 PDF p.76（印刷 p.46）" topic="電路基礎">
+<PracticeCard type="homework" id="elec-ch1-missing-problem-1-1" title="歐姆定律：由兩個電路量求第三量" source="Chapter 1 Problem 1.1 · 教材 PDF p.76（印刷 p.46）" topic="電路基礎">
 
 對下列電阻情況，依歐姆定律求缺少的電壓或電流：
 
@@ -297,7 +297,7 @@ $(a)$ $I=0.5\text{ mA}$；$(b)$ $R=2\text{ k}\Omega$；$(c)$ $V=2\text{ V}$；$(
 </template>
 </PracticeCard>
 
-<PracticeCard type="practice" id="elec-ch1-missing-problem-1-2" title="電阻功率與安全額定值" source="Chapter 1 Problem 1.2 · 教材 PDF p.76（印刷 p.46）" topic="電路基礎">
+<PracticeCard type="homework" id="elec-ch1-missing-problem-1-2" title="電阻功率與安全額定值" source="Chapter 1 Problem 1.2 · 教材 PDF p.76（印刷 p.46）" topic="電路基礎">
 
 對教材列出的各個電阻工作情況，求耗散功率，並從 $1/8\text{ W},1/4\text{ W},1/2\text{ W},1\text{ W},2\text{ W}$ 中選擇足以安全工作的標準額定值：
 
@@ -326,7 +326,7 @@ $$
 </template>
 </PracticeCard>
 
-<PracticeCard type="practice" id="elec-ch1-missing-problem-1-3" title="歐姆定律與功率定律聯立求解" source="Chapter 1 Problem 1.3 · 教材 PDF p.76（印刷 p.46）" topic="電路基礎">
+<PracticeCard type="homework" id="elec-ch1-missing-problem-1-3" title="歐姆定律與功率定律聯立求解" source="Chapter 1 Problem 1.3 · 教材 PDF p.76（印刷 p.46）" topic="電路基礎">
 
 對每組已知量求出其餘兩個量：
 

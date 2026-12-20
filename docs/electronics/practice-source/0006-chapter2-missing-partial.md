@@ -211,7 +211,7 @@ At $\omega=10\,\mathrm{rad/s}$, $\lvert V_o/V_i\rvert=0.1\,\mathrm{V/V}$ and $\p
 
 ## End-of-Chapter Problems
 
-<PracticeCard id="electronics-ch2-problem-2-1" type="practice" title="Problem 2.1" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
+<PracticeCard id="electronics-ch2-problem-2-1" type="homework" title="Problem 2.1" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
 
 What is the minimum number of pins required for a so-called dual-op-amp IC package, one containing two op amps? What is the number of pins required for a so-called quad-op-amp package, one containing four op amps?
 
@@ -223,7 +223,7 @@ What is the minimum number of pins required for a so-called dual-op-amp IC packa
 
 </PracticeCard>
 
-<PracticeCard id="electronics-ch2-problem-2-2" type="practice" title="Problem 2.2" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
+<PracticeCard id="electronics-ch2-problem-2-2" type="homework" title="Problem 2.2" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
 
 The circuit of Fig. P2.2 uses an op amp that is ideal except for having a finite gain (A). Measurements indicate $v_o=2.5\,\mathrm{V}$ when $v_i=1.0\,\mathrm{V}$. What is the op-amp gain (A)?
 
@@ -237,7 +237,7 @@ The circuit of Fig. P2.2 uses an op amp that is ideal except for having a finite
 
 </PracticeCard>
 
-<PracticeCard id="electronics-ch2-problem-2-3" type="practice" title="Problem 2.3" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
+<PracticeCard id="electronics-ch2-problem-2-3" type="homework" title="Problem 2.3" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
 
 Measurement of a circuit incorporating what is thought to be an ideal op amp shows the voltage at the op-amp output to be (-3.500\,\mathrm{V}) and that at the negative input to be (-1.000\,\mathrm{V}). For the amplifier to be ideal, what would you expect the voltage at the positive input to be? If the measured voltage at the positive input is (-1.002\,\mathrm{V}), what is likely to be the actual gain of the amplifier?
 
@@ -249,7 +249,7 @@ Measurement of a circuit incorporating what is thought to be an ideal op amp sho
 
 </PracticeCard>
 
-<PracticeCard id="electronics-ch2-problem-2-4" type="practice" title="Problem 2.4" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
+<PracticeCard id="electronics-ch2-problem-2-4" type="homework" title="Problem 2.4" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
 
 A set of experiments is run on an op amp that is ideal except for having a finite gain (A). The results are tabulated below. Are the results consistent? If not, are they reasonable, in view of the possibility of experimental error? What do they show the gain to be? Using this value, predict values of the measurements that were accidentally omitted (the blank entries).
 
@@ -271,7 +271,7 @@ A set of experiments is run on an op amp that is ideal except for having a finit
 
 </PracticeCard>
 
-<PracticeCard id="electronics-ch2-problem-2-5" type="practice" title="Problem 2.5" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
+<PracticeCard id="electronics-ch2-problem-2-5" type="homework" title="Problem 2.5" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
 
 Refer to Exercise 2.3. This problem explores an alternative internal structure for the op amp. In particular, we wish to model the internal structure of a particular op amp using two transconductance amplifiers and one transresistance amplifier. Suggest an appropriate topology. For equal transconductances $G_m$ and a transresistance (R_m), find an expression for the open-loop gain (A). For $G_m=100\,\mathrm{mA/V}$ and $R_m=1\times10^5\,\Omega$, what value of (A) results?
 
@@ -283,7 +283,7 @@ Refer to Exercise 2.3. This problem explores an alternative internal structure f
 
 </PracticeCard>
 
-<PracticeCard id="electronics-ch2-problem-2-6" type="practice" title="Problem 2.6" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
+<PracticeCard id="electronics-ch2-problem-2-6" type="homework" title="Problem 2.6" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
 
 Two amplifier inputs are expressed in each row of the table below either in terms of their node voltages with respect to ground, (v_1) and (v_2), or in terms of their differential and common-mode voltages, (v_{id}) and (v_{icm}). Complete the table.
 
@@ -303,7 +303,7 @@ Two amplifier inputs are expressed in each row of the table below either in term
 
 </PracticeCard>
 
-<PracticeCard id="electronics-ch2-problem-2-7" type="practice" title="Problem 2.7" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
+<PracticeCard id="electronics-ch2-problem-2-7" type="homework" title="Problem 2.7" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.148 / printed p.118" topic="Chapter 2">
 
 The two wires leading from the output terminals of a transducer pick up an interference signal that is a 60-Hz, 2-V sinusoid. The output signal of the transducer is sinusoidal of 5-mV amplitude and 1000-Hz frequency. Give expressions for (v_{cm}), (v_d), and the total signal between each wire and the system ground.
 
@@ -315,7 +315,7 @@ The two wires leading from the output terminals of a transducer pick up an inter
 
 </PracticeCard>
 
-<PracticeCard id="electronics-ch2-problem-2-8" type="practice" title="Problem 2.8" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.149 / printed p.119" topic="Chapter 2">
+<PracticeCard id="electronics-ch2-problem-2-8" type="homework" title="Problem 2.8" source="Sedra & Smith, Microelectronic Circuits, 8e — PDF p.149 / printed p.119" topic="Chapter 2">
 
 Nonideal (i.e., real) operational amplifiers respond to both the differential and common-mode components of their input signals (refer to Fig. 2.4 for signal representation). Thus the output voltage of the op amp can be expressed as
 
