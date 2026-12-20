@@ -167,3 +167,736 @@ chapter	id	title	type	topic	source	repo_path
 7	elec-ch7-problem-7-22	CE-EF 兩級放大器改善低阻負載衰減	homework	多級放大器與緩衝級	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
 7	elec-ch7-problem-7-23	達靈頓射極跟隨器的小訊號輸入電阻與增益	homework	達靈頓放大器小訊號分析	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
 7	elec-ch7-problem-7-24	極大化 CE 放大器對稱輸出擺幅的工作點設計	homework	放大器工作點與擺幅設計	自編習題 · Chapter 7	docs/electronics/practice-source/0032-chapter7-problems.md
+8	elec-ch8-problem-8-1	Problem 8.1｜基本 NMOS 電流鏡設計	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.562 (PDF 592), Problem 8.1	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-2	Problem 8.2｜MOS 電流源與輸出電阻	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.562 (PDF 592), Problem 8.2	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-3	Problem 8.3｜限制變動率之電流源設計	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.562 (PDF 592), Problem 8.3	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-4	Problem 8.4｜PMOS 電流源設計	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.562 (PDF 592), Problem 8.4	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-5	Problem 8.5｜0.18-μm NMOS 電流鏡模擬與計算	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.562 (PDF 592), Problem 8.5	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-6	Problem 8.6｜電流導向電路分析	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.562 (PDF 592), Problem 8.6	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-7	Problem 8.7｜CMOS 電流導向電路設計	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.562 (PDF 592), Problem 8.7	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-8	Problem 8.8｜三電晶體 PMOS 電流鏡組合	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.563 (PDF 593), Problem 8.8	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-9	Problem 8.9｜基本 BJT 電流鏡分析	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.563 (PDF 593), Problem 8.9	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-10	Problem 8.10｜Early 效應對 BJT 電流鏡的影響	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.563 (PDF 593), Problem 8.10	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-11	Problem 8.11｜BJT 電流鏡寬電流範圍特性	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.563 (PDF 593), Problem 8.11	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-12	Problem 8.12｜不同面積比之 BJT 電流鏡	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.563 (PDF 593), Problem 8.12	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-13	Problem 8.13｜PNP 基本電流鏡	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.563 (PDF 593), Problem 8.13	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-14	Problem 8.14｜PNP 電流源設計	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.563 (PDF 593), Problem 8.14	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-15	Problem 8.15｜多組 BJT 電流鏡直流節點分析	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.563 (PDF 593), Problem 8.15	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-16	Problem 8.16｜互補電流鏡直流分析	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.564 (PDF 594), Problem 8.16	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-17	Problem 8.17｜多重電流鏡電路設計	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.564 (PDF 594), Problem 8.17	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-18	Problem 8.18｜電流傳輸器分析	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.564 (PDF 594), Problem 8.18	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-19	Problem 8.19｜基極電流補償電流鏡	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.564 (PDF 594), Problem 8.19	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-20	Problem 8.20｜多輸出基極電流補償鏡	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.564 (PDF 594), Problem 8.20	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-21	Problem 8.21｜補償電流鏡之輸入電阻	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.564 (PDF 594), Problem 8.21	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-22	Problem 8.22｜MOS 電流鏡小訊號參數	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.564 (PDF 594), Problem 8.22	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-23	Problem 8.23｜MOS 電流鏡小訊號規格設計	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.564 (PDF 594), Problem 8.23	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-24	Problem 8.24｜含電流鏡負載之 CS 放大器	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.564–565 (PDF 594–595), Problem 8.24	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-25	Problem 8.25｜BJT 電流鏡小訊號模型分析	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.565 (PDF 595), Problem 8.25	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-26	Problem 8.26｜二極體接法電晶體的小訊號電阻	exercise	IC 偏壓與電流鏡	Sedra/Smith 8e p.565 (PDF 595), Problem 8.26	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-27	Problem 8.27｜CE 放大器小訊號參數表	exercise	基本增益單元	Sedra/Smith 8e p.565 (PDF 595), Problem 8.27	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-28	Problem 8.28｜CE 放大器輸入電阻與整體增益	exercise	基本增益單元	Sedra/Smith 8e p.565 (PDF 595), Problem 8.28	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-29	Problem 8.29｜NMOS 本質增益與尺寸計算	exercise	基本增益單元	Sedra/Smith 8e p.565 (PDF 595), Problem 8.29	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-30	Problem 8.30｜汲極電流對本質增益的影響	exercise	基本增益單元	Sedra/Smith 8e p.565 (PDF 595), Problem 8.30	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-31	Problem 8.31｜指定本質增益與轉導的 NMOS 設計	exercise	基本增益單元	Sedra/Smith 8e p.565–566 (PDF 595–596), Problem 8.31	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-32	Problem 8.32｜PMOS 電流源負載 CS 放大器	exercise	基本增益單元	Sedra/Smith 8e p.566 (PDF 596), Problem 8.32	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-33	Problem 8.33｜NMOS 與 NPN 轉導比較	exercise	基本增益單元	Sedra/Smith 8e p.566 (PDF 596), Problem 8.33	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-34	Problem 8.34｜0.13-μm NMOS 參數計算	exercise	基本增益單元	Sedra/Smith 8e p.566 (PDF 596), Problem 8.34	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-35	Problem 8.35｜0.18-μm NMOS 參數計算	exercise	基本增益單元	Sedra/Smith 8e p.566 (PDF 596), Problem 8.35	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-36	Problem 8.36｜BJT 與 MOSFET 基本增益單元比較表	exercise	基本增益單元	Sedra/Smith 8e p.566 (PDF 596), Problem 8.36	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-37	Problem 8.37｜指定本質增益求偏壓電流	exercise	基本增益單元	Sedra/Smith 8e p.566 (PDF 596), Problem 8.37	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-38	Problem 8.38｜不同汲極電流下之轉導與本質增益	exercise	基本增益單元	Sedra/Smith 8e p.566 (PDF 596), Problem 8.38	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-39	Problem 8.39｜0.18-μm NMOS 設計與操作點權衡	exercise	基本增益單元	Sedra/Smith 8e p.566 (PDF 596), Problem 8.39	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-40	Problem 8.40｜NMOS 寬度與本質增益計算	exercise	基本增益單元	Sedra/Smith 8e p.566 (PDF 596), Problem 8.40	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-41	Problem 8.41｜0.13-μm CMOS 放大器設計	exercise	基本增益單元	Sedra/Smith 8e p.566 (PDF 596), Problem 8.41	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-42	Problem 8.42｜指定增益的 0.18-μm CMOS 放大器設計	exercise	基本增益單元	Sedra/Smith 8e p.566 (PDF 596), Problem 8.42	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-43	Problem 8.43｜兩級串接 CS 放大器	exercise	基本增益單元	Sedra/Smith 8e p.566–567 (PDF 596–597), Problem 8.43	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-44	Problem 8.44｜回授偏壓 CS 放大器分析	exercise	基本增益單元	Sedra/Smith 8e p.567 (PDF 597), Problem 8.44	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-45	Problem 8.45｜CMOS 主動負載放大器與電阻負載比較	exercise	基本增益單元	Sedra/Smith 8e p.567 (PDF 597), Problem 8.45	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-46	Problem 8.46｜指定增益與輸出電阻之 CMOS 放大器設計	exercise	基本增益單元	Sedra/Smith 8e p.567 (PDF 597), Problem 8.46	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-47	Problem 8.47｜0.13-μm CMOS 放大器擺幅與增益設計	exercise	基本增益單元	Sedra/Smith 8e p.567 (PDF 597), Problem 8.47	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-48	Problem 8.48｜CMOS 反相放大器分析	exercise	基本增益單元	Sedra/Smith 8e p.567–568 (PDF 597–598), Problem 8.48	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-49	Problem 8.49｜主動負載 CE 放大器分析	exercise	基本增益單元	Sedra/Smith 8e p.568 (PDF 598), Problem 8.49	docs/electronics/practice-source/0033-chapter8-problems-8-1-8-49.md
+8	elec-ch8-problem-8-50	Problem 8.50｜共閘極放大器電流緩衝特性	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.568 (PDF 598), Problem 8.50	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-51	Problem 8.51｜CG 放大器負載靈敏度分析	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.568 (PDF 598), Problem 8.51	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-52	Problem 8.52｜CG 緩衝級通道長度設計	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.568 (PDF 598), Problem 8.52	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-53	Problem 8.53｜源極退化 NMOS 電流源設計	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.568 (PDF 598), Problem 8.53	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-54	Problem 8.54｜含源極電阻之電流鏡輸出電阻	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.569 (PDF 599), Problem 8.54	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-55	Problem 8.55｜主動負載共閘極放大器完整分析	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.569 (PDF 599), Problem 8.55	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-56	Problem 8.56｜共基極放大器電流緩衝特性	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.569 (PDF 599), Problem 8.56	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-57	Problem 8.57｜CB 放大器負載靈敏度分析	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.569 (PDF 599), Problem 8.57	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-58	Problem 8.58｜CB 放大器輸入電阻加倍條件	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.569 (PDF 599), Problem 8.58	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-59	Problem 8.59｜BJT 射極退化電流源	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.569 (PDF 599), Problem 8.59	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-60	Problem 8.60｜射極電阻電流源輸出電阻與電流關係	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.570 (PDF 600), Problem 8.60	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-61	Problem 8.61｜CE 放大器射極退化輸出電阻倍率	exercise	CG 與 CB 放大器	Sedra/Smith 8e p.570 (PDF 600), Problem 8.61	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-62	Problem 8.62｜MOS 疊接放大器輸出電阻倍增	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.570 (PDF 600), Problem 8.62	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-63	Problem 8.63｜理想負載 MOS 疊接放大器開路增益	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.570 (PDF 600), Problem 8.63	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-64	Problem 8.64｜PMOS 疊接電流源品質因數	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.570 (PDF 600), Problem 8.64	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-65	Problem 8.65｜疊接電流源尺寸與增益權衡表	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.570–571 (PDF 600–601), Problem 8.65	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-66	Problem 8.66｜0.13-μm 疊接放大器設計	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.571 (PDF 601), Problem 8.66	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-67	Problem 8.67｜寬擺幅 PMOS 疊接電流源設計	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.571 (PDF 601), Problem 8.67	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-68	Problem 8.68｜CMOS 疊接放大器完整參數計算	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.571 (PDF 601), Problem 8.68	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-69	Problem 8.69｜0.18-μm CMOS 疊接放大器設計	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.571 (PDF 601), Problem 8.69	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-70	Problem 8.70｜疊接電晶體的屏蔽效應	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.571 (PDF 601), Problem 8.70	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-71	Problem 8.71｜CMOS 疊接放大器過驅動電壓與擺幅	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.571 (PDF 601), Problem 8.71	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-72	Problem 8.72｜帶負載 CMOS 疊接放大器增益	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.571 (PDF 601), Problem 8.72	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-73	Problem 8.73｜CMOS 疊接放大器各節點訊號分布	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.571–572 (PDF 601–602), Problem 8.73	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-74	Problem 8.74｜雙重疊接放大器分析	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.572 (PDF 602), Problem 8.74	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-75	Problem 8.75｜PNP 疊接電流源輸出電阻	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.572 (PDF 602), Problem 8.75	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-76	Problem 8.76｜BJT 疊接電流源品質因數	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.572 (PDF 602), Problem 8.76	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-77	Problem 8.77｜BJT 疊接放大器電壓增益	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.572 (PDF 602), Problem 8.77	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-78	Problem 8.78｜雙極性疊接放大器增益計算	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.572 (PDF 602), Problem 8.78	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-79	Problem 8.79｜BJT 與 MOSFET 疊接元件比較	exercise	疊接放大器 (Cascode)	Sedra/Smith 8e p.572–573 (PDF 602–603), Problem 8.79	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-80	Problem 8.80｜IC 源極跟隨器完整分析	exercise	源極跟隨器	Sedra/Smith 8e p.573 (PDF 603), Problem 8.80	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-81	Problem 8.81｜0.13-μm 疊接 NMOS 電流鏡	exercise	改良型電流鏡	Sedra/Smith 8e p.573 (PDF 603), Problem 8.81	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-82	Problem 8.82｜0.18-μm 疊接 NMOS 電流鏡模擬與分析	exercise	改良型電流鏡	Sedra/Smith 8e p.573 (PDF 603), Problem 8.82	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-83	Problem 8.83｜雙重疊接電流鏡輸出電阻	exercise	改良型電流鏡	Sedra/Smith 8e p.573 (PDF 603), Problem 8.83	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-84	Problem 8.84｜Wilson BJT 電流鏡分析	exercise	改良型電流鏡	Sedra/Smith 8e p.573 (PDF 603), Problem 8.84	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-85	Problem 8.85｜改良型雙輸出 Wilson 電流鏡	exercise	改良型電流鏡	Sedra/Smith 8e p.573 (PDF 603), Problem 8.85	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-86	Problem 8.86｜PNP Wilson 電流源設計	exercise	改良型電流鏡	Sedra/Smith 8e p.573–574 (PDF 603–604), Problem 8.86	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-87	Problem 8.87｜Wilson 電流鏡增量輸入電阻	exercise	改良型電流鏡	Sedra/Smith 8e p.574 (PDF 604), Problem 8.87	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-88	Problem 8.88｜0.13-μm Wilson MOS 電流鏡	exercise	改良型電流鏡	Sedra/Smith 8e p.574 (PDF 604), Problem 8.88	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-89	Problem 8.89｜Wilson MOS 電流鏡增量輸入電阻	exercise	改良型電流鏡	Sedra/Smith 8e p.574 (PDF 604), Problem 8.89	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-90	Problem 8.90｜Wilson MOS 電流鏡系統誤差與改良	exercise	改良型電流鏡	Sedra/Smith 8e p.574 (PDF 604), Problem 8.90	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-91	Problem 8.91｜改良型 Wilson BJT 電流鏡	exercise	改良型電流鏡	Sedra/Smith 8e p.574 (PDF 604), Problem 8.91	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-92	Problem 8.92｜Widlar 電流源設計	exercise	改良型電流鏡	Sedra/Smith 8e p.574 (PDF 604), Problem 8.92	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-93	Problem 8.93｜Widlar 改良電流源電路	exercise	改良型電流鏡	Sedra/Smith 8e p.574 (PDF 604), Problem 8.93	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+8	elec-ch8-problem-8-94	Problem 8.94｜與電源無關的偏壓電流源	exercise	改良型電流鏡	Sedra/Smith 8e p.574 (PDF 604), Problem 8.94	docs/electronics/practice-source/0034-chapter8-problems-8-50-8-94.md
+9	elec-ch9-problem-9-1	Problem 9.1｜NMOS 差動對偏壓與輸入共模範圍	exercise	MOS 差動對	Sedra/Smith 8e p.654 (PDF 684), Problem 9.1	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-2	Problem 9.2｜PMOS 差動放大器偏壓與共模範圍	exercise	MOS 差動對	Sedra/Smith 8e p.654–655 (PDF 684–685), Problem 9.2	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-3	Problem 9.3｜NMOS 差動對電流分配與截止電壓	exercise	MOS 差動對	Sedra/Smith 8e p.655 (PDF 685), Problem 9.3	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-4	Problem 9.4｜PMOS 差動對完整電流切換範圍	exercise	MOS 差動對	Sedra/Smith 8e p.655 (PDF 685), Problem 9.4	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-5	Problem 9.5｜大訊號微差輸入的電壓增益估算	exercise	MOS 差動對	Sedra/Smith 8e p.655 (PDF 685), Problem 9.5	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-6	Problem 9.6｜含電流鏡偏壓的 MOS 差動對設計	exercise	MOS 差動對	Sedra/Smith 8e p.655 (PDF 685), Problem 9.6	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-7	Problem 9.7｜維持線性度下的高輸入振幅設計	exercise	MOS 差動對	Sedra/Smith 8e p.655 (PDF 685), Problem 9.7	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-8	Problem 9.8｜非線性項限制下的最大輸入與電流變化	exercise	MOS 差動對	Sedra/Smith 8e p.655 (PDF 685), Problem 9.8	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-9	Problem 9.9｜由完全切換電壓反推過驅動電壓與偏壓電流	exercise	MOS 差動對	Sedra/Smith 8e p.655 (PDF 685), Problem 9.9	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-10	Problem 9.10｜指定轉導與過驅動電壓的差動對設計	exercise	MOS 差動對	Sedra/Smith 8e p.655–656 (PDF 685–686), Problem 9.10	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-11	Problem 9.11｜指定電流比值所需的差動輸入電壓	exercise	MOS 差動對	Sedra/Smith 8e p.656 (PDF 686), Problem 9.11	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-12	Problem 9.12｜NMOS 差動放大器小訊號增益計算	exercise	MOS 差動對	Sedra/Smith 8e p.656 (PDF 686), Problem 9.12	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-13	Problem 9.13｜滿足線性度與增益規格的 NMOS 差動對設計	exercise	MOS 差動對	Sedra/Smith 8e p.656 (PDF 686), Problem 9.13	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-14	Problem 9.14｜±1 V 電源與功耗限制下的 MOS 差動對設計	exercise	MOS 差動對	Sedra/Smith 8e p.656 (PDF 686), Problem 9.14	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-15	Problem 9.15｜低壓 ±0.6 V MOS 差動放大器設計	exercise	MOS 差動對	Sedra/Smith 8e p.656 (PDF 686), Problem 9.15	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-16	Problem 9.16｜47 kΩ 負載差動放大器參數與最低電源電壓	exercise	MOS 差動對	Sedra/Smith 8e p.656 (PDF 686), Problem 9.16	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-17	Problem 9.17｜差動對與共源放大器的偏壓電流及功耗比較	exercise	MOS 差動對	Sedra/Smith 8e p.656 (PDF 686), Problem 9.17	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-18	Problem 9.18｜同增益同功耗下差動對與共源放大器寬度比較	exercise	MOS 差動對	Sedra/Smith 8e p.656 (PDF 686), Problem 9.18	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-19	Problem 9.19｜二極體連接 PMOS 負載 MOS 差動放大器	exercise	MOS 差動對	Sedra/Smith 8e p.656–657 (PDF 686–687), Problem 9.19	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-20	Problem 9.20｜源極退化電阻 RS 的差動半電路增益	exercise	MOS 差動對	Sedra/Smith 8e p.657 (PDF 687), Problem 9.20	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-21	Problem 9.21｜以三極體區 MOSFET 實現可調源極退化電阻	exercise	MOS 差動對	Sedra/Smith 8e p.657 (PDF 687), Problem 9.21	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-22	Problem 9.22｜雙三極體 MOSFET 實現源極退化電阻	exercise	MOS 差動對	Sedra/Smith 8e p.657–658 (PDF 687–688), Problem 9.22	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-23	Problem 9.23｜主動負載 MOS 差動放大器設計	exercise	MOS 差動對	Sedra/Smith 8e p.658 (PDF 688), Problem 9.23	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-24	Problem 9.24｜W/L 兩倍嚴重失配下的差動對分析	exercise	MOS 差動對	Sedra/Smith 8e p.658 (PDF 688), Problem 9.24	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-25	Problem 9.25｜疊接 MOS 差動放大器 600 V/V 設計	exercise	MOS 差動對	Sedra/Smith 8e p.658 (PDF 688), Problem 9.25	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-26	Problem 9.26｜BJT 差動放大器射極與輸出電壓	exercise	BJT 差動對	Sedra/Smith 8e p.658 (PDF 688), Problem 9.26	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-27	Problem 9.27｜npn 差動對大訊號切換電壓計算	exercise	BJT 差動對	Sedra/Smith 8e p.659 (PDF 689), Problem 9.27	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-28	Problem 9.28｜npn 差動對輸入共模範圍	exercise	BJT 差動對	Sedra/Smith 8e p.659 (PDF 689), Problem 9.28	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-29	Problem 9.29｜Exercise 9.7 輸入 -0.3 V 變體	exercise	BJT 差動對	Sedra/Smith 8e p.659 (PDF 689), Problem 9.29	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-30	Problem 9.30｜20 μA 低電流 npn 差動對分析	exercise	BJT 差動對	Sedra/Smith 8e p.659 (PDF 689), Problem 9.30	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-31	Problem 9.31｜電源漣波對 BJT 差動放大器輸出的影響	exercise	BJT 差動對	Sedra/Smith 8e p.659 (PDF 689), Problem 9.31	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-32	Problem 9.32｜滿足 ±0.75 V 共模範圍的 BJT 差動對設計	exercise	BJT 差動對	Sedra/Smith 8e p.659 (PDF 689), Problem 9.32	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-33	Problem 9.33｜BJT 差動對大訊號非線性失真評估	exercise	BJT 差動對	Sedra/Smith 8e p.659 (PDF 689), Problem 9.33	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-34	Problem 9.34｜1 mA BJT 差動放大器設計與最大共模電壓	exercise	BJT 差動對	Sedra/Smith 8e p.659 (PDF 689), Problem 9.34	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-35	Problem 9.35｜BJT 差動對轉換曲線與增益線性度繪製	exercise	BJT 差動對	Sedra/Smith 8e p.659 (PDF 689), Problem 9.35	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-36	Problem 9.36｜射極面積兩倍失配的 BJT 差動對平衡電壓	exercise	BJT 差動對	Sedra/Smith 8e p.659 (PDF 689), Problem 9.36	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-37	Problem 9.37｜射極退化電阻 Re 的線性化效果比較	exercise	BJT 差動對	Sedra/Smith 8e p.659 (PDF 689), Problem 9.37	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-38	Problem 9.38｜BJT 差動對轉導與差動輸入電阻	exercise	BJT 差動對	Sedra/Smith 8e p.660 (PDF 690), Problem 9.38	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-39	Problem 9.39｜基本 BJT 差動放大器增益與輸入電阻設計	exercise	BJT 差動對	Sedra/Smith 8e p.660 (PDF 690), Problem 9.39	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-40	Problem 9.40｜BJT 差動半電路等效與增益計算	exercise	BJT 差動對	Sedra/Smith 8e p.660 (PDF 690), Problem 9.40	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-41	Problem 9.41｜含射極電阻 BJT 差動對小訊號分析	exercise	BJT 差動對	Sedra/Smith 8e p.660 (PDF 690), Problem 9.41	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-42	Problem 9.42｜線性度與輸入電阻雙重限制之 BJT 差動對設計	exercise	BJT 差動對	Sedra/Smith 8e p.660 (PDF 690), Problem 9.42	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-43	Problem 9.43｜±2.5 V、1 mW 功耗限制 BJT 差動放大器設計	exercise	BJT 差動對	Sedra/Smith 8e p.660 (PDF 690), Problem 9.43	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-44	Problem 9.44｜輸入共模範圍與差動增益的權衡推導	exercise	BJT 差動對	Sedra/Smith 8e p.660 (PDF 690), Problem 9.44	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-45	Problem 9.45｜BJT 差動對總集極電壓波形繪製	exercise	BJT 差動對	Sedra/Smith 8e p.660 (PDF 690), Problem 9.45	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-46	Problem 9.46｜pnp 主動負載雙極性差動放大器增益	exercise	BJT 差動對	Sedra/Smith 8e p.660 (PDF 690), Problem 9.46	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-47	Problem 9.47｜兩種射極退化 BJT 差動放大器比較	exercise	BJT 差動對	Sedra/Smith 8e p.661 (PDF 691), Problem 9.47	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-48	Problem 9.48｜集極間跨接負載電阻 RL 的差動增益	exercise	BJT 差動對	Sedra/Smith 8e p.661 (PDF 691), Problem 9.48	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-49	Problem 9.49｜由直流壓降求射極退化 BJT 差動增益	exercise	BJT 差動對	Sedra/Smith 8e p.661 (PDF 691), Problem 9.49	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-50	Problem 9.50｜含訊號源電阻 Rsig 的整體差動增益	exercise	BJT 差動對	Sedra/Smith 8e p.661 (PDF 691), Problem 9.50	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-51	Problem 9.51｜含 Rsig 與 RL 的 BJT 差動放大器增益	exercise	BJT 差動對	Sedra/Smith 8e p.661 (PDF 691), Problem 9.51	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-52	Problem 9.52｜單端輸出退化差動放大器分析	exercise	BJT 差動對	Sedra/Smith 8e p.661 (PDF 691), Problem 9.52	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-53	Problem 9.53｜雙電流源偏壓退化 BJT 差動放大器	exercise	BJT 差動對	Sedra/Smith 8e p.662 (PDF 692), Problem 9.53	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-54	Problem 9.54｜CC-CB 串接與差動對兩種視角的增益驗證	exercise	BJT 差動對	Sedra/Smith 8e p.662 (PDF 692), Problem 9.54	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-55	Problem 9.55｜NMOS 差動對 1% 電阻失配的 CMRR	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.662 (PDF 692), Problem 9.55	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-56	Problem 9.56｜PMOS 差動對 2% 電阻失配的 CMRR	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.662 (PDF 692), Problem 9.56	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-57	Problem 9.57｜單電源 2 V 電阻偏壓差動對分析	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.662–663 (PDF 692–693), Problem 9.57	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-58	Problem 9.58｜同時含 RD 與 gm 失配的共模增益補償	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.663 (PDF 693), Problem 9.58	docs/electronics/practice-source/0035-chapter9-problems-9-1-9-58.md
+9	elec-ch9-problem-9-59	Problem 9.59｜具 1% W/L 失配之 MOS 差動放大器 CMRR 設計	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.663 (PDF 693), Problem 9.59	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-60	Problem 9.60｜利用叠接電流源將 CMRR 由 60 dB 提升至 100 dB	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.663 (PDF 693), Problem 9.60	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-61	Problem 9.61｜電阻偏壓 BJT 差動放大器與 CMRR 分析	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.663 (PDF 693), Problem 9.61	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-62	Problem 9.62｜基本 BJT 差動放大器差動與共模參數計算	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.663–664 (PDF 693–694), Problem 9.62	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-63	Problem 9.63｜差動與共模半電路分析（含 1% RC 誤差）	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.664 (PDF 694), Problem 9.63	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-64	Problem 9.64｜簡單電流源偏壓 BJT 差動對的共模輸入電阻	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.664 (PDF 694), Problem 9.64	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-65	Problem 9.65｜簡單鏡與威爾遜鏡偏壓之 CMRR 比較	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.664 (PDF 694), Problem 9.65	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-66	Problem 9.66｜最大化 10 kΩ 負載擺幅的 BJT 差動放大器設計	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.664 (PDF 694), Problem 9.66	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-67	Problem 9.67｜雙單端輸出 BJT 差動放大器完整設計	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.664 (PDF 694), Problem 9.67	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-68	Problem 9.68｜由單端與差動 CMRR 差 46 dB 反推 RC 失配	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.664 (PDF 694), Problem 9.68	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-69	Problem 9.69｜射極接面面積差兩倍之 BJT 差動對共模增益	exercise	共模拒斥比（CMRR）	Sedra/Smith 8e p.664 (PDF 694), Problem 9.69	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-70	Problem 9.70｜NMOS 差動對偏壓電流 160 μA 與 360 μA 權衡	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665 (PDF 695), Problem 9.70	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-71	Problem 9.71｜NMOS 差動放大器增益與輸入偏移電壓之權衡關係	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665 (PDF 695), Problem 9.71	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-72	Problem 9.72｜NMOS 最壞情況輸入偏移電壓與電阻補償	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665 (PDF 695), Problem 9.72	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-73	Problem 9.73｜NMOS 輸入偏移電壓三項成分與 RSS 估計	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665 (PDF 695), Problem 9.73	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-74	Problem 9.74｜集極電阻失配 8% 的 BJT 輸入偏移電壓	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665 (PDF 695), Problem 9.74	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-75	Problem 9.75｜飽和電流 IS 失配 8% 的 BJT 輸入偏移電壓	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665 (PDF 695), Problem 9.75	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-76	Problem 9.76｜含射極電阻 RE 時之輸入偏移電壓公式修正	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665 (PDF 695), Problem 9.76	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-77	Problem 9.77｜β 失配引起的 BJT 輸入偏移電壓	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665 (PDF 695), Problem 9.77	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-78	Problem 9.78｜BJT 與 MOSFET 在 ±2% 負載失配下之偏移比較	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665 (PDF 695), Problem 9.78	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-79	Problem 9.79｜厄利電壓 VA 失配引起的輸入偏移電壓	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665 (PDF 695), Problem 9.79	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-80	Problem 9.80｜基極訊號源電阻失配 ΔRS 引起的輸入偏移電壓	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665 (PDF 695), Problem 9.80	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-81	Problem 9.81｜集極電位計偏移歸零（Offset Nulling）	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.665–666 (PDF 695–696), Problem 9.81	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-82	Problem 9.82｜輸入偏壓電流與最大輸入偏移電流	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.666 (PDF 696), Problem 9.82	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-83	Problem 9.83｜接面面積差兩倍之小訊號與大訊號偏移分析	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.666 (PDF 696), Problem 9.83	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-84	Problem 9.84｜量產模組 ±2 mV 偏移之電位計規格設計	exercise	直流偏移（DC Offset）	Sedra/Smith 8e p.666 (PDF 696), Problem 9.84	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-85	Problem 9.85｜由負載效應估計電流鏡負載差動放大器 Ro 與 Ad	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.666 (PDF 696), Problem 9.85	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-86	Problem 9.86｜主動負載 NMOS 差動放大器開路差動增益	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.666 (PDF 696), Problem 9.86	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-87	Problem 9.87｜電流鏡負載差動對 gm、ro、Ro 與 Ad 計算	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.666 (PDF 696), Problem 9.87	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-88	Problem 9.88｜決定增益 25 V/V 所需偏壓電流 I	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.666 (PDF 696), Problem 9.88	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-89	Problem 9.89｜修正型威爾遜電流鏡偏壓之最小總電源電壓	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.666 (PDF 696), Problem 9.89	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-90	Problem 9.90｜全叠接電流鏡負載 MOS 差動放大器增益	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.666 (PDF 696), Problem 9.90	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-91	Problem 9.91｜主動負載 MOS 差動放大器內部小訊號電流 i1–i13	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.666–667 (PDF 696–697), Problem 9.91	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-92	Problem 9.92｜不同過驅動與 VA 的主動負載 NMOS 放大器	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.667 (PDF 697), Problem 9.92	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-93	Problem 9.93｜主動負載 MOS 差動放大器 W/L 失配偏移推導	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.667 (PDF 697), Problem 9.93	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-94	Problem 9.94｜主動負載 BJT 差動放大器參數與負載效應	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.667 (PDF 697), Problem 9.94	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-95	Problem 9.95｜Wilson 負載 BJT 叠接差動放大器增益推導	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.667–668 (PDF 697–698), Problem 9.95	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-96	Problem 9.96｜Wilson 負載叠接差動放大器偏壓與擺幅設計	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.668 (PDF 698), Problem 9.96	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-97	Problem 9.97｜BJT 主動負載差動放大器系統性偏移電壓	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.668 (PDF 698), Problem 9.97	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-98	Problem 9.98｜BiCMOS 差動放大器轉導、輸出電阻與增益	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.668–669 (PDF 698–699), Problem 9.98	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-99	Problem 9.99｜增益 60 V/V 之主動負載 MOS 差動放大器設計	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.669 (PDF 699), Problem 9.99	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-100	Problem 9.100｜簡單電流鏡與修正型 Wilson 鏡之主動負載 CMRR	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.669 (PDF 699), Problem 9.100	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-101	Problem 9.101｜主動負載 MOS 差動放大器完整小訊號與 CMRR	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.669 (PDF 699), Problem 9.101	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-102	Problem 9.102｜已知電流鏡參數之共模增益與 CMRR 計算	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.669 (PDF 699), Problem 9.102	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-103	Problem 9.103｜達 80 dB CMRR 所需之最小偏壓輸出電阻 RSS	exercise	電流鏡負載差動放大器	Sedra/Smith 8e p.669 (PDF 699), Problem 9.103	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-104	Problem 9.104｜兩級 CMOS 運算放大器尺寸與零系統偏移分析	exercise	多級放大器	Sedra/Smith 8e p.669–670 (PDF 699–700), Problem 9.104	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-105	Problem 9.105｜0.18-μm 兩級 CMOS 運放直流與交流設計	exercise	多級放大器	Sedra/Smith 8e p.670 (PDF 700), Problem 9.105	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-106	Problem 9.106｜將輸入對 W/L 放大 4 倍對 CMOS 運放的影響	exercise	多級放大器	Sedra/Smith 8e p.670 (PDF 700), Problem 9.106	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-107	Problem 9.107｜Q2 尺寸誤差導致之系統性輸出與輸入偏移	exercise	多級放大器	Sedra/Smith 8e p.670–671 (PDF 700–701), Problem 9.107	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-108	Problem 9.108｜Q3 與 Q4 臨界電壓失配造成的輸入偏移電壓	exercise	多級放大器	Sedra/Smith 8e p.671 (PDF 701), Problem 9.108	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-109	Problem 9.109｜65-nm 單電源兩級 CMOS 運放設計	exercise	多級放大器	Sedra/Smith 8e p.671 (PDF 701), Problem 9.109	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-110	Problem 9.110｜三級雙極性運算放大器偏壓與增益分析	exercise	多級放大器	Sedra/Smith 8e p.671 (PDF 701), Problem 9.110	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-111	Problem 9.111｜兩級串接 BJT 差動放大器增益與電阻	exercise	多級放大器	Sedra/Smith 8e p.671 (PDF 701), Problem 9.111	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-112	Problem 9.112｜在 Fig. 9.38 加入射極退化電阻的影響	exercise	多級放大器	Sedra/Smith 8e p.671 (PDF 701), Problem 9.112	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-113	Problem 9.113｜降低 Fig. 9.38 輸出電阻與補償增益	exercise	多級放大器	Sedra/Smith 8e p.671–672 (PDF 701–702), Problem 9.113	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-114	Problem 9.114｜以恆流源取代 Fig. 9.38 電阻之增益與負載效應	exercise	多級放大器	Sedra/Smith 8e p.672 (PDF 702), Problem 9.114	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-115	Problem 9.115｜三級直接耦合放大器偏壓與電流增益法	exercise	多級放大器	Sedra/Smith 8e p.672 (PDF 702), Problem 9.115	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+9	elec-ch9-problem-9-116	Problem 9.116｜三電流鏡傳輸之對稱 MOS 差動放大器	exercise	多級放大器	Sedra/Smith 8e p.672 (PDF 702), Problem 9.116	docs/electronics/practice-source/0036-chapter9-problems-9-59-9-116.md
+10	elec-ch10-problem-10-1	Problem 10.1｜NMOS 高頻模型參數計算	exercise	高頻電晶體模型	Sedra/Smith 8e p.765 (PDF 795), Problem 10.1	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-2	Problem 10.2｜MOSFET 單位增益頻率 fT 計算	exercise	高頻電晶體模型	Sedra/Smith 8e p.765 (PDF 795), Problem 10.2	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-3	Problem 10.3｜MOSFET fT 與電流及尺寸關係式推導	exercise	高頻電晶體模型	Sedra/Smith 8e p.765 (PDF 795), Problem 10.3	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-4	Problem 10.4｜MOSFET fT 與過驅動電壓關係式推導	exercise	高頻電晶體模型	Sedra/Smith 8e p.765 (PDF 795), Problem 10.4	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-5	Problem 10.5｜0.13-μm CMOS 本質增益 A0 與 fT 權衡表	exercise	高頻電晶體模型	Sedra/Smith 8e p.765 (PDF 795), Problem 10.5	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-6	Problem 10.6｜BJT 單位增益頻率 fT 與 fβ 計算	exercise	高頻電晶體模型	Sedra/Smith 8e p.765 (PDF 795), Problem 10.6	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-7	Problem 10.7｜集極電流減半對 BJT fT 之影響	exercise	高頻電晶體模型	Sedra/Smith 8e p.766 (PDF 796), Problem 10.7	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-8	Problem 10.8｜npn 電晶體完整混合 π 模型與 fβ	exercise	高頻電晶體模型	Sedra/Smith 8e p.766 (PDF 796), Problem 10.8	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-9	Problem 10.9｜由 50 MHz β 量測值反推 fT、τF 與 Cje	exercise	高頻電晶體模型	Sedra/Smith 8e p.766 (PDF 796), Problem 10.9	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-10	Problem 10.10｜由 fT 反推小幾何 BJT 之 Cπ、gm、rπ 與 fβ	exercise	高頻電晶體模型	Sedra/Smith 8e p.766 (PDF 796), Problem 10.10	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-11	Problem 10.11｜求 |β| 降至 50 之頻率與 fβ	exercise	高頻電晶體模型	Sedra/Smith 8e p.766 (PDF 796), Problem 10.11	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-12	Problem 10.12｜七組 BJT 高頻參數表格補全	exercise	高頻電晶體模型	Sedra/Smith 8e p.766 (PDF 796), Problem 10.12	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-13	Problem 10.13｜多級放大器級間極點頻率計算	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.766 (PDF 796), Problem 10.13	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-14	Problem 10.14｜諾頓等效訊號源與輸入阻抗極點	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.766 (PDF 796), Problem 10.14	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-15	Problem 10.15｜CS 放大器中頻增益、fH 與傳輸零點	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.766 (PDF 796), Problem 10.15	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-16	Problem 10.16｜CS 放大器密勒輸入電容與訊號源電阻上限	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.766 (PDF 796), Problem 10.16	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-17	Problem 10.17｜理想電壓放大器回授電容之密勒近似與波德圖	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.766–767 (PDF 796–797), Problem 10.17	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-18	Problem 10.18｜增益 -1000 V/V 放大器之密勒電容與頻寬	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.767 (PDF 797), Problem 10.18	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-19	Problem 10.19｜CS 放大器增益頻寬積權衡設計	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.767 (PDF 797), Problem 10.19	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-20	Problem 10.20｜元件寬度 W 減半對 CS 放大器頻寬影響	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.767 (PDF 797), Problem 10.20	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-21	Problem 10.21｜調整 RL 或 Rin 使 CS 放大器 fH 加倍	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.767 (PDF 797), Problem 10.21	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-22	Problem 10.22｜主動負載 IC CS 放大器低頻增益、fH 與 fZ	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.767 (PDF 797), Problem 10.22	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-23	Problem 10.23｜零訊號源電阻 IC CS 放大器零極點與波德圖	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.767 (PDF 797), Problem 10.23	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-24	Problem 10.24｜由波德圖反推 Cgd、CL 與 fH	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.767 (PDF 797), Problem 10.24	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-25	Problem 10.25｜將單位增益頻率由 2 GHz 降至 1 GHz 所需電容	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.767–768 (PDF 797–798), Problem 10.25	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-26	Problem 10.26｜含輸出電容之 CMOS CS 放大器高頻分析	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.768 (PDF 798), Problem 10.26	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-27	Problem 10.27｜CE 放大器密勒輸入電容與 3-dB 頻率	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.768 (PDF 798), Problem 10.27	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-28	Problem 10.28｜CE 放大器中頻增益與高頻截止頻率 fH	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.768 (PDF 798), Problem 10.28	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-29	Problem 10.29｜大訊號源電阻驅動 CE 放大器之增益頻寬積	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.768 (PDF 798), Problem 10.29	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-30	Problem 10.30｜分立式 CE 放大器高頻小訊號分析	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.768 (PDF 798), Problem 10.30	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-31	Problem 10.31｜二極體連接 BJT 之高頻輸入阻抗 Zi(s)	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.768–769 (PDF 798–799), Problem 10.31	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-32	Problem 10.32｜電流源負載 CE 放大器轉移函數與波德圖	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.769 (PDF 799), Problem 10.32	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-33	Problem 10.33｜正增益 0.9 V/V 放大器之密勒輸入電阻	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.769 (PDF 799), Problem 10.33	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-34	Problem 10.34｜不同增益下密勒等效輸入與輸出電容	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.769 (PDF 799), Problem 10.34	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-35	Problem 10.35｜密勒負阻抗與非反相積分器	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.769 (PDF 799), Problem 10.35	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-36	Problem 10.36｜以密勒定理分析有限增益反相運放電路	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.769–770 (PDF 799–800), Problem 10.36	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-37	Problem 10.37｜含集極–基極回授電阻 RB 之 CE 放大器高頻分析	exercise	CS 與 CE 放大器高頻響應	Sedra/Smith 8e p.770 (PDF 800), Problem 10.37	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-38	Problem 10.38｜雙極點一零點直接耦合放大器轉移函數	exercise	開路時間常數法	Sedra/Smith 8e p.770 (PDF 800), Problem 10.38	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-39	Problem 10.39｜單極點與雙極點放大器之 GB 與 ft 差異	exercise	開路時間常數法	Sedra/Smith 8e p.770 (PDF 800), Problem 10.39	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-40	Problem 10.40｜以開路時間常數法估計 IC CS 放大器 fH	exercise	開路時間常數法	Sedra/Smith 8e p.770 (PDF 800), Problem 10.40	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-41	Problem 10.41｜含偏壓電阻 RG 之分立式 CS 放大器開路時間常數	exercise	開路時間常數法	Sedra/Smith 8e p.770 (PDF 800), Problem 10.41	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-42	Problem 10.42｜兩級串接轉導放大器三極點與 fH 估計	exercise	開路時間常數法	Sedra/Smith 8e p.770–771 (PDF 800–801), Problem 10.42	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-43	Problem 10.43｜CS 放大器密勒法與開路時間常數法比較	exercise	開路時間常數法	Sedra/Smith 8e p.771 (PDF 801), Problem 10.43	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-44	Problem 10.44｜CS 放大器 τH 組成與降低 Rsig 使 fH 加倍	exercise	開路時間常數法	Sedra/Smith 8e p.771 (PDF 801), Problem 10.44	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-45	Problem 10.45｜將 Example 10.5 之 fH 降至 40 MHz 所需外接電容	exercise	開路時間常數法	Sedra/Smith 8e p.771 (PDF 801), Problem 10.45	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-46	Problem 10.46｜不同負載電容 CL 下之 CS 開路時間常數與密勒法比較	exercise	開路時間常數法	Sedra/Smith 8e p.771 (PDF 801), Problem 10.46	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-47	Problem 10.47｜偏壓電流縮放 4 倍對主動負載 CS 頻寬影響	exercise	開路時間常數法	Sedra/Smith 8e p.771 (PDF 801), Problem 10.47	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-48	Problem 10.48｜CE 放大器密勒法與開路時間常數法比較	exercise	開路時間常數法	Sedra/Smith 8e p.771 (PDF 801), Problem 10.48	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-49	Problem 10.49｜含輸出電容 CL 之 CE 放大器高頻分析	exercise	開路時間常數法	Sedra/Smith 8e p.771 (PDF 801), Problem 10.49	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-50	Problem 10.50｜分立式共閘極（CG）放大器高頻極點	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.771 (PDF 801), Problem 10.50	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-51	Problem 10.51｜共基極（CB）放大器輸入與輸出高頻極點推導	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.771 (PDF 801), Problem 10.51	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-52	Problem 10.52｜主動負載 CG 放大器 fH 與 MOSFET fT 關係	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.771 (PDF 801), Problem 10.52	docs/electronics/practice-source/0037-chapter10-problems-10-1-10-52.md
+10	elec-ch10-problem-10-53	Problem 10.53｜調整 Example 10.6 CG 放大器輸出電容	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.771 (PDF 781), Problem 10.53	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-54	Problem 10.54｜主動負載 IC CG 放大器 fH 計算	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.771–772 (PDF 801–802), Problem 10.54	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-55	Problem 10.55｜電容性電流源驅動之 CG 放大器轉移函數	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.772 (PDF 802), Problem 10.55	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-56	Problem 10.56｜MOS 叠接（Cascode）放大器直流增益與 fH	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.772 (PDF 802), Problem 10.56	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-57	Problem 10.57｜CS 與叠接放大器之增益頻寬積比較	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.772 (PDF 802), Problem 10.57	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-58	Problem 10.58｜74 dB 直流增益 MOS 叠接放大器設計	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.772 (PDF 802), Problem 10.58	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-59	Problem 10.59｜加入叠接級對頻寬改善倍數 N 之推導	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.772 (PDF 802), Problem 10.59	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-60	Problem 10.60｜IC MOS 叠接放大器不同電流下之參數表	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.772 (PDF 802), Problem 10.60	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-61	Problem 10.61｜雙極性叠接放大器低頻增益與 fH 估計	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.772 (PDF 802), Problem 10.61	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-62	Problem 10.62｜忽略 r_o 之雙極性叠接輸入與輸出極點	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.772–773 (PDF 802–803), Problem 10.62	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-63	Problem 10.63｜主動負載 BJT 叠接放大器主極點分析	exercise	共閘極與叠接放大器高頻響應	Sedra/Smith 8e p.773 (PDF 803), Problem 10.63	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-64	Problem 10.64｜源極隨耦器兩極點與 fH 估計	exercise	隨耦器高頻響應	Sedra/Smith 8e p.773 (PDF 803), Problem 10.64	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-65	Problem 10.65｜CL = 0 且 Rsig 大之源極隨耦器 fH 簡化式	exercise	隨耦器高頻響應	Sedra/Smith 8e p.773 (PDF 803), Problem 10.65	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-66	Problem 10.66｜以密勒近似求大 Rsig 源極隨耦器之 Cin 與 fH	exercise	隨耦器高頻響應	Sedra/Smith 8e p.773 (PDF 803), Problem 10.66	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-67	Problem 10.67｜最大平坦響應源極隨耦器轉移函數	exercise	隨耦器高頻響應	Sedra/Smith 8e p.773 (PDF 803), Problem 10.67	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-68	Problem 10.68｜使源極隨耦器達最大平坦響應之負載 RL	exercise	隨耦器高頻響應	Sedra/Smith 8e p.773 (PDF 803), Problem 10.68	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-69	Problem 10.69｜射極隨耦器低頻增益、零極點與 fH	exercise	隨耦器高頻響應	Sedra/Smith 8e p.773 (PDF 803), Problem 10.69	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-70	Problem 10.70｜MOS 差動放大器差動增益與高頻 fH	exercise	差動放大器高頻響應	Sedra/Smith 8e p.773 (PDF 803), Problem 10.70	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-71	Problem 10.71｜MOS 差動放大器 CMRR 3-dB 頻率	exercise	差動放大器高頻響應	Sedra/Smith 8e p.773 (PDF 803), Problem 10.71	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-72	Problem 10.72｜差動與共模增益給定下之 CMRR 波德圖	exercise	差動放大器高頻響應	Sedra/Smith 8e p.773 (PDF 803), Problem 10.72	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-73	Problem 10.73｜由偏壓源與差動主極點決定 CMRR 極點	exercise	差動放大器高頻響應	Sedra/Smith 8e p.773–774 (PDF 803–804), Problem 10.73	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-74	Problem 10.74｜降低偏壓電晶體 Vov 對共模零點 fZ 的影響	exercise	差動放大器高頻響應	Sedra/Smith 8e p.774 (PDF 804), Problem 10.74	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-75	Problem 10.75｜BJT 差動放大器半電路高頻響應	exercise	差動放大器高頻響應	Sedra/Smith 8e p.774 (PDF 804), Problem 10.75	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-76	Problem 10.76｜主動負載 MOS 差動放大器極點與鏡零點	exercise	差動放大器高頻響應	Sedra/Smith 8e p.774 (PDF 804), Problem 10.76	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-77	Problem 10.77｜主動負載 CMOS 差動放大器極零點比值推導	exercise	差動放大器高頻響應	Sedra/Smith 8e p.774 (PDF 804), Problem 10.77	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-78	Problem 10.78｜BJT 電流鏡高頻電流轉移函數	exercise	差動放大器高頻響應	Sedra/Smith 8e p.774 (PDF 804), Problem 10.78	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-79	Problem 10.79｜加入 500 Ω 源極退化電阻對 CS 頻寬的影響	exercise	寬頻放大器組態	Sedra/Smith 8e p.774 (PDF 804), Problem 10.79	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-80	Problem 10.80｜分立式源極退化 CS 放大器三種 RS 比較	exercise	寬頻放大器組態	Sedra/Smith 8e p.774 (PDF 804), Problem 10.80	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-81	Problem 10.81｜源極退化 CS 放大器增益頻寬積與 Rs 設計	exercise	寬頻放大器組態	Sedra/Smith 8e p.775 (PDF 805), Problem 10.81	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-82	Problem 10.82｜源極退化 CS 放大器以 k = gmRs 表達之 AM 與 τH	exercise	寬頻放大器組態	Sedra/Smith 8e p.775 (PDF 805), Problem 10.82	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-83	Problem 10.83｜k = 0 至 15 之源極退化增益頻寬權衡表	exercise	寬頻放大器組態	Sedra/Smith 8e p.775 (PDF 805), Problem 10.83	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-84	Problem 10.84｜CD–CS 寬頻放大器與單級 CS 比較	exercise	寬頻放大器組態	Sedra/Smith 8e p.775 (PDF 805), Problem 10.84	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-85	Problem 10.85｜CC–CE 雙極性寬頻放大器分析	exercise	寬頻放大器組態	Sedra/Smith 8e p.776 (PDF 806), Problem 10.85	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-86	Problem 10.86｜CD–CG 放大器直流增益與高頻極點	exercise	寬頻放大器組態	Sedra/Smith 8e p.776 (PDF 806), Problem 10.86	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-87	Problem 10.87｜CC–CB 差動式寬頻放大器分析	exercise	寬頻放大器組態	Sedra/Smith 8e p.776 (PDF 806), Problem 10.87	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-88	Problem 10.88｜Fig. 10.34(c) CD–CG 放大器精確轉移函數與 fH	exercise	寬頻放大器組態	Sedra/Smith 8e p.776 (PDF 806), Problem 10.88	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-89	Problem 10.89｜兩級串接 CS 放大器增益與開路時間常數	exercise	寬頻放大器組態	Sedra/Smith 8e p.776 (PDF 806), Problem 10.89	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-90	Problem 10.90｜BiCMOS 雙級放大器直流、中頻與高頻分析	exercise	寬頻放大器組態	Sedra/Smith 8e p.776–777 (PDF 806–807), Problem 10.90	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-91	Problem 10.91｜六種 BJT 放大器組態（a–f）頻寬與 GB 大比較	exercise	寬頻放大器組態	Sedra/Smith 8e p.777–778 (PDF 807–808), Problem 10.91	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-92	Problem 10.92｜RC 耦合電路轉移函數與下截止頻率	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.778 (PDF 808), Problem 10.92	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-93	Problem 10.93｜決定 10 Hz 輸入耦合極點之 CC1 設計	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.778 (PDF 808), Problem 10.93	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-94	Problem 10.94｜決定 10 Hz 輸出耦合極點之 CC2 設計	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.778 (PDF 808), Problem 10.94	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-95	Problem 10.95｜決定 100 Hz 源極旁路極點之 CS 設計	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.778–779 (PDF 808–809), Problem 10.95	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-96	Problem 10.96｜CS 放大器中頻增益與三低頻極點一零點	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.779 (PDF 809), Problem 10.96	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-97	Problem 10.97｜含旁路電容之 CS 放大器低頻零極點與波德圖	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.779 (PDF 809), Problem 10.97	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-98	Problem 10.98｜最小總電容之 CS 耦合與旁路電容設計	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.779 (PDF 809), Problem 10.98	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-99	Problem 10.99｜恆流源偏壓 CE 放大器低頻電容配置設計	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.779 (PDF 809), Problem 10.99	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-100	Problem 10.100｜分立式 CE 放大器短路時間常數與 fL	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.779 (PDF 809), Problem 10.100	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-101	Problem 10.101｜為 fL = 200 Hz 設計 Problem 10.100 之電容	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.780 (PDF 810), Problem 10.101	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-102	Problem 10.102｜使 CE 與 CC1 貢獻相等的電容比值	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.780 (PDF 810), Problem 10.102	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-103	Problem 10.103｜非交互低頻極點 CE 放大器完整設計	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.780 (PDF 810), Problem 10.103	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+10	elec-ch10-problem-10-104	Problem 10.104｜射極退化電阻 Re 交換增益與下截止頻率 fL	exercise	低頻響應與耦合／旁路電容	Sedra/Smith 8e p.780 (PDF 810), Problem 10.104	docs/electronics/practice-source/0038-chapter10-problems-10-53-10-104.md
+11	elec-ch11-problem-11-1	Problem 11.1｜負回授放大器回授量、迴路增益與敏感度	exercise	一般回授架構	Sedra/Smith 8e p.865 (PDF 895), Problem 11.1	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-2	Problem 11.2｜理想閉迴路增益 100 且誤差 ≤1% 的回授設計	exercise	一般回授架構	Sedra/Smith 8e p.865 (PDF 895), Problem 11.2	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-3	Problem 11.3｜有限增益非反相運放電路回授分析	exercise	一般回授架構	Sedra/Smith 8e p.865–866 (PDF 895–896), Problem 11.3	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-4	Problem 11.4｜單位增益緩衝器（β = 1）回授特性	exercise	一般回授架構	Sedra/Smith 8e p.866 (PDF 896), Problem 11.4	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-5	Problem 11.5｜具 40 dB 回授量之回授放大器設計	exercise	一般回授架構	Sedra/Smith 8e p.866 (PDF 896), Problem 11.5	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-6	Problem 11.6｜由方塊圖節點電壓辨識 A 與 β	exercise	一般回授架構	Sedra/Smith 8e p.866 (PDF 896), Problem 11.6	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-7	Problem 11.7｜不同開迴路增益與 β 值下之閉迴路增益表	exercise	一般回授架構	Sedra/Smith 8e p.866 (PDF 896), Problem 11.7	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-8	Problem 11.8｜由開／閉迴路測試求回授參數	exercise	一般回授架構	Sedra/Smith 8e p.866 (PDF 896), Problem 11.8	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-9	Problem 11.9｜將 ±50% 增益變異壓至 ±1% 的串接設計	exercise	一般回授架構	Sedra/Smith 8e p.866 (PDF 896), Problem 11.9	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-10	Problem 11.10｜增益去敏感度與迴路增益 Aβ 關係	exercise	負回授特性	Sedra/Smith 8e p.866 (PDF 896), Problem 11.10	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-11	Problem 11.11｜比較 A = 1000 與 A = 500 兩設計的去敏感度	exercise	負回授特性	Sedra/Smith 8e p.866 (PDF 896), Problem 11.11	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-12	Problem 11.12｜目標 20 ± 0.1% V/V 所需 A 與 β	exercise	負回授特性	Sedra/Smith 8e p.866 (PDF 896), Problem 11.12	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-13	Problem 11.13｜增益變化十倍時的大訊號回授設計	exercise	負回授特性	Sedra/Smith 8e p.866 (PDF 896), Problem 11.13	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-14	Problem 11.14｜輸出級增益 2 至 12 變化時的前級增益設計	exercise	負回授特性	Sedra/Smith 8e p.866–867 (PDF 896–897), Problem 11.14	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-15	Problem 11.15｜最少級數串接達成 100 ± 1% 增益設計	exercise	負回授特性	Sedra/Smith 8e p.867 (PDF 897), Problem 11.15	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-16	Problem 11.16｜電池電壓下降致增益減半之回授設計	exercise	負回授特性	Sedra/Smith 8e p.867 (PDF 897), Problem 11.16	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-17	Problem 11.17｜A 降至 1/10 時 Af 僅降至 99 V/V 的設計	exercise	負回授特性	Sedra/Smith 8e p.867 (PDF 897), Problem 11.17	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-18	Problem 11.18｜運放不同閉迴路增益下的頻寬擴展	exercise	負回授特性	Sedra/Smith 8e p.867 (PDF 897), Problem 11.18	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-19	Problem 11.19｜達 10 MHz 閉迴路頻寬所需之開迴路 f3dB	exercise	負回授特性	Sedra/Smith 8e p.867 (PDF 897), Problem 11.19	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-20	Problem 11.20｜負回授對低頻截止頻率 fL 的影響	exercise	負回授特性	Sedra/Smith 8e p.867 (PDF 897), Problem 11.20	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-21	Problem 11.21｜多級相同回授級串接達 1000 增益與 1 MHz 頻寬	exercise	負回授特性	Sedra/Smith 8e p.867 (PDF 897), Problem 11.21	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-22	Problem 11.22｜負回授線性化分段斜率轉換特性	exercise	負回授特性	Sedra/Smith 8e p.867 (PDF 897), Problem 11.22	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-23	Problem 11.23｜負回授抑制互補 BJT 隨耦器交越失真死區	exercise	負回授特性	Sedra/Smith 8e p.867–868 (PDF 897–898), Problem 11.23	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-24	Problem 11.24｜Fig. 11.9(a) 有限增益回授電壓放大器	exercise	回授電壓放大器	Sedra/Smith 8e p.868 (PDF 898), Problem 11.24	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-25	Problem 11.25｜串聯–並聯回授電壓放大器（Example 11.4 延伸）	exercise	回授電壓放大器	Sedra/Smith 8e p.868 (PDF 898), Problem 11.25	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-26	Problem 11.26｜兩級 MOS 串聯–並聯回授放大器設計	exercise	回授電壓放大器	Sedra/Smith 8e p.868 (PDF 898), Problem 11.26	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-27	Problem 11.27｜以 1-MΩ 電位計實現 5 V/V 回授增益	exercise	回授電壓放大器	Sedra/Smith 8e p.868 (PDF 898), Problem 11.27	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-28	Problem 11.28｜三級 MOSFET 回授三聯體（Feedback Triple）	exercise	回授電壓放大器	Sedra/Smith 8e p.868–869 (PDF 898–899), Problem 11.28	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-29	Problem 11.29｜雙級 BJT 串聯–並聯回授放大器分析	exercise	回授電壓放大器	Sedra/Smith 8e p.869 (PDF 899), Problem 11.29	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-30	Problem 11.30｜三級 BJT 串聯–並聯回授放大器	exercise	回授電壓放大器	Sedra/Smith 8e p.869 (PDF 899), Problem 11.30	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-31	Problem 11.31｜主動負載差動放大器回授設計	exercise	回授電壓放大器	Sedra/Smith 8e p.869–870 (PDF 899–900), Problem 11.31	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-32	Problem 11.32｜串聯–並聯回授放大器 Af、Rif 與 Rof	exercise	串聯–並聯回授系統分析	Sedra/Smith 8e p.870 (PDF 900), Problem 11.32	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-33	Problem 11.33｜由輸出電阻改變 100 倍求迴路增益	exercise	串聯–並聯回授系統分析	Sedra/Smith 8e p.870 (PDF 900), Problem 11.33	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-34	Problem 11.34｜單極點開迴路增益下之 Zif(s) 與 Zof(s) 等效電路	exercise	串聯–並聯回授系統分析	Sedra/Smith 8e p.870 (PDF 900), Problem 11.34	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-35	Problem 11.35｜由輸入電阻提升 100 倍求閉迴路增益	exercise	串聯–並聯回授系統分析	Sedra/Smith 8e p.870 (PDF 900), Problem 11.35	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-36	Problem 11.36｜非反相緩衝器（R1 = ∞, R2 = 0）系統回授分析	exercise	串聯–並聯回授系統分析	Sedra/Smith 8e p.870 (PDF 900), Problem 11.36	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-37	Problem 11.37｜五電晶體 CMOS 單位增益緩衝器（β = 1）	exercise	串聯–並聯回授系統分析	Sedra/Smith 8e p.870–871 (PDF 900–901), Problem 11.37	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-38	Problem 11.38｜Fig. P11.29 之系統串聯–並聯回授分析	exercise	串聯–並聯回授系統分析	Sedra/Smith 8e p.871 (PDF 901), Problem 11.38	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-39	Problem 11.39｜三級 CMOS 串聯–並聯回授放大器系統分析	exercise	串聯–並聯回授系統分析	Sedra/Smith 8e p.871–872 (PDF 901–902), Problem 11.39	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-40	Problem 11.40｜Fig. P11.31 完整系統化串聯–並聯分析	exercise	串聯–並聯回授系統分析	Sedra/Smith 8e p.872 (PDF 902), Problem 11.40	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-41	Problem 11.41｜Fig. P11.30 系統化串聯–並聯設計	exercise	串聯–並聯回授系統分析	Sedra/Smith 8e p.872–873 (PDF 902–903), Problem 11.41	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-42	Problem 11.42｜三級方塊圖回授放大器完整十項分析	exercise	串聯–並聯回授系統分析	Sedra/Smith 8e p.873 (PDF 903), Problem 11.42	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-43	Problem 11.43｜依輸入／輸出電阻需求辨識回授拓撲	exercise	其他回授放大器拓撲	Sedra/Smith 8e p.873 (PDF 903), Problem 11.43	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-44	Problem 11.44｜回授轉導放大器 β、Af、Rin 與 Rout	exercise	其他回授放大器拓撲	Sedra/Smith 8e p.873 (PDF 903), Problem 11.44	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-45	Problem 11.45｜運放與 NMOS 組成之回授轉導放大器	exercise	其他回授放大器拓撲	Sedra/Smith 8e p.873–874 (PDF 903–904), Problem 11.45	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-46	Problem 11.46｜兩電晶體並聯–串聯回授電流放大器	exercise	其他回授放大器拓撲	Sedra/Smith 8e p.874 (PDF 904), Problem 11.46	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-47	Problem 11.47｜將轉阻放大器輸入與輸出電阻由 1 kΩ 降至 10 Ω	exercise	其他回授放大器拓撲	Sedra/Smith 8e p.874 (PDF 904), Problem 11.47	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-48	Problem 11.48｜串聯–串聯回授轉導放大器含負載效應計算	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.874 (PDF 904), Problem 11.48	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-49	Problem 11.49｜設計理想 10 mA/V 且 Rout = 5 MΩ 的轉導放大器	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.875 (PDF 905), Problem 11.49	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-50	Problem 11.50｜由 Q3 射極取輸出的串聯–並聯視角重析 Example 11.8	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.875 (PDF 905), Problem 11.50	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-51	Problem 11.51｜差動放大器驅動 CS 級之串聯–串聯回授分析	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.875–876 (PDF 905–906), Problem 11.51	docs/electronics/practice-source/0039-chapter11-problems-11-1-11-51.md
+11	elec-ch11-problem-11-52	Problem 11.52｜MOSFET 回授三聯體作為轉導放大器	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.875 (PDF 905), Problem 11.52	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-53	Problem 11.53｜差動放大器加 MOSFET 轉導回授設計	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.875–876 (PDF 905–906), Problem 11.53	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-54	Problem 11.54｜單電晶體源極退化 CS 之串聯–串聯回授視角	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.876 (PDF 906), Problem 11.54	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-55	Problem 11.55｜含 RE 與 Rb 之 BJT 輸出電阻上限推導	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.876 (PDF 906), Problem 11.55	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-56	Problem 11.56｜感測射極電流時 BJT 集極輸出電阻上限 hfe·ro	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.876–877 (PDF 906–907), Problem 11.56	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-57	Problem 11.57｜雙級 MOSFET 串聯–串聯回授放大器分析	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.877 (PDF 907), Problem 11.57	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-58	Problem 11.58｜CMOS 串聯–串聯回授轉導放大器直流與交流	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.877–878 (PDF 907–908), Problem 11.58	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-59	Problem 11.59｜以斷迴路法求 Fig. P11.58 迴路增益	exercise	串聯–串聯回授轉導放大器	Sedra/Smith 8e p.878 (PDF 908), Problem 11.59	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-60	Problem 11.60｜並聯–並聯回授轉阻放大器系統計算	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.878 (PDF 908), Problem 11.60	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-61	Problem 11.61｜以斷迴路法分析 Exercise 11.15 電路	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.878 (PDF 908), Problem 11.61	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-62	Problem 11.62｜反相運放作為並聯–並聯回授分析	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.878 (PDF 908), Problem 11.62	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-63	Problem 11.63｜單電晶體 BJT 並聯–並聯回授放大器	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.878–879 (PDF 908–909), Problem 11.63	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-64	Problem 11.64｜直接法分析 Fig. E11.15 與回授法誤差來源	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.879 (PDF 909), Problem 11.64	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-65	Problem 11.65｜兩級 MOSFET 並聯–並聯回授轉阻放大器	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.879 (PDF 909), Problem 11.65	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-66	Problem 11.66｜以斷迴路法重求 Fig. P11.65 迴路增益	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.879 (PDF 909), Problem 11.66	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-67	Problem 11.67｜兩級 BJT 並聯–並聯回授轉阻放大器	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.879–880 (PDF 909–910), Problem 11.67	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-68	Problem 11.68｜設計 -20 V/mA 雙級 MOS 轉阻回授放大器	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.880 (PDF 910), Problem 11.68	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-69	Problem 11.69｜電容分壓回授共閘極轉阻放大器	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.880 (PDF 910), Problem 11.69	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-70	Problem 11.70｜兩級 NMOS 並聯–並聯回授完整直流與交流設計	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.880 (PDF 910), Problem 11.70	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-71	Problem 11.71｜三級 BJT 串接實現 -100 V/V 並聯–並聯回授	exercise	回授轉阻放大器（並聯–並聯）	Sedra/Smith 8e p.881 (PDF 911), Problem 11.71	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-72	Problem 11.72｜並聯–串聯電流放大器（-100 A/A, 60 dB 回授）	exercise	回授電流放大器（並聯–串聯）	Sedra/Smith 8e p.881–882 (PDF 911–912), Problem 11.72	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-73	Problem 11.73｜以斷迴路法重析 Example 11.10	exercise	回授電流放大器（並聯–串聯）	Sedra/Smith 8e p.882 (PDF 912), Problem 11.73	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-74	Problem 11.74｜雙 NMOS 並聯–串聯回授電流放大器	exercise	回授電流放大器（並聯–串聯）	Sedra/Smith 8e p.882 (PDF 912), Problem 11.74	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-75	Problem 11.75｜Fig. P11.46 之系統化並聯–串聯回授分析	exercise	回授電流放大器（並聯–串聯）	Sedra/Smith 8e p.882 (PDF 912), Problem 11.75	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-76	Problem 11.76｜超級共閘極（Super CG / Regulated Cascode）	exercise	回授電流放大器（並聯–串聯）	Sedra/Smith 8e p.882–883 (PDF 912–913), Problem 11.76	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-77	Problem 11.77｜以負回授改善之低輸入電阻電流鏡	exercise	回授電流放大器（並聯–串聯）	Sedra/Smith 8e p.883 (PDF 913), Problem 11.77	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-78	Problem 11.78｜第二代電流傳輸器（CCII）回授分析	exercise	回授電流放大器（並聯–串聯）	Sedra/Smith 8e p.883–884 (PDF 913–914), Problem 11.78	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-79	Problem 11.79｜雙級 BJT 並聯–串聯回授放大器	exercise	回授電流放大器（並聯–串聯）	Sedra/Smith 8e p.884 (PDF 914), Problem 11.79	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-80	Problem 11.80｜完整 BJT 並聯–串聯回授電流放大器分析	exercise	回授電流放大器（並聯–串聯）	Sedra/Smith 8e p.884–885 (PDF 914–915), Problem 11.80	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-81	Problem 11.81｜三極點放大器 180° 相移頻率與振盪臨界 β	exercise	穩定度問題	Sedra/Smith 8e p.885 (PDF 915), Problem 11.81	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-82	Problem 11.82｜含雙極點回授網路之不穩定臨界值 k	exercise	穩定度問題	Sedra/Smith 8e p.885 (PDF 915), Problem 11.82	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-83	Problem 11.83｜三極點開迴路增益函數之臨界振盪條件	exercise	穩定度問題	Sedra/Smith 8e p.885 (PDF 915), Problem 11.83	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-84	Problem 11.84｜單極點放大器負回授後之極點移動倍數	exercise	回授對極點的影響	Sedra/Smith 8e p.885 (PDF 915), Problem 11.84	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-85	Problem 11.85｜將 100 Hz 單極點移至 10 kHz 所需 β	exercise	回授對極點的影響	Sedra/Smith 8e p.885 (PDF 915), Problem 11.85	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-86	Problem 11.86｜雙極點負回授系統極點重合與 Q 值	exercise	回授對極點的影響	Sedra/Smith 8e p.885 (PDF 915), Problem 11.86	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-87	Problem 11.87｜配置第二極點達最大平坦閉迴路響應	exercise	回授對極點的影響	Sedra/Smith 8e p.885 (PDF 915), Problem 11.87	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-88	Problem 11.88｜兩級相同放大級串接達最大平坦 1 kHz 回授響應	exercise	回授對極點的影響	Sedra/Smith 8e p.885 (PDF 915), Problem 11.88	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-89	Problem 11.89｜三級相同反相級串接之振盪臨界增益 K	exercise	回授對極點的影響	Sedra/Smith 8e p.885 (PDF 915), Problem 11.89	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-90	Problem 11.90｜Exercise 11.21 運放緩衝器之相位邊界	exercise	波德圖穩定度分析	Sedra/Smith 8e p.885 (PDF 915), Problem 11.90	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-91	Problem 11.91｜在 1 kHz 加入第二極點對相位邊界的影響	exercise	波德圖穩定度分析	Sedra/Smith 8e p.885 (PDF 915), Problem 11.91	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-92	Problem 11.92｜相位邊界與頻率響應峰值因子 P 關係	exercise	波德圖穩定度分析	Sedra/Smith 8e p.885–886 (PDF 915–916), Problem 11.92	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-93	Problem 11.93｜達 90° 與 60° 相位邊界之最小閉迴路增益	exercise	波德圖穩定度分析	Sedra/Smith 8e p.886 (PDF 916), Problem 11.93	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-94	Problem 11.94｜三極點放大器達 45° 相位邊界之 β	exercise	波德圖穩定度分析	Sedra/Smith 8e p.886 (PDF 916), Problem 11.94	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-95	Problem 11.95｜雙極點放大器接成微分器之穩定條件	exercise	波德圖穩定度分析	Sedra/Smith 8e p.886 (PDF 916), Problem 11.95	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-96	Problem 11.96｜加入新主極點進行單位增益穩定頻率補償	exercise	頻率補償	Sedra/Smith 8e p.886 (PDF 916), Problem 11.96	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-97	Problem 11.97｜增加節點電容壓低第一極點進行補償	exercise	頻率補償	Sedra/Smith 8e p.886 (PDF 916), Problem 11.97	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-98	Problem 11.98｜Fig. 11.39 放大器對 β = 0.001 與 0.1 的補償	exercise	頻率補償	Sedra/Smith 8e p.886 (PDF 916), Problem 11.98	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-99	Problem 11.99｜密勒補償電容 Cf 與極點分裂後之新輸出極點	exercise	頻率補償	Sedra/Smith 8e p.886 (PDF 916), Problem 11.99	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-100	Problem 11.100｜極點分裂（Pole Splitting）數值驗證	exercise	頻率補償	Sedra/Smith 8e p.886 (PDF 916), Problem 11.100	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+11	elec-ch11-problem-11-101	Problem 11.101｜三極點 120 dB 運放密勒補償完整設計	exercise	頻率補償	Sedra/Smith 8e p.886 (PDF 916), Problem 11.101	docs/electronics/practice-source/0040-chapter11-problems-11-52-11-101.md
+12	elec-ch12-problem-12-1	Problem 12.1｜A 類射極隨耦器輸出擺幅與面積比	exercise	A 類輸出級	Sedra/Smith 8e p.928 (PDF 958), Problem 12.1	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-2	Problem 12.2｜A 類 NMOS 源極隨耦器擺幅	exercise	A 類輸出級	Sedra/Smith 8e p.928 (PDF 958), Problem 12.2	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-3	Problem 12.3｜最小功耗 A 類射極隨耦器設計	exercise	A 類輸出級	Sedra/Smith 8e p.928 (PDF 958), Problem 12.3	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-4	Problem 12.4｜A 類隨耦器電流變動與增量增益	exercise	A 類輸出級	Sedra/Smith 8e p.928 (PDF 958), Problem 12.4	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-5	Problem 12.5｜16-Ω 負載 A 類輸出級偏壓與效率	exercise	A 類輸出級	Sedra/Smith 8e p.928 (PDF 958), Problem 12.5	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-6	Problem 12.6｜方波輸入下 A 類隨耦器功耗分析	exercise	A 類輸出級	Sedra/Smith 8e p.928–929 (PDF 958–959), Problem 12.6	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-7	Problem 12.7｜電流源電晶體 Q2 平均功率損耗	exercise	A 類輸出級	Sedra/Smith 8e p.929 (PDF 959), Problem 12.7	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-8	Problem 12.8｜不同電源電壓下之 A 類效率	exercise	A 類輸出級	Sedra/Smith 8e p.929 (PDF 959), Problem 12.8	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-9	Problem 12.9｜A 類最小電源與半幅效率	exercise	A 類輸出級	Sedra/Smith 8e p.929 (PDF 959), Problem 12.9	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-10	Problem 12.10｜B 類輸出級交越失真峰值損耗	exercise	B 類輸出級	Sedra/Smith 8e p.929 (PDF 959), Problem 12.10	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-11	Problem 12.11｜具負回授的 B 類輸出級轉移特性	exercise	B 類輸出級	Sedra/Smith 8e p.929 (PDF 959), Problem 12.11	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-12	Problem 12.12｜MOSFET B 類輸出級交越分析	exercise	B 類輸出級	Sedra/Smith 8e p.929 (PDF 959), Problem 12.12	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-13	Problem 12.13｜B 類輸出級輸出功率與效率	exercise	B 類輸出級	Sedra/Smith 8e p.929 (PDF 959), Problem 12.13	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-14	Problem 12.14｜B 類最大功耗與最小安全負載設計	exercise	B 類輸出級	Sedra/Smith 8e p.930 (PDF 960), Problem 12.14	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-15	Problem 12.15｜10-W B 類音響輸出級設計	exercise	B 類輸出級	Sedra/Smith 8e p.930 (PDF 960), Problem 12.15	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-16	Problem 12.16｜方波輸出下的 B 類效率與功耗	exercise	B 類輸出級	Sedra/Smith 8e p.930 (PDF 960), Problem 12.16	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-17	Problem 12.17｜B 類小訊號電壓增益對輸入關係圖	exercise	B 類輸出級	Sedra/Smith 8e p.930 (PDF 960), Problem 12.17	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-18	Problem 12.18｜AB 類輸出級靜態輸出電阻與增益	exercise	AB 類輸出級	Sedra/Smith 8e p.930 (PDF 960), Problem 12.18	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-19	Problem 12.19｜AB 類輸出級最小靜態電流設計	exercise	AB 類輸出級	Sedra/Smith 8e p.930 (PDF 960), Problem 12.19	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-20	Problem 12.20｜限制 AB 類增益變化率的偏壓設計	exercise	AB 類輸出級	Sedra/Smith 8e p.930 (PDF 960), Problem 12.20	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-21	Problem 12.21｜AB 類輸出級輸入電阻比較	exercise	AB 類輸出級	Sedra/Smith 8e p.930 (PDF 960), Problem 12.21	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-22	Problem 12.22｜AB 類靜態功耗與線性誤差權衡	exercise	AB 類輸出級	Sedra/Smith 8e p.930 (PDF 960), Problem 12.22	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-23	Problem 12.23｜單電源電容耦合 AB 類輸出級	exercise	AB 類輸出級	Sedra/Smith 8e p.931 (PDF 961), Problem 12.23	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-24	Problem 12.24｜二極體偏壓 AB 類元件面積比設計	exercise	AB 類電路偏壓	Sedra/Smith 8e p.931 (PDF 961), Problem 12.24	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-25	Problem 12.25｜二極體偏壓 AB 類擺幅對稱化設計	exercise	AB 類電路偏壓	Sedra/Smith 8e p.931 (PDF 961), Problem 12.25	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-26	Problem 12.26｜AB 類小訊號等效射極隨耦器證明	exercise	AB 類電路偏壓	Sedra/Smith 8e p.931 (PDF 961), Problem 12.26	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-27	Problem 12.27｜含 CE 驅動級的 AB 類電壓增益	exercise	AB 類電路偏壓	Sedra/Smith 8e p.931 (PDF 961), Problem 12.27	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-28	Problem 12.28｜含 CE 驅動級的 AB 類輸出電阻	exercise	AB 類電路偏壓	Sedra/Smith 8e p.931 (PDF 961), Problem 12.28	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-29	Problem 12.29｜熱失控與熱耦合失效分析	exercise	AB 類電路偏壓	Sedra/Smith 8e p.931–932 (PDF 961–962), Problem 12.29	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-30	Problem 12.30｜200-mA 峰值電流之 V_BE 倍增器設計	exercise	AB 類電路偏壓	Sedra/Smith 8e p.932 (PDF 962), Problem 12.30	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-31	Problem 12.31｜V_BE 倍增器端電壓對電流變化	exercise	AB 類電路偏壓	Sedra/Smith 8e p.932 (PDF 962), Problem 12.31	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-32	Problem 12.32｜V_BE 倍增器增量電阻推導	exercise	AB 類電路偏壓	Sedra/Smith 8e p.932 (PDF 962), Problem 12.32	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-33	Problem 12.33｜Fig. 12.16 電路輸入電流計算	exercise	AB 類電路偏壓	Sedra/Smith 8e p.932 (PDF 962), Problem 12.33	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-34	Problem 12.34｜Fig. 12.16 輸出電阻推導	exercise	AB 類電路偏壓	Sedra/Smith 8e p.932 (PDF 962), Problem 12.34	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-35	Problem 12.35｜雙層射極隨耦器 AB 類設計	exercise	AB 類電路偏壓	Sedra/Smith 8e p.932 (PDF 962), Problem 12.35	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-36	Problem 12.36｜AB 類半電路對稱分析	exercise	AB 類電路偏壓	Sedra/Smith 8e p.932 (PDF 962), Problem 12.36	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-37	Problem 12.37｜達靈頓複合電晶體特性證明	exercise	AB 類電路偏壓	Sedra/Smith 8e p.933 (PDF 963), Problem 12.37	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-38	Problem 12.38｜達靈頓放大器直流與小訊號分析	exercise	AB 類電路偏壓	Sedra/Smith 8e p.933 (PDF 963), Problem 12.38	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-39	Problem 12.39｜複合 NPN-PNP 射極隨耦器分析	exercise	AB 類電路偏壓	Sedra/Smith 8e p.933 (PDF 963), Problem 12.39	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-40	Problem 12.40｜複合電晶體 AB 類輸出級設計	exercise	AB 類電路偏壓	Sedra/Smith 8e p.933 (PDF 963), Problem 12.40	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-41	Problem 12.41｜G 類（Class G）雙電源輸出級分析	exercise	AB 類電路偏壓	Sedra/Smith 8e p.933–934 (PDF 963–964), Problem 12.41	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-42	Problem 12.42｜AB 類輸出短路保護電阻設計	exercise	AB 類電路偏壓	Sedra/Smith 8e p.934 (PDF 964), Problem 12.42	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-43	Problem 12.43｜不串接於輸出端的限流保護設計	exercise	AB 類電路偏壓	Sedra/Smith 8e p.934 (PDF 964), Problem 12.43	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-44	Problem 12.44｜CMOS 源極隨耦器輸出級分析	exercise	CMOS 輸出級	Sedra/Smith 8e p.934 (PDF 964), Problem 12.44	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-45	Problem 12.45｜5-Ω 輸出電阻偏壓電流比較	exercise	CMOS 輸出級	Sedra/Smith 8e p.934–935 (PDF 964–965), Problem 12.45	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-46	Problem 12.46｜CMOS AB 類輸出級電壓擺幅	exercise	CMOS 輸出級	Sedra/Smith 8e p.935 (PDF 965), Problem 12.46	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-47	Problem 12.47｜CMOS AB 類靜態輸出電阻	exercise	CMOS 輸出級	Sedra/Smith 8e p.935 (PDF 965), Problem 12.47	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-48	Problem 12.48｜CMOS AB 類增益誤差分析	exercise	CMOS 輸出級	Sedra/Smith 8e p.935 (PDF 965), Problem 12.48	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-49	Problem 12.49｜CMOS AB 類電晶體截止條件	exercise	CMOS 輸出級	Sedra/Smith 8e p.935 (PDF 965), Problem 12.49	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-50	Problem 12.50｜50-Ω 負載 CMOS AB 類輸出級設計	exercise	CMOS 輸出級	Sedra/Smith 8e p.935 (PDF 965), Problem 12.50	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-51	Problem 12.51｜D 類 PWM 波形繪製	exercise	CMOS 輸出級	Sedra/Smith 8e p.935 (PDF 965), Problem 12.51	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-52	Problem 12.52｜PWM 脈波平均值計算	exercise	CMOS 輸出級	Sedra/Smith 8e p.935 (PDF 965), Problem 12.52	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-53	Problem 12.53｜D 類放大器最大負載功率	exercise	CMOS 輸出級	Sedra/Smith 8e p.935 (PDF 965), Problem 12.53	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-54	Problem 12.54｜功率電晶體峰值功耗與安全規格	exercise	功率電晶體	Sedra/Smith 8e p.935 (PDF 965), Problem 12.54	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+12	elec-ch12-problem-12-55	Problem 12.55｜功率 MOSFET 安全工作區（SOA）分析	exercise	功率電晶體	Sedra/Smith 8e p.935 (PDF 965), Problem 12.55	docs/electronics/practice-source/0041-chapter12-problems-12-1-12-55.md
+13	elec-ch13-problem-13-1	Problem 13.1｜兩級 CMOS 運算放大器的輸入共模與輸出範圍	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.995 (PDF 1025), Problem 13.1	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-2	Problem 13.2｜兩級 CMOS 運算放大器增益與輸出電阻	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.995 (PDF 1025), Problem 13.2	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-3	Problem 13.3｜達指定開迴路直流增益的過驅動電壓設計	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.995 (PDF 1025), Problem 13.3	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-4	Problem 13.4｜消除系統偏移電壓的兩級 CMOS 完整分析	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.995 (PDF 1025), Problem 13.4	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-5	Problem 13.5｜滿足 CMRR 規格的最小通道長度設計	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.995 (PDF 1025), Problem 13.5	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-6	Problem 13.6｜米勒補償電容與極點、零點頻率	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.995 (PDF 1025), Problem 13.6	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-7	Problem 13.7｜米勒補償前後的波德圖與極點分離	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.995 (PDF 1025), Problem 13.7	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-8	Problem 13.8｜50 MHz 單位增益頻率的補償電容與偏壓電流估算	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.995 (PDF 1025), Problem 13.8	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-9	Problem 13.9｜串聯調零電阻提升相位邊限	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.995–996 (PDF 1025–1026), Problem 13.9	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-10	Problem 13.10｜增加負載電容時的外加補償電容調整	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996 (PDF 1026), Problem 13.10	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-11	Problem 13.11｜兩級 CMOS 放大器頻率補償與調零電阻設計	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996 (PDF 1026), Problem 13.11	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-12	Problem 13.12｜由單位增益頻率與過驅動電壓估計迴轉率	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996 (PDF 1026), Problem 13.12	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-13	Problem 13.13｜單一第二極點與 80° 相位邊限	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996 (PDF 1026), Problem 13.13	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-14	Problem 13.14｜重合第二、第三極點與 80° 相位邊限	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996 (PDF 1026), Problem 13.14	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-15	Problem 13.15｜指定閉迴路增益下的主極點設計	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996 (PDF 1026), Problem 13.15	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-16	Problem 13.16｜米勒放大器輸入端所需電阻位準	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996 (PDF 1026), Problem 13.16	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-17	Problem 13.17｜積分器運算放大器模型波德圖比較	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996 (PDF 1026), Problem 13.17	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-18	Problem 13.18｜全功率頻寬與單位增益頻寬估算	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996 (PDF 1026), Problem 13.18	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-19	Problem 13.19｜兩級 CMOS 運算放大器完整補償設計	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996 (PDF 1026), Problem 13.19	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-20	Problem 13.20｜指定 70° 相位邊限的最大容許負載電容	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996 (PDF 1026), Problem 13.20	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-21	Problem 13.21｜含串聯電阻 R 時的最大容許 C2	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.996–997 (PDF 1026–1027), Problem 13.21	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-22	Problem 13.22｜非反相組態閉迴路頻寬證明	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.997 (PDF 1027), Problem 13.22	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-23	Problem 13.23｜由迴轉率與單位增益頻寬反推輸入級尺寸	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.997 (PDF 1027), Problem 13.23	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-24	Problem 13.24｜NMOS 輸入級兩級 CMOS 運算放大器繪製	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.997 (PDF 1027), Problem 13.24	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-25	Problem 13.25｜兩級 CMOS 運算放大器 PSRR 公式推導與設計	exercise	兩級 CMOS 運算放大器	Sedra/Smith 8e p.997 (PDF 1027), Problem 13.25	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-26	Problem 13.26｜摺疊疊接運算放大器的功耗限制與電流分配	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.997 (PDF 1027), Problem 13.26	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-27	Problem 13.27｜摺疊疊接偏壓電壓最佳化與擺幅範圍	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.997 (PDF 1027), Problem 13.27	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-28	Problem 13.28｜摺疊疊接運算放大器各元件 W/L 設計	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.997 (PDF 1027), Problem 13.28	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-29	Problem 13.29｜摺疊疊接參數與閉迴路增益、輸出電阻	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.997 (PDF 1027), Problem 13.29	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-30	Problem 13.30｜摺疊疊接迴轉率、相位邊限與負載電容調整	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.997 (PDF 1027), Problem 13.30	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-31	Problem 13.31｜I < IB 時的摺疊疊接迴轉率	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.997 (PDF 1027), Problem 13.31	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-32	Problem 13.32｜負載電容串聯電阻產生零點的頻率補償	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.997–998 (PDF 1027–1028), Problem 13.32	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-33	Problem 13.33｜80 dB 增益、20 MHz 摺疊疊接運算放大器設計	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.997–998 (PDF 1027–1028), Problem 13.33	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-34	Problem 13.34｜PMOS 輸入差動對之互補摺疊疊接電路	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.998 (PDF 1028), Problem 13.34	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-35	Problem 13.35｜提升摺疊疊接迴轉率的動態輔助電路	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.998–999 (PDF 1028–1029), Problem 13.35	docs/electronics/practice-source/0042-chapter13-problems-13-1-13-35.md
+13	elec-ch13-problem-13-36	Problem 13.36｜軌對軌輸入互補差動對操作範圍	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.999 (PDF 1029), Problem 13.36	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-37	Problem 13.37｜寬擺幅電流鏡的偏壓、最小輸出電壓與輸出電阻	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.999 (PDF 1029), Problem 13.37	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-38	Problem 13.38｜摺疊節點寄生電容產生的非主極點與相位邊限	exercise	摺疊疊接 CMOS 運算放大器	Sedra/Smith 8e p.999 (PDF 1029), Problem 13.38	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-39	Problem 13.39｜Widlar 電流源 10 μA 設計	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.999 (PDF 1029), Problem 13.39	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-40	Problem 13.40｜產生 5 μA 電流之 Widlar 電流源電阻計算	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.999 (PDF 1029), Problem 13.40	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-41	Problem 13.41｜Widlar 多輸出電流源面積與輸出電阻	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.999 (PDF 1029), Problem 13.41	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-42	Problem 13.42｜Widlar 偏壓差動對之增益溫度穩定性	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.999 (PDF 1029), Problem 13.42	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-43	Problem 13.43｜射極退化電阻加倍主動負載輸出電阻	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.999 (PDF 1029), Problem 13.43	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-44	Problem 13.44｜射極電阻失配造成的輸入偏移電壓推導	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.999–1000 (PDF 1029–1030), Problem 13.44	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-45	Problem 13.45｜為 BJT 兩級運放設計 Widlar 參考電流源	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.45	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-46	Problem 13.46｜BJT 兩級運放輸出擺幅上下限	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.46	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-47	Problem 13.47｜BJT 輸入級與其互補版本的共模範圍	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.47	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-48	Problem 13.48｜電阻負載 BJT 差動對的共模範圍與增益	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.48	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-49	Problem 13.49｜互補差動輸入級增益與輸入電阻設計	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.49	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-50	Problem 13.50｜軌對軌摺疊疊接 BJT 輸入級分析	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.50	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-51	Problem 13.51｜摺疊疊接半電路輸出電阻與增益設計	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.51	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-52	Problem 13.52｜共模回授（CMF）迴路增益與偏移抑制	exercise	BJT 運算放大器技術	Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.52	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-53	Problem 13.53｜741 輸入級射-基崩潰保護電壓	exercise	741 運算放大器	Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.53	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-54	Problem 13.54｜741 輸入級偏壓回授對 βp 變化的穩定效果	exercise	741 運算放大器	Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.54	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-55	Problem 13.55｜741 輸入級不對稱面積之 Widlar 補償設計	exercise	741 運算放大器	Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.55	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-56	Problem 13.56｜741 輸入級 Q6/Q5 面積比設計	exercise	741 運算放大器	Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.56	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-57	Problem 13.57｜741 輸入偏壓電流與輸入偏移電流	exercise	741 運算放大器	Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.57	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-58	Problem 13.58｜由 IB 與 IOS 上限反推 βN 要求	exercise	741 運算放大器	Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.58	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-59	Problem 13.59｜741 輸入級加入二極體連接電晶體的效果	exercise	741 運算放大器	Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.59	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-60	Problem 13.60｜電流鏡負載轉移比失配對 741 CMRR 的影響	exercise	741 運算放大器	Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.60	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-61	Problem 13.61｜加入射極退化電阻對 741 CMRR 的影響	exercise	741 運算放大器	Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.61	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-62	Problem 13.62｜741 輸入級 CMRR 替代推導法	exercise	741 運算放大器	Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.62	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-63	Problem 13.63｜BJT AB 類輸出級偏壓電流關係推導	exercise	低壓 BJT 運算放大器輸出級	Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.63	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-64	Problem 13.64｜CMOS AB 類輸出級偏壓電流關係推導	exercise	低壓 BJT 運算放大器輸出級	Sedra/Smith 8e p.1001–1002 (PDF 1031–1032), Problem 13.64	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-65	Problem 13.65｜VBE 倍增器偏壓電路設計與增量電阻	exercise	低壓 BJT 運算放大器輸出級	Sedra/Smith 8e p.1002 (PDF 1032), Problem 13.65	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-66	Problem 13.66｜完整多級 BJT 運算放大器分析與補償電容	exercise	低壓 BJT 運算放大器輸出級	Sedra/Smith 8e p.1002–1003 (PDF 1032–1033), Problem 13.66	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-67	Problem 13.67｜低壓 BJT AB 類輸出級輸出擺幅與輸出電阻	exercise	低壓 BJT 運算放大器輸出級	Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.67	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-68	Problem 13.68｜AB 類輸出級回授偏壓電流式推導	exercise	低壓 BJT 運算放大器輸出級	Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.68	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-69	Problem 13.69｜AB 類輸出級節點電壓 vE 表示式推導	exercise	低壓 BJT 運算放大器輸出級	Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.69	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+13	elec-ch13-problem-13-70	Problem 13.70｜Fig. 13.30 AB 類輸出級靜態與最小電流設計	exercise	低壓 BJT 運算放大器輸出級	Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.70	docs/electronics/practice-source/0043-chapter13-problems-13-36-13-70.md
+14	elec-ch14-problem-14-1	Problem 14.1｜一階低通濾波器頻率響應表	exercise	基本概念	Sedra/Smith 8e p.1058 (PDF 1088), Problem 14.1	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-2	Problem 14.2｜一階低通濾波器正弦穩態響應	exercise	基本概念	Sedra/Smith 8e p.1058–1059 (PDF 1088–1089), Problem 14.2	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-3	Problem 14.3｜二階濾波器振幅與相位推導	exercise	基本概念	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.3	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-4	Problem 14.4｜低通濾波器規格轉換	exercise	基本概念	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.4	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-5	Problem 14.5｜低通濾波器 dB 規格與選擇性因數	exercise	基本概念	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.5	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-6	Problem 14.6｜一階低通滿足規格計算	exercise	基本概念	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.6	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-7	Problem 14.7｜單時間常數 RC 濾波器規格	exercise	基本概念	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.7	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-8	Problem 14.8｜高通濾波器傳輸規格繪製	exercise	基本概念	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.8	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-9	Problem 14.9｜帶阻濾波器傳輸規格繪製	exercise	基本概念	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.9	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-10	Problem 14.10｜由極零點建立轉移函數	exercise	濾波器轉移函數	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.10	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-11	Problem 14.11｜五階濾波器極零點配置	exercise	濾波器轉移函數	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.11	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-12	Problem 14.12｜四階帶通濾波器轉移函數	exercise	濾波器轉移函數	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.12	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-13	Problem 14.13｜具有限零點的二階低通濾波器	exercise	濾波器轉移函數	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.13	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-14	Problem 14.14｜四階帶通等波紋阻帶響應草圖	exercise	濾波器轉移函數	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.14	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-15	Problem 14.15｜三階 RLC 階梯網路分析	exercise	濾波器轉移函數	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.15	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-16	Problem 14.16｜一階 Op Amp-RC 低通濾波器設計	exercise	濾波器轉移函數	Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.16	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-17	Problem 14.17｜一階 Op Amp-RC 高通濾波器設計	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.17	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-18	Problem 14.18｜二階最大平坦低通濾波器	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.18	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-19	Problem 14.19｜二階高通濾波器轉移函數	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.19	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-20	Problem 14.20｜二階帶通濾波器轉移函數	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.20	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-21	Problem 14.21｜低通陷波濾波器轉移函數	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.21	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-22	Problem 14.22｜寬頻帶通串接濾波器設計	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.22	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-23	Problem 14.23｜一階頻譜整形濾波器設計	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.23	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-24	Problem 14.24｜一階全通移相濾波器分析與設計	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.24	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-25	Problem 14.25｜二階低通峰值頻率與振幅	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.25	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-26	Problem 14.26｜最大平坦與等波紋二階低通比較	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.26	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-27	Problem 14.27｜二階最大平坦高通濾波器	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.27	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-28	Problem 14.28｜指定極點的二階高通濾波器	exercise	濾波器轉移函數	Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.28	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-29	Problem 14.29｜帶通濾波器幾何對稱性證明與設計	exercise	濾波器轉移函數	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.29	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-30	Problem 14.30｜60-Hz 陷波濾波器 Q 值條件與設計	exercise	濾波器轉移函數	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.30	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-31	Problem 14.31｜高通陷波濾波器轉移函數	exercise	濾波器轉移函數	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.31	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-32	Problem 14.32｜七階巴特沃斯濾波器阻帶衰減	exercise	巴特沃斯與柴比雪夫濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.32	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-33	Problem 14.33｜六階巴特沃斯濾波器極點	exercise	巴特沃斯與柴比雪夫濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.33	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-34	Problem 14.34｜巴特沃斯濾波器階數決定	exercise	巴特沃斯與柴比雪夫濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.34	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-35	Problem 14.35｜巴特沃斯階數近似公式證明	exercise	巴特沃斯與柴比雪夫濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.35	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-36	Problem 14.36｜巴特沃斯低通濾波器設計	exercise	巴特沃斯與柴比雪夫濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.36	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-37	Problem 14.37｜六階與七階柴比雪夫振幅草圖	exercise	巴特沃斯與柴比雪夫濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.37	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-38	Problem 14.38｜五階巴特沃斯與柴比雪夫比較	exercise	巴特沃斯與柴比雪夫濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.38	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-39	Problem 14.39｜五階柴比雪夫濾波器阻帶衰減	exercise	巴特沃斯與柴比雪夫濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.39	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-40	Problem 14.40｜五階柴比雪夫通帶峰谷頻率	exercise	巴特沃斯與柴比雪夫濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.40	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-41	Problem 14.41｜六階柴比雪夫與巴特沃斯阻帶比較	exercise	巴特沃斯與柴比雪夫濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.41	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-42	Problem 14.42｜柴比雪夫低通濾波器完整設計	exercise	巴特沃斯與柴比雪夫濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.42	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-43	Problem 14.43｜LCR 諧振器轉移函數與極點推導	exercise	二階被動 LCR 濾波器	Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.43	docs/electronics/practice-source/0044-chapter14-problems-14-1-14-43.md
+14	elec-ch14-problem-14-44	Problem 14.44｜LCR 諧振器元件設計	exercise	二階被動 LCR 濾波器	Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.44	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-45	Problem 14.45｜LCR 諧振器參數靈敏度	exercise	二階被動 LCR 濾波器	Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.45	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-46	Problem 14.46｜被動濾波網路傳輸零點判定	exercise	二階被動 LCR 濾波器	Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.46	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-47	Problem 14.47｜LCR 高通濾波器推導與設計	exercise	二階被動 LCR 濾波器	Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.47	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-48	Problem 14.48｜LCR 低通陷波濾波器設計	exercise	二階被動 LCR 濾波器	Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.48	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-49	Problem 14.49｜LCR 高通陷波濾波器設計	exercise	二階被動 LCR 濾波器	Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.49	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-50	Problem 14.50｜帶通濾波器中心增益調整	exercise	二階被動 LCR 濾波器	Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.50	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-51	Problem 14.51｜三輸入 LCR 諧振器重疊分析	exercise	二階被動 LCR 濾波器	Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.51	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-52	Problem 14.52｜Antoniou 電感模擬電路設計	exercise	電感模擬主動濾波器	Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.52	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-53	Problem 14.53｜廣義阻抗轉換器（GIC）分析	exercise	電感模擬主動濾波器	Sedra/Smith 8e p.1062–1063 (PDF 1092–1093), Problem 14.53	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-54	Problem 14.54｜頻率相關負電阻（FDNR）推導	exercise	電感模擬主動濾波器	Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.54	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-55	Problem 14.55｜主動低通濾波器轉移函數推導	exercise	電感模擬主動濾波器	Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.55	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-56	Problem 14.56｜五階巴特沃斯主動低通濾波器設計	exercise	電感模擬主動濾波器	Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.56	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-57	Problem 14.57｜Op Amp-RC 諧振器高通濾波器設計	exercise	電感模擬主動濾波器	Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.57	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-58	Problem 14.58｜主動高通陷波濾波器設計	exercise	電感模擬主動濾波器	Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.58	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-59	Problem 14.59｜主動帶通濾波器設計	exercise	電感模擬主動濾波器	Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.59	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-60	Problem 14.60｜三階橢圓低通濾波器設計	exercise	電感模擬主動濾波器	Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.60	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-61	Problem 14.61｜KHN 雙二階帶通濾波器設計	exercise	雙積分器迴路主動濾波器	Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.61	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-62	Problem 14.62｜KHN 雙二階加總輸出陷波濾波器	exercise	雙積分器迴路主動濾波器	Sedra/Smith 8e p.1063–1064 (PDF 1093–1094), Problem 14.62	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-63	Problem 14.63｜Tow-Thomas 低通濾波器設計	exercise	雙積分器迴路主動濾波器	Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.63	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-64	Problem 14.64｜Tow-Thomas 高通陷波濾波器公式	exercise	雙積分器迴路主動濾波器	Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.64	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-65	Problem 14.65｜Tow-Thomas 雙二階轉移函數推導	exercise	雙積分器迴路主動濾波器	Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.65	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-66	Problem 14.66｜Tow-Thomas 低通陷波濾波器設計	exercise	雙積分器迴路主動濾波器	Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.66	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-67	Problem 14.67｜Tow-Thomas 實現三階橢圓濾波器	exercise	雙積分器迴路主動濾波器	Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.67	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-68	Problem 14.68｜單運算放大器帶通濾波器設計	exercise	單運算放大器二階濾波器	Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.68	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-69	Problem 14.69｜單運算放大器改裝陷波濾波器	exercise	單運算放大器二階濾波器	Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.69	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-70	Problem 14.70｜多重回授帶通濾波器分析	exercise	單運算放大器二階濾波器	Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.70	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-71	Problem 14.71｜單運放串接寬頻帶通濾波器	exercise	單運算放大器二階濾波器	Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.71	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-72	Problem 14.72｜單運放五階巴特沃斯低通設計	exercise	單運算放大器二階濾波器	Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.72	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-73	Problem 14.73｜交換電容等效輸入電阻表	exercise	交換電容濾波器	Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.73	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-74	Problem 14.74｜交換電容積分器電荷與階梯輸出	exercise	交換電容濾波器	Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.74	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-75	Problem 14.75｜500-kHz 交換電容濾波器	exercise	交換電容濾波器	Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.75	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-76	Problem 14.76｜Q = 40 交換電容濾波器	exercise	交換電容濾波器	Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.76	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+14	elec-ch14-problem-14-77	Problem 14.77｜交換電容雙二階低通濾波器設計	exercise	交換電容濾波器	Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.77	docs/electronics/practice-source/0045-chapter14-problems-14-44-14-77.md
+15	elec-ch15-problem-15-1	Problem 15.1｜正弦振盪器振盪頻率與最小增益	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1102 (PDF 1132), Problem 15.1	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-2	Problem 15.2｜振盪器特徵方程式與極點軌跡	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1102 (PDF 1132), Problem 15.2	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-3	Problem 15.3｜LCR 振盪器元件設計	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1102–1103 (PDF 1132–1133), Problem 15.3	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-4	Problem 15.4｜巴克豪森振盪條件計算	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1103 (PDF 1133), Problem 15.4	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-5	Problem 15.5｜轉導放大器並聯 RLC 振盪器	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1103 (PDF 1133), Problem 15.5	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-6	Problem 15.6｜RC 帶通回授振盪器迴路增益法	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1103 (PDF 1133), Problem 15.6	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-7	Problem 15.7｜RC 帶通回授振盪器替代分析法	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1103 (PDF 1133), Problem 15.7	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-8	Problem 15.8｜RC 帶通回授振盪器特徵方程式法	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1103 (PDF 1133), Problem 15.8	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-9	Problem 15.9｜三級共源極環形振盪器	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1103 (PDF 1133), Problem 15.9	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-10	Problem 15.10｜運算放大器飽和下的正弦波振幅	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1103 (PDF 1133), Problem 15.10	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-11	Problem 15.11｜振盪器輸出諧波失真估算	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1103–1104 (PDF 1133–1134), Problem 15.11	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-12	Problem 15.12｜限幅 LCR 振盪器設計	exercise	正弦振盪器基本原理	Sedra/Smith 8e p.1104 (PDF 1134), Problem 15.12	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-13	Problem 15.13｜韋恩電橋振盪器回授網路分析	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1104 (PDF 1134), Problem 15.13	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-14	Problem 15.14｜韋恩電橋放大器相移對頻率的影響	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1104 (PDF 1134), Problem 15.14	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-15	Problem 15.15｜韋恩電橋振盪器特徵方程式	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1104 (PDF 1134), Problem 15.15	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-16	Problem 15.16｜調整限幅電阻降低輸出電壓	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1104 (PDF 1134), Problem 15.16	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-17	Problem 15.17｜具限幅器韋恩電橋振盪器設計	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1104 (PDF 1134), Problem 15.17	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-18	Problem 15.18｜對偶 RC 電橋振盪器分析	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1104 (PDF 1134), Problem 15.18	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-19	Problem 15.19｜二極體穩幅輸出峰對峰值計算	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1104 (PDF 1134), Problem 15.19	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-20	Problem 15.20｜補償運算放大器相位延遲之韋恩電橋設計	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1104 (PDF 1134), Problem 15.20	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-21	Problem 15.21｜修改型相移振盪器分析	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1104 (PDF 1134), Problem 15.21	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-22	Problem 15.22｜低通型 RC 相移振盪器設計	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1104–1105 (PDF 1134–1135), Problem 15.22	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-23	Problem 15.23｜相移振盪器限幅振幅公式證明	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1105 (PDF 1135), Problem 15.23	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-24	Problem 15.24｜正交振盪器右半平面極點證明	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1105 (PDF 1135), Problem 15.24	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-25	Problem 15.25｜正交振盪器非反相積分器推導	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1105 (PDF 1135), Problem 15.25	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-26	Problem 15.26｜正交振盪器設計	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1105 (PDF 1135), Problem 15.26	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-27	Problem 15.27｜主動濾波器調諧振盪器帶通電路	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1105 (PDF 1135), Problem 15.27	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-28	Problem 15.28｜20-kHz 主動濾波器調諧振盪器設計	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1105 (PDF 1135), Problem 15.28	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-29	Problem 15.29｜二極體限幅振盪器諧波失真分析	exercise	Op Amp-RC 振盪器電路	Sedra/Smith 8e p.1105 (PDF 1135), Problem 15.29	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-30	Problem 15.30｜考畢茲振盪器分析（共閘型式）	exercise	LC 與晶體振盪器	Sedra/Smith 8e p.1105 (PDF 1135), Problem 15.30	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-31	Problem 15.31｜考畢茲振盪器分析（共汲變形）	exercise	LC 與晶體振盪器	Sedra/Smith 8e p.1105–1106 (PDF 1135–1136), Problem 15.31	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-32	Problem 15.32｜考畢茲振盪器分析（共源回授）	exercise	LC 與晶體振盪器	Sedra/Smith 8e p.1106 (PDF 1136), Problem 15.32	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-33	Problem 15.33｜10-MHz 哈特萊振盪器設計	exercise	LC 與晶體振盪器	Sedra/Smith 8e p.1106 (PDF 1136), Problem 15.33	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-34	Problem 15.34｜差動對 LC 振盪器分析	exercise	LC 與晶體振盪器	Sedra/Smith 8e p.1106–1107 (PDF 1136–1137), Problem 15.34	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-35	Problem 15.35｜交叉耦合 LC 振盪器設計	exercise	LC 與晶體振盪器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.35	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-36	Problem 15.36｜皮爾斯晶體振盪器頻率調諧範圍	exercise	LC 與晶體振盪器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.36	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-37	Problem 15.37｜雙穩態電路遲滯寬度設計	exercise	非線性振盪器與函數產生器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.37	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-38	Problem 15.38｜具偏壓參考的雙穩態電路	exercise	非線性振盪器與函數產生器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.38	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-39	Problem 15.39｜非反相雙穩態電路設計	exercise	非線性振盪器與函數產生器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.39	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-40	Problem 15.40｜具參考電壓的非反相雙穩態電路	exercise	非線性振盪器與函數產生器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.40	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-41	Problem 15.41｜具二極體箝位的雙穩態轉移特性	exercise	非線性振盪器與函數產生器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.41	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-42	Problem 15.42｜簡易比較器二極體箝位特性	exercise	非線性振盪器與函數產生器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.42	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-43	Problem 15.43｜非反相雙穩態電路正弦輸入響應	exercise	非線性振盪器與函數產生器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.43	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-44	Problem 15.44｜無穩態多諧振盪器頻率計算	exercise	非線性振盪器與函數產生器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.44	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-45	Problem 15.45｜10-kHz 方波產生器設計	exercise	非線性振盪器與函數產生器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.45	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+15	elec-ch15-problem-15-46	Problem 15.46｜10-kHz 三角波與方波產生器設計	exercise	非線性振盪器與函數產生器	Sedra/Smith 8e p.1107 (PDF 1137), Problem 15.46	docs/electronics/practice-source/0046-chapter15-problems-15-1-15-46.md
+16	elec-ch16-problem-16-1	Problem 16.1｜65-nm 製程 MOS 導通電阻計算	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.1	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-2	Problem 16.2｜0.13-μm CMOS 反相器導通電阻匹配	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.2	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-3	Problem 16.3｜三輸入 CMOS NOR 閘電路	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.3	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-4	Problem 16.4｜三輸入 CMOS NAND 閘電路	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.4	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-5	Problem 16.5｜由 PDN 推導 PUN 與布林函數	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.5	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-6	Problem 16.6｜由 PDN 推導 PUN 與布林函數（串並聯）	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.6	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-7	Problem 16.7｜由 PUN 推導 PDN 與布林函數	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.7	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-8	Problem 16.8｜複合邏輯閘 CMOS 實現	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.8	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-9	Problem 16.9｜CMOS XOR 閘實現	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.9	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-10	Problem 16.10｜三輸入邏輯函數 CMOS 設計與精簡	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.10	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-11	Problem 16.11｜XNOR 等價函數 CMOS 電路	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.11	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-12	Problem 16.12｜三輸入特定乘積和 CMOS 電路	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.12	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-13	Problem 16.13｜三輸入偶同位檢查器 CMOS 設計	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.13	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-14	Problem 16.14｜三輸入奇同位檢查器 CMOS 設計	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.14	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-15	Problem 16.15｜CMOS 全加器設計	exercise	CMOS 邏輯閘電路	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.15	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-16	Problem 16.16｜反相器雜訊邊界計算	exercise	數位邏輯反相器	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.16	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-17	Problem 16.17｜三折線 VTC 模型分析	exercise	數位邏輯反相器	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.17	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-18	Problem 16.18｜以電源電壓比例表示的反相器規格	exercise	數位邏輯反相器	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.18	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-19	Problem 16.19｜含扇出負載與功耗的反相器分析	exercise	數位邏輯反相器	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.19	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-20	Problem 16.20｜1.8-V 理想反相器參數與 VTC	exercise	數位邏輯反相器	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.20	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-21	Problem 16.21｜有限增益反相器最佳雜訊邊界	exercise	數位邏輯反相器	Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.21	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-22	Problem 16.22｜助聽器低壓邏輯反相器規格推算	exercise	數位邏輯反相器	Sedra/Smith 8e p.1146–1147 (PDF 1176–1177), Problem 16.22	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-23	Problem 16.23｜電阻負載 NMOS 反相器設計	exercise	數位邏輯反相器	Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.23	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-24	Problem 16.24｜電阻負載 MOS 反相器功耗設計	exercise	數位邏輯反相器	Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.24	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-25	Problem 16.25｜對稱臨界電壓電阻負載反相器設計	exercise	數位邏輯反相器	Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.25	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-26	Problem 16.26｜65-nm 偽 NMOS 反相器分析	exercise	數位邏輯反相器	Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.26	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-27	Problem 16.27｜偽 NMOS 反相器切換臨界電壓推導	exercise	數位邏輯反相器	Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.27	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-28	Problem 16.28｜65-nm 匹配 CMOS 反相器分析	exercise	CMOS 反相器	Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.28	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-29	Problem 16.29｜寬度比對 CMOS 反相器 V_M 與面積影響	exercise	CMOS 反相器	Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.29	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-30	Problem 16.30｜CMOS 反相器最大吸入電流	exercise	CMOS 反相器	Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.30	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-31	Problem 16.31｜CMOS 反相器節點小訊號耦合	exercise	CMOS 反相器	Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.31	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-32	Problem 16.32｜刻意失配以設定 V_M	exercise	CMOS 反相器	Sedra/Smith 8e p.1147–1148 (PDF 1177–1178), Problem 16.32	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-33	Problem 16.33｜CMOS 反相器切換峰值電流	exercise	CMOS 反相器	Sedra/Smith 8e p.1148 (PDF 1178), Problem 16.33	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-34	Problem 16.34｜0.13-μm CMOS 反相器重做 Example 16.3	exercise	CMOS 反相器	Sedra/Smith 8e p.1148 (PDF 1178), Problem 16.34	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+16	elec-ch16-problem-16-35	Problem 16.35｜28-nm CMOS 反相器重做 Exercise 16.5	exercise	CMOS 反相器	Sedra/Smith 8e p.1148 (PDF 1178), Problem 16.35	docs/electronics/practice-source/0047-chapter16-problems-16-1-16-35.md
+17	elec-ch17-problem-17-1	Problem 17.1｜定電流源對電容充電動態	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.1	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-2	Problem 17.2｜RC 放電暫態與傳播延遲	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.2	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-3	Problem 17.3｜電阻負載反相器上升延遲	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.3	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-4	Problem 17.4｜開關模型反相器傳播延遲	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.4	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-5	Problem 17.5｜理想開關反相器充放電與轉態時間	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.5	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-6	Problem 17.6｜反相器延遲與寄生電容估算	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1185–1186 (PDF 1215–1216), Problem 17.6	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-7	Problem 17.7｜串聯反相器線性斜坡轉態分析	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.7	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-8	Problem 17.8｜平均電流法求 65-nm 反相器延遲	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.8	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-9	Problem 17.9｜指定延遲上限的反相器尺寸設計	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.9	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-10	Problem 17.10｜等效電阻法求傳播延遲	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.10	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-11	Problem 17.11｜0.13-μm 最小尺寸反相器延遲	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.11	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-12	Problem 17.12｜等效電阻法設計對稱延遲反相器	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.12	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-13	Problem 17.13｜速度飽和對平均電流法誤差的影響	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.13	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-14	Problem 17.14｜65-nm 反相器傳播延遲與最高操作頻率	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.14	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-15	Problem 17.15｜元件寬度相關電容下之傳播延遲	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.15	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-16	Problem 17.16｜含重疊與汲極體電容的匹配反相器延遲	exercise	CMOS 反相器動態操作	Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.16	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-17	Problem 17.17｜加速反相器所需的尺寸放大倍率	exercise	電晶體尺寸調整	Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.17	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-18	Problem 17.18｜W_p/W_n 比值對傳播延遲影響	exercise	電晶體尺寸調整	Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.18	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-19	Problem 17.19｜複合邏輯閘電晶體尺寸調整	exercise	電晶體尺寸調整	Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.19	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-20	Problem 17.20｜CMOS XOR 閘電晶體尺寸與面積	exercise	電晶體尺寸調整	Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.20	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-21	Problem 17.21｜四輸入 NAND 閘尺寸調整比較	exercise	電晶體尺寸調整	Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.21	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-22	Problem 17.22｜六輸入 OR 函數兩種實現面積比較	exercise	電晶體尺寸調整	Sedra/Smith 8e p.1187–1188 (PDF 1217–1218), Problem 17.22	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-23	Problem 17.23｜二輸入 CMOS NOR 閘臨界電壓	exercise	電晶體尺寸調整	Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.23	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-24	Problem 17.24｜四級反相器鏈最佳化驅動大電容	exercise	電晶體尺寸調整	Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.24	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-25	Problem 17.25｜反相器鏈最佳倍率 x = e 推導	exercise	電晶體尺寸調整	Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.25	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-26	Problem 17.26｜65-nm 晶片動態功耗計算	exercise	功率消耗	Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.26	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-27	Problem 17.27｜標準 CMOS 反相器動態功耗與平均電流	exercise	功率消耗	Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.27	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-28	Problem 17.28｜由平均電源電流反推等效電容	exercise	功率消耗	Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.28	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-29	Problem 17.29｜降壓與降頻對動態功耗的影響	exercise	功率消耗	Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.29	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-30	Problem 17.30｜邏輯閘延遲功率乘積計算	exercise	功率消耗	Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.30	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-31	Problem 17.31｜反相器電阻 R 在延遲與靜態功耗間的權衡	exercise	功率消耗	Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.31	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-32	Problem 17.32｜降低電源電壓對速度與 PDP 的影響	exercise	功率消耗	Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.32	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-33	Problem 17.33｜有限上升/下降時間造成的短路功耗	exercise	功率消耗	Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.33	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-34	Problem 17.34｜0.13-μm 縮放至 65-nm 的效能分析	exercise	製程微縮與深次微米	Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.34	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md
+17	elec-ch17-problem-17-35	Problem 17.35｜臨界電壓變異對電流與延遲的影響	exercise	製程微縮與深次微米	Sedra/Smith 8e p.1190 (PDF 1220), Problem 17.35	docs/electronics/practice-source/0048-chapter17-problems-17-1-17-35.md

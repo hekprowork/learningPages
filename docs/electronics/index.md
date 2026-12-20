@@ -8,7 +8,7 @@ import { withBase } from 'vitepress'
 <header class="hub-header">
   <div class="hub-slug-row">
     <span class="hub-slug">Microelectronic Circuits // EE-CORE-201</span>
-    <span class="hub-badge-status">626 題互動題卡</span>
+    <span class="hub-badge-status">1,359 題互動題卡</span>
   </div>
   <h1 class="hub-title">電子學</h1>
   <div class="hub-subtitle">Microelectronic Circuits & Analog Signal Processing</div>
@@ -22,18 +22,18 @@ import { withBase } from 'vitepress'
     </div>
     <div class="hub-meta-item">
       <span class="hub-meta-label">涵蓋範圍</span>
-      <span class="hub-meta-val">Chapter 1–7</span>
+      <span class="hub-meta-val">Chapter 1–17</span>
     </div>
     <div class="hub-meta-item">
       <span class="hub-meta-label">題卡規模</span>
-      <span class="hub-meta-val">626 題自包含題卡與 KaTeX 公式</span>
+      <span class="hub-meta-val">1,359 題自包含題卡與 KaTeX 公式</span>
     </div>
   </div>
 </header>
 <div class="hub-stats-grid">
   <div class="hub-stat-card">
     <span class="hub-stat-label">課程核心章節</span>
-    <span class="hub-stat-number">07</span>
+    <span class="hub-stat-number">17</span>
     <span class="hub-stat-sub">放大器、半導體、二極體與電晶體</span>
   </div>
   <div class="hub-stat-card">
@@ -48,7 +48,7 @@ import { withBase } from 'vitepress'
   </div>
   <div class="hub-stat-card">
     <span class="hub-stat-label">實戰練習題卡</span>
-    <span class="hub-stat-number">626</span>
+    <span class="hub-stat-number">1,359</span>
     <span class="hub-stat-sub">Examples, Exercises, Problems</span>
   </div>
 </div>
@@ -176,7 +176,7 @@ import { withBase } from 'vitepress'
 <section class="hub-section">
   <div class="hub-section-header">
     <span class="hub-section-index">02 / Interactive Workbooks</span>
-    <h2 class="hub-section-title">互動式題庫練習系統 (626 題)</h2>
+    <h2 class="hub-section-title">互動式題庫練習系統 (1,359 題)</h2>
     <p class="hub-section-desc">搭載 Hallmark 狀態驅動題卡、KaTeX 數學公式與同屏顯式電路圖解之各章題庫與範例練習。</p>
   </div>
   <div class="hub-practice-table-wrap">
@@ -231,6 +231,66 @@ import { withBase } from 'vitepress'
           <td>自編例題、基礎練習、綜合習題</td>
           <td>56 題</td>
           <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0008-chapter7-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 8 積體電路放大器建構單元題庫</strong></td>
+          <td>雙語題幹與課本裁切圖（Problems 8.1–8.94）</td>
+          <td>94 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0009-chapter8-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 9 差動與多級放大器題庫</strong></td>
+          <td>雙語題幹與課本裁切圖（Problems 9.1–9.116）</td>
+          <td>116 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0010-chapter9-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 10 頻率響應題庫</strong></td>
+          <td>雙語題幹與課本裁切圖（Problems 10.1–10.104）</td>
+          <td>104 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0011-chapter10-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 11 回授題庫</strong></td>
+          <td>雙語題幹與課本裁切圖（Problems 11.1–11.101）</td>
+          <td>101 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0012-chapter11-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 12 輸出級與功率放大器題庫</strong></td>
+          <td>雙語題幹與課本裁切圖（Problems 12.1–12.55）</td>
+          <td>55 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0013-chapter12-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 13 運算放大器電路題庫</strong></td>
+          <td>雙語題幹與課本裁切圖（Problems 13.1–13.70）</td>
+          <td>70 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0014-chapter13-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 14 濾波器題庫</strong></td>
+          <td>雙語題幹與課本裁切圖（Problems 14.1–14.77）</td>
+          <td>77 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0015-chapter14-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 15 振盪器題庫</strong></td>
+          <td>雙語題幹與課本裁切圖（Problems 15.1–15.46）</td>
+          <td>46 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0016-chapter15-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 16 CMOS 數位邏輯電路題庫</strong></td>
+          <td>雙語題幹與課本裁切圖（Problems 16.1–16.35）</td>
+          <td>35 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0017-chapter16-workbook.html')">開啟題庫 →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chapter 17 數位設計：功率、速度與面積題庫</strong></td>
+          <td>雙語題幹與課本裁切圖（Problems 17.1–17.35）</td>
+          <td>35 題</td>
+          <td><a class="hub-lesson-link" :href="withBase('/electronics/practice/0018-chapter17-workbook.html')">開啟題庫 →</a></td>
         </tr>
         <tr>
           <td><strong>教材題卡盤點總覽</strong></td>

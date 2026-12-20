@@ -51,15 +51,26 @@ export default defineConfig({
     math: true,
     config(markdown) {
       workbookIncludePlugin(markdown)
+      const escapeHtmlAttr = (value: string) =>
+        value
+          .replace(/&/g, '&amp;')
+          .replace(/"/g, '&quot;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/\r?\n/g, '&#10;')
+
       for (const displayMode of [false, true]) {
         const rule = displayMode ? 'math_block' : 'math_inline'
         const renderMathJax = markdown.renderer.rules[rule]
         markdown.renderer.rules[rule] = (tokens, index, ...args) => {
+          const content = tokens[index].content
           try {
-            const html = katex.renderToString(tokens[index].content, { displayMode, strict: 'ignore' })
+            // Validate at build time with KaTeX while deferring DOM expansion to <InlineMath>
+            katex.renderToString(content, { displayMode, strict: 'ignore' })
+            const texAttr = escapeHtmlAttr(content)
             return displayMode
-              ? html.replace('<span class="katex-display">', '<span class="katex-display" tabindex="0" style="overflow-x:auto;padding:.2em 0">')
-              : html
+              ? `<span class="katex-display" tabindex="0" style="overflow-x:auto;padding:.2em 0"><InlineMath :display="true" tex="${texAttr}" /></span>`
+              : `<InlineMath tex="${texAttr}" />`
           } catch (error) {
             if (!(error instanceof katex.ParseError) || !renderMathJax) throw error
             return renderMathJax(tokens, index, ...args)
@@ -213,6 +224,16 @@ export default defineConfig({
             { text: 'Chapter 5 MOSFET 題庫（56 題）', link: '/electronics/practice/0006-chapter5-workbook' },
             { text: 'Chapter 6 BJT 題庫（56 題）', link: '/electronics/practice/0007-chapter6-workbook' },
             { text: 'Chapter 7 電晶體放大器題庫（56 題）', link: '/electronics/practice/0008-chapter7-workbook' },
+            { text: 'Chapter 8 積體電路放大器建構單元題庫（94 題）', link: '/electronics/practice/0009-chapter8-workbook' },
+            { text: 'Chapter 9 差動與多級放大器題庫（116 題）', link: '/electronics/practice/0010-chapter9-workbook' },
+            { text: 'Chapter 10 頻率響應題庫（104 題）', link: '/electronics/practice/0011-chapter10-workbook' },
+            { text: 'Chapter 11 回授題庫（101 題）', link: '/electronics/practice/0012-chapter11-workbook' },
+            { text: 'Chapter 12 輸出級與功率放大器題庫（55 題）', link: '/electronics/practice/0013-chapter12-workbook' },
+            { text: 'Chapter 13 運算放大器電路題庫（70 題）', link: '/electronics/practice/0014-chapter13-workbook' },
+            { text: 'Chapter 14 濾波器題庫（77 題）', link: '/electronics/practice/0015-chapter14-workbook' },
+            { text: 'Chapter 15 振盪器題庫（46 題）', link: '/electronics/practice/0016-chapter15-workbook' },
+            { text: 'Chapter 16 CMOS 數位邏輯電路題庫（35 題）', link: '/electronics/practice/0017-chapter16-workbook' },
+            { text: 'Chapter 17 數位設計：功率、速度與面積題庫（35 題）', link: '/electronics/practice/0018-chapter17-workbook' },
             { text: 'Chapter 1/2: 教材題卡完整盤點', link: '/electronics/practice/0003-textbook-missing' }
           ]
         }
