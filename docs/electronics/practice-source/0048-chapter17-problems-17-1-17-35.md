@@ -4,7 +4,7 @@
 
 > 本頁依 Sedra & Smith《Microelectronic Circuits》第 8 版第十七章（Digital Design: Power, Speed, and Area）原文整理，提供繁體中文與英文雙語題幹，並內嵌教材裁切之電路圖（`Figure P17.x`）。
 
-<PracticeCard id="elec-ch17-problem-17-1" title="Problem 17.1｜定電流源對電容充電動態" type="exercise" source="Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.1" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-1" title="Problem 17.1｜定電流源對電容充電動態" type="homework" source="Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.1" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 對 Fig. P17.1 電路，令開關 $S$ 在 $t = 0$ 時打開。 (a) 寫出 $v_O(t)$ 的表示式。 (b) 若 $I = 1\,\text{mA}$ 且 $C = 10\,\text{pF}$，求 $v_O$ 到達 $1\,\text{V}$ 的時間。
 
@@ -14,7 +14,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-2" title="Problem 17.2｜RC 放電暫態與傳播延遲" type="exercise" source="Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.2" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-2" title="Problem 17.2｜RC 放電暫態與傳播延遲" type="homework" source="Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.2" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 對 Fig. P17.2 電路，設電容 $C$ 原先充電至 $10\,\text{V}$，且開關 $S$ 在 $t = 0$ 時閉合。 (a) 寫出 $v_O(t)$ 的表示式。 (b) 若 $C = 100\,\text{pF}$ 且 $R = 1\,\text{k}\Omega$，求 $t_{PHL}$ 與下降時間 $t_f$。
 
@@ -24,7 +24,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-3" title="Problem 17.3｜電阻負載反相器上升延遲" type="exercise" source="Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.3" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-3" title="Problem 17.3｜電阻負載反相器上升延遲" type="homework" source="Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.3" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 對 Fig. P17.3 的反相器電路，令 $v_I$ 在 $t = 0$ 時從 $V_{DD}$ 降至 $0\,\text{V}$，且 $t = 0^+$ 時 $v_O = V_{OL}$。寫出 $V_{OH}$、$v_O(t)$ 與 $t_{PLH}$ 的表示式。若 $R = 10\,\text{k}\Omega$，確保 $t_{PLH}$ 不超過 $100\,\text{ps}$ 的最大電容值 $C$ 為何？
 
@@ -34,7 +34,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-4" title="Problem 17.4｜開關模型反相器傳播延遲" type="exercise" source="Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.4" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-4" title="Problem 17.4｜開關模型反相器傳播延遲" type="homework" source="Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.4" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 對 Fig. 16.18(a) 在輸出與地間接有電容 $C$ 的反相器，設上拉開關 $PU$ 導通電阻為 $2\,\text{k}\Omega$，下拉開關 $PD$ 導通電阻為 $1\,\text{k}\Omega$。若 $C = 20\,\text{fF}$，求 $t_{PLH}$、$t_{PHL}$ 與 $t_P$。
 
@@ -42,7 +42,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-5" title="Problem 17.5｜理想開關反相器充放電與轉態時間" type="exercise" source="Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.5" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-5" title="Problem 17.5｜理想開關反相器充放電與轉態時間" type="homework" source="Sedra/Smith 8e p.1185 (PDF 1215), Problem 17.5" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 以 Fig. 16.18 的架構實作邏輯反相器，開關導通電阻 $R_{\text{on}} = 2\,\text{k}\Omega$、$V_{DD} = 1.2\,\text{V}$ 與 $V_{IL} = V_{IH} = V_{DD}/2$。 (a) 求 $V_{OL}, V_{OH}, NM_L, NM_H$。 (b) 若 $v_I$ 瞬間從 $0\,\text{V}$ 升至 $+1.2\,\text{V}$，假設開關瞬間動作（$t = 0$ 時 $PU$ 開路、$PD$ 閉合），且輸出與地間接有電容 $C$，求 $v_O(t)$ 表示式；並求 $C = 0.1\,\text{pF}$ 時的 $t_{PHL}$ 與 $t_{THL}$（參見 Fig. 17.3）。 (c) 對 $v_I$ 瞬間從 $+1.2\,\text{V}$ 降至 $0\,\text{V}$ 重複 (b)，求 $v_O(t)$、$t_{PLH}$ 與 $t_{TLH}$。
 
@@ -50,7 +50,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-6" title="Problem 17.6｜反相器延遲與寄生電容估算" type="exercise" source="Sedra/Smith 8e p.1185–1186 (PDF 1215–1216), Problem 17.6" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-6" title="Problem 17.6｜反相器延遲與寄生電容估算" type="homework" source="Sedra/Smith 8e p.1185–1186 (PDF 1215–1216), Problem 17.6" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 某邏輯家族的標準反相器在接上同類負載時，規格傳播延遲為 $45\,\text{ps}$： (a) 若對負載電容充電的可用電流僅為放電電流的一半，預期的 $t_{PLH}$ 與 $t_{PHL}$ 各為何？ (b) 若在輸出端外加 $0.1\,\text{pF}$ 電容負載時傳播延遲增加 $50\%$，估計原先反相器輸出與負載輸入的總電容值。 (c) 若不加外接 $0.1\,\text{pF}$ 電容而移除負載反相器時，觀察到傳播延遲減少 $40\%$，估計 (b) 中總電容的兩個組成部分：反相器輸出寄生電容與負載反相器輸入電容。
 
@@ -58,7 +58,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-7" title="Problem 17.7｜串聯反相器線性斜坡轉態分析" type="exercise" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.7" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-7" title="Problem 17.7｜串聯反相器線性斜坡轉態分析" type="homework" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.7" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 考慮一個 $t_{PLH} = 200\,\text{ps}$、$t_{PHL} = 150\,\text{ps}$、$t_{TLH} = 250\,\text{ps}$ 與 $t_{THL} = 100\,\text{ps}$ 的反相器。輸出上升與下降邊緣可近似為線性斜坡；為簡化起見，定義 $t_{TLH}$ 為 $0\%$ 至 $100\%$ 上升時間（而非 $10\%$ 至 $90\%$），$t_{THL}$ 亦然。將兩個相同的反相器串接並以零上升/下降時間的理想輸入驅動。計算輸出電壓完成擺盪所需的總時間：(a) 上升輸入；(b) 下降輸入。此反相器的傳播延遲為何？
 
@@ -66,7 +66,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-8" title="Problem 17.8｜平均電流法求 65-nm 反相器延遲" type="exercise" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.8" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-8" title="Problem 17.8｜平均電流法求 65-nm 反相器延遲" type="homework" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.8" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 對採用 65-nm 製程的 CMOS 反相器，$V_{DD} = 1.0\,\text{V}$、$V_{tn} = -V_{tp} = 0.35\,\text{V}$、$k'_n = 4k'_p = 500\,\mu\text{A/V}^2$，且 $(W/L)_n = 2$、$(W/L)_p = 4$。當等效負載電容 $C = 4\,\text{fF}$ 時，使用平均電流法求 $t_{PHL}$、$t_{PLH}$ 與 $t_P$。
 
@@ -74,7 +74,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-9" title="Problem 17.9｜指定延遲上限的反相器尺寸設計" type="exercise" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.9" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-9" title="Problem 17.9｜指定延遲上限的反相器尺寸設計" type="homework" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.9" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 考慮採用 Problem 17.8 所述 65-nm 製程的匹配 CMOS 反相器。若 $C = 10\,\text{fF}$，使用平均電流法求使 $t_P < 25\,\text{ps}$ 所需的 $(W/L)$ 比值。
 
@@ -82,7 +82,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-10" title="Problem 17.10｜等效電阻法求傳播延遲" type="exercise" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.10" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-10" title="Problem 17.10｜等效電阻法求傳播延遲" type="homework" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.10" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 對 Exercise 17.4 中的 CMOS 反相器，使用等效電阻法求 $t_{PHL}$、$t_{PLH}$ 與 $t_P$。當 $W/L = 1$ 時使用 $R_{Neff} = 12.5\,\text{k}\Omega$ 與 $R_{Peff} = 30\,\text{k}\Omega$。
 
@@ -90,7 +90,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-11" title="Problem 17.11｜0.13-μm 最小尺寸反相器延遲" type="exercise" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.11" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-11" title="Problem 17.11｜0.13-μm 最小尺寸反相器延遲" type="homework" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.11" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 使用等效電阻法決定採用 0.13-μm 製程之最小尺寸反相器（即 $(W/L)_n = (W/L)_p = 1$）的傳播延遲。等效負載電容 $C = 20\,\text{fF}$。
 
@@ -98,7 +98,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-12" title="Problem 17.12｜等效電阻法設計對稱延遲反相器" type="exercise" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.12" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-12" title="Problem 17.12｜等效電阻法設計對稱延遲反相器" type="homework" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.12" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 使用等效電阻法設計採用 65-nm 製程的反相器，其中 $(W/L) = 1.5$ 的電晶體具有 $R_{\text{eff},N} = 8\,\text{k}\Omega$ 與 $R_{\text{eff},P} = 24\,\text{k}\Omega$。要求當 $C = 5\,\text{fF}$ 時滿足 $t_{PLH} = t_{PHL}$ 且 $t_P < 15\,\text{ps}$。
 
@@ -106,7 +106,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-13" title="Problem 17.13｜速度飽和對平均電流法誤差的影響" type="exercise" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.13" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-13" title="Problem 17.13｜速度飽和對平均電流法誤差的影響" type="homework" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.13" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 平均電流法所得的 $t_{PHL}$ 與 $t_{PLH}$ 通常小於等效電阻法，主要原因是 $I_{\text{av}}$ 公式未考量速度飽和效應（會顯著降低電流）。利用 Example 17.2 的結果，估計 NMOS 電晶體中電流縮減的倍率為何？由於 $t_{PLH}$ 並未改變，關於此製程中速度飽和對 PMOS 電晶體的影響可得出什麼結論？
 
@@ -114,7 +114,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-14" title="Problem 17.14｜65-nm 反相器傳播延遲與最高操作頻率" type="exercise" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.14" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-14" title="Problem 17.14｜65-nm 反相器傳播延遲與最高操作頻率" type="homework" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.14" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 使用平均電流法估計 65-nm 製程 CMOS 反相器的 $t_{PHL}, t_{PLH}, t_P$，參數為 $V_{tn} = |V_{tp}| = 0.35\,\text{V}$、$V_{DD} = 1\,\text{V}$、$\mu_n C_{ox} = 470\,\mu\text{A/V}^2$ 與 $\mu_p C_{ox} = 190\,\mu\text{A/V}^2$。反相器具有 $(W/L)_n = 1.5$、$(W/L)_p = 3$，輸出節點總電容為 $10\,\text{fF}$。並求此反相器理論上可操作的最高頻率。
 
@@ -122,7 +122,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-15" title="Problem 17.15｜元件寬度相關電容下之傳播延遲" type="exercise" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.15" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-15" title="Problem 17.15｜元件寬度相關電容下之傳播延遲" type="homework" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.15" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 求一個 $k'_n = 4k'_p = 500\,\mu\text{A/V}^2$、$(W/L)_n = (W/L)_p = 130\,\text{nm}/65\,\text{nm}$、$V_{DD} = 1.0\,\text{V}$、$V_{tn} = -V_{tp} = 0.35\,\text{V}$ 的反相器傳播延遲，假設元件每微米寬度約貢獻 $2.5\,\text{fF}$ 電容，另有 $2\,\text{fF}$ 的額外負載電容。若改為匹配設計，$t_P$ 變為多少？使用平均電流法。
 
@@ -130,7 +130,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-16" title="Problem 17.16｜含重疊與汲極體電容的匹配反相器延遲" type="exercise" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.16" topic="CMOS 反相器動態操作">
+<PracticeCard id="elec-ch17-problem-17-16" title="Problem 17.16｜含重疊與汲極體電容的匹配反相器延遲" type="homework" source="Sedra/Smith 8e p.1186 (PDF 1216), Problem 17.16" topic="CMOS 反相器動態操作">
 
 **中文題幹：** 某匹配 CMOS 反相器採用 $C_{ox} = 25\,\text{fF}/\mu\text{m}^2$、$\mu_n C_{ox} = 500\,\mu\text{A/V}^2$、$\mu_p C_{ox} = 125\,\mu\text{A/V}^2$、$V_{tn} = |V_{tp}| = 0.35\,\text{V}$ 與 $V_{DD} = 1.0\,\text{V}$ 的製程，使用 $W_n = 260\,\text{nm}$ 與 $L_n = L_p = 65\,\text{nm}$。每微米閘極寬度的重疊電容與等效汲極-基底電容分別為 $0.3\,\text{fF}$ 與 $0.5\,\text{fF}$，佈線電容為 $C_w = 2\,\text{fF}$。若此反相器驅動另一相同反相器，求 $t_{PHL}, t_{PLH}, t_P$。需再增加多少負載電容才會使傳播延遲增加 $50\%$？
 
@@ -138,7 +138,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-17" title="Problem 17.17｜加速反相器所需的尺寸放大倍率" type="exercise" source="Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.17" topic="電晶體尺寸調整">
+<PracticeCard id="elec-ch17-problem-17-17" title="Problem 17.17｜加速反相器所需的尺寸放大倍率" type="homework" source="Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.17" topic="電晶體尺寸調整">
 
 **中文題幹：** 某反相器的等效負載電容 $C$ 由反相器本身電晶體貢獻的 $10\,\text{fF}$ 與佈線及外部電路貢獻的 $30\,\text{fF}$ 組成，其傳播延遲為 $30\,\text{ps}$。欲將 $t_P$ 降至 $15\,\text{ps}$，$(W/L)_n$ 與 $(W/L)_p$ 必須放大多少倍？反相器面積增加為原來的幾倍？
 
@@ -146,7 +146,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-18" title="Problem 17.18｜W_p/W_n 比值對傳播延遲影響" type="exercise" source="Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.18" topic="電晶體尺寸調整">
+<PracticeCard id="elec-ch17-problem-17-18" title="Problem 17.18｜W_p/W_n 比值對傳播延遲影響" type="homework" source="Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.18" topic="電晶體尺寸調整">
 
 **中文題幹：** 探討 Fig. 17.6 中驅動相同反相器時，$W_p/W_n$ 比值選擇對傳播延遲的影響（假設所有電晶體通道長度 $L$ 相同）。 (a) 除 $C_w$ 外，Eqs. (17.18) 與 (17.19) 中各項電容均與對應電晶體寬度成正比，證明 $C = C_n\left(1 + \dfrac{W_p}{W_n}\right) + C_w$，其中 $C_n$ 由 NMOS 電晶體決定。 (b) 利用等效電阻法，設 $R_{\text{eff},N}(W_{\text{eff}}/L_{\text{eff}}) = 12.5\,\text{k}\Omega$ 與 $R_{\text{eff},P}(W_{\text{eff}}/L_{\text{eff}}) = 30.0\,\text{k}\Omega$，證明當 $(W/L)_n = 1$ 時，$t_{PHL} = 8.625 \times 10^3 C$ 且 $t_{PLH} = \dfrac{20.7 \times 10^3}{W_p/W_n} C$。 (c) 利用 (a) 與 (b) 求 $W_p = W_n$ 時的 $t_P$（以 $C_n, C_w$ 表示）。 (d) 求匹配情況（即選定 $W_p/W_n$ 使 $t_{PHL} = t_{PLH}$）時的 $t_P$。 (e) 比較 (i) $C_w = 0$ 與 (ii) $C_w \gg C_n$ 兩種極端情況下 (c) 與 (d) 的 $t_P$ 值，並說明對 $W_p/W_n$ 選擇的結論。
 
@@ -154,7 +154,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-19" title="Problem 17.19｜複合邏輯閘電晶體尺寸調整" type="exercise" source="Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.19" topic="電晶體尺寸調整">
+<PracticeCard id="elec-ch17-problem-17-19" title="Problem 17.19｜複合邏輯閘電晶體尺寸調整" type="homework" source="Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.19" topic="電晶體尺寸調整">
 
 **中文題幹：** 考慮 Fig. 16.9 的 CMOS 邏輯閘，以基本反相器的比值 $n$ 與 $p$ 指定所有電晶體的 $W/L$ 比值，使該邏輯閘在最壞情況下的 $t_{PHL}$ 與 $t_{PLH}$ 等於基本反相器。
 
@@ -162,7 +162,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-20" title="Problem 17.20｜CMOS XOR 閘電晶體尺寸與面積" type="exercise" source="Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.20" topic="電晶體尺寸調整">
+<PracticeCard id="elec-ch17-problem-17-20" title="Problem 17.20｜CMOS XOR 閘電晶體尺寸與面積" type="homework" source="Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.20" topic="電晶體尺寸調整">
 
 **中文題幹：** 找出 Fig. 16.10(b) 互斥或（XOR）電路的適當電晶體尺寸。假設基本反相器的 $(W/L)_n = 56\,\text{nm}/28\,\text{nm}$ 與 $(W/L)_p = 84\,\text{nm}/28\,\text{nm}$。包含所需反相器在內的總面積為何？
 
@@ -170,7 +170,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-21" title="Problem 17.21｜四輸入 NAND 閘尺寸調整比較" type="exercise" source="Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.21" topic="電晶體尺寸調整">
+<PracticeCard id="elec-ch17-problem-17-21" title="Problem 17.21｜四輸入 NAND 閘尺寸調整比較" type="homework" source="Sedra/Smith 8e p.1187 (PDF 1217), Problem 17.21" topic="電晶體尺寸調整">
 
 **中文題幹：** 考慮暫態響應由輸出與地間固定電容主導的四輸入 CMOS NAND 閘。比較依 Fig. 17.9 調整尺寸時所得的 $t_{PLH}$ 與 $t_{PHL}$，以及所有 $n$ 通道元件均取 $W/L = n$ 且所有 $p$ 通道元件均取 $W/L = p$ 時的值。
 
@@ -178,7 +178,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-22" title="Problem 17.22｜六輸入 OR 函數兩種實現面積比較" type="exercise" source="Sedra/Smith 8e p.1187–1188 (PDF 1217–1218), Problem 17.22" topic="電晶體尺寸調整">
+<PracticeCard id="elec-ch17-problem-17-22" title="Problem 17.22｜六輸入 OR 函數兩種實現面積比較" type="homework" source="Sedra/Smith 8e p.1187–1188 (PDF 1217–1218), Problem 17.22" topic="電晶體尺寸調整">
 
 **中文題幹：** Fig. P17.22 顯示實現六輸入變數 OR 函數的兩種方法。雖然 Fig. P17.22(b) 使用較多電晶體，但因採用扇入較低的 NOR 閘，其實際總面積較小且傳播延遲較低。假設兩電路中的所有電晶體皆適當調整尺寸，使各邏輯閘具有與基本匹配反相器相同的電流驅動能力，求各電路的電晶體總數與總面積。假設基本反相器的 $(W/L)_n = 180\,\text{nm}/90\,\text{nm}$、$(W/L)_p = 360\,\text{nm}/90\,\text{nm}$。
 
@@ -188,7 +188,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-23" title="Problem 17.23｜二輸入 CMOS NOR 閘臨界電壓" type="exercise" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.23" topic="電晶體尺寸調整">
+<PracticeCard id="elec-ch17-problem-17-23" title="Problem 17.23｜二輸入 CMOS NOR 閘臨界電壓" type="homework" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.23" topic="電晶體尺寸調整">
 
 **中文題幹：** 考慮 Fig. 16.7 的二輸入 CMOS NOR 閘，其電晶體已適當調整尺寸使兩個方向的電流驅動能力均等於匹配反相器。設 $|V_t| = 0.35\,\text{V}$ 與 $V_{DD} = 1.0\,\text{V}$，求下列兩種情況下的邏輯閘臨界電壓：(a) 輸入端 $A$ 接地；(b) 兩個輸入端短接在一起。忽略 $Q_{PB}$ 的基體效應。
 
@@ -196,7 +196,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-24" title="Problem 17.24｜四級反相器鏈最佳化驅動大電容" type="exercise" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.24" topic="電晶體尺寸調整">
+<PracticeCard id="elec-ch17-problem-17-24" title="Problem 17.24｜四級反相器鏈最佳化驅動大電容" type="homework" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.24" topic="電晶體尺寸調整">
 
 **中文題幹：** 一組由四個依倍率 $x$ 依序放大的反相器所組成的緩衝鏈，用於驅動負載電容 $C_L = 1600C$（其中 $C$ 為鏈中第一個標準反相器的輸入電容）。 (a) 在不增加反相器級數的前提下，求使總延遲 $t_P$ 最小化的最佳 $x$ 值，並以時間常數 $CR$ 表示所得的 $t_P$（$R$ 為標準反相器的輸出電阻）。 (b) 若允許增加反相器級數，求使總路徑延遲 $t_P$ 最小化的級數與 $x$ 值，以及達到的最小 $t_P$。
 
@@ -204,7 +204,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-25" title="Problem 17.25｜反相器鏈最佳倍率 x = e 推導" type="exercise" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.25" topic="電晶體尺寸調整">
+<PracticeCard id="elec-ch17-problem-17-25" title="Problem 17.25｜反相器鏈最佳倍率 x = e 推導" type="homework" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.25" topic="電晶體尺寸調整">
 
 **中文題幹：** 本題旨在求使 Fig. 17.11(c) 反相器鏈總路徑延遲 $t_P$ 最小化的 $n$ 與 $x$。 (a) 證明 $t_P = t_{\text{total}} = (n - 1)xRC + \dfrac{C_L}{x^{n-1}}R$。 (b) 將 (a) 中 $t_P$ 對 $x$ 微分並令其為零，證明第一個最佳化條件。 (c) 將 (a) 中 $t_P$ 對 $n$ 微分並令其為零，證明第二個最佳化條件。 (d) 合併 (b) 與 (c) 的結果，證明最小總延遲對應的放大倍率為 $x = e$。
 
@@ -212,7 +212,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-26" title="Problem 17.26｜65-nm 晶片動態功耗計算" type="exercise" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.26" topic="功率消耗">
+<PracticeCard id="elec-ch17-problem-17-26" title="Problem 17.26｜65-nm 晶片動態功耗計算" type="homework" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.26" topic="功率消耗">
 
 **中文題幹：** 某 65-nm CMOS 製程反相器的負載電容為 $3\,\text{fF}$，採用 $1.2\text{-V}$ 電源操作。求對負載電容充放電一次所需的能量。若此 IC 晶片包含 500 萬個此類反相器，並以平均切換頻率 $2.5\,\text{GHz}$ 運作，晶片總耗散功率為何？從電源抽出的平均電流為何？
 
@@ -220,7 +220,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-27" title="Problem 17.27｜標準 CMOS 反相器動態功耗與平均電流" type="exercise" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.27" topic="功率消耗">
+<PracticeCard id="elec-ch17-problem-17-27" title="Problem 17.27｜標準 CMOS 反相器動態功耗與平均電流" type="homework" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.27" topic="功率消耗">
 
 **中文題幹：** 考慮標準 CMOS 邏輯反相器，設 $V_{DD} = 1\,\text{V}$，輸出與地之間接有 $5\text{-fF}$ 電容（假設無其他電容）。若反相器以 $2.5\,\text{GHz}$ 速率切換，求動態功率消耗及從直流電源抽出的平均電流。
 
@@ -228,7 +228,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-28" title="Problem 17.28｜由平均電源電流反推等效電容" type="exercise" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.28" topic="功率消耗">
+<PracticeCard id="elec-ch17-problem-17-28" title="Problem 17.28｜由平均電源電流反推等效電容" type="homework" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.28" topic="功率消耗">
 
 **中文題幹：** 某邏輯電路技術使用 $1.2\text{-V}$ 電源，基本反相器在某狀態下從電源抽出 $15\,\mu\text{A}$ 電流，在另一狀態為 $0\,\mu\text{A}$。當反相器以 $250\,\text{MHz}$ 速率切換時，平均電源電流增至 $60\,\mu\text{A}$。估計反相器輸出節點的等效電容。
 
@@ -236,7 +236,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-29" title="Problem 17.29｜降壓與降頻對動態功耗的影響" type="exercise" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.29" topic="功率消耗">
+<PracticeCard id="elec-ch17-problem-17-29" title="Problem 17.29｜降壓與降頻對動態功耗的影響" type="homework" source="Sedra/Smith 8e p.1188 (PDF 1218), Problem 17.29" topic="功率消耗">
 
 **中文題幹：** 一組靜態功耗為零的邏輯閘在 $1.2\text{-V}$ 電源與 $1\,\text{GHz}$ 頻率下操作，動態功耗為 $10\,\text{mW}$。若能改以 $1.0\,\text{V}$ 操作，功耗可降低多少比例？若同時將操作頻率按電源電壓相同比例（即 $1.0/1.2$）降低，可額外節省多少功率？
 
@@ -244,7 +244,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-30" title="Problem 17.30｜邏輯閘延遲功率乘積計算" type="exercise" source="Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.30" topic="功率消耗">
+<PracticeCard id="elec-ch17-problem-17-30" title="Problem 17.30｜邏輯閘延遲功率乘積計算" type="homework" source="Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.30" topic="功率消耗">
 
 **中文題幹：** 某邏輯閘的 $t_{PLH} = 1.3\,\text{ns}$、$t_{PHL} = 1.2\,\text{ns}$，輸出低電位時耗散 $0.1\,\text{mW}$，輸出高電位時耗散 $0.2\,\text{mW}$。假設訊號為 $50\%$ 佔空比並忽略動態功耗，計算對應的延遲功率乘積（PDP）。
 
@@ -252,7 +252,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-31" title="Problem 17.31｜反相器電阻 R 在延遲與靜態功耗間的權衡" type="exercise" source="Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.31" topic="功率消耗">
+<PracticeCard id="elec-ch17-problem-17-31" title="Problem 17.31｜反相器電阻 R 在延遲與靜態功耗間的權衡" type="homework" source="Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.31" topic="功率消耗">
 
 **中文題幹：** 探討 Fig. 16.17(a) 反相器中電阻 $R$ 的設計權衡（傳播延遲與功率消耗）。 (a) 證明當 $v_I$ 瞬間由高變低且開關瞬間打開時，$v_O(t) = V_{OH} - (V_{OH} - V_{OL})e^{-t/\tau_1}$（其中 $\tau_1 = CR$），從而 $t_{PLH} = 0.69CR$。 (b) 證明穩態後 $v_I$ 變高且開關瞬間閉合時，$v_O(t) = V_{OL} + (V_{OH} - V_{OL})e^{-t/\tau_2}$（其中 $\tau_2 = C(R \parallel R_{\text{on}}) \simeq CR_{\text{on}}$，$R_{\text{on}} \ll R$），從而 $t_{PHL} = 0.69CR_{\text{on}}$。 (c) 由 (a)、(b) 證明平均傳播延遲 $t_P \simeq 0.35CR$（$R_{\text{on}} \ll R$）。 (d) 證明反相器各有一半時間處於邏輯 0 與邏輯 1 狀態時的平均靜態功耗為 $P = \dfrac{V_{DD}^2}{2R}$。 (e) 設 $V_{DD} = 1.8\,\text{V}$、$C = 2\,\text{pF}$，欲使 $t_P \le 1.4\,\text{ns}$ 且 $P \le 2\,\text{mW}$，求 $R$ 的允許範圍，選定適當值並計算所得的 $t_P$ 與 $P$。
 
@@ -260,7 +260,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-32" title="Problem 17.32｜降低電源電壓對速度與 PDP 的影響" type="exercise" source="Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.32" topic="功率消耗">
+<PracticeCard id="elec-ch17-problem-17-32" title="Problem 17.32｜降低電源電壓對速度與 PDP 的影響" type="homework" source="Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.32" topic="功率消耗">
 
 **中文題幹：** 某靜態功耗為零的邏輯家族正常操作於 $V_{DD} = 1.8\,\text{V}$。為降低動態功耗，考慮改用 $1.2\,\text{V}$ 操作，但充放電電流也隨之下降。若電流 (a) 與 $V_{DD}$ 成正比，或 (b) 與 $V_{DD}^2$ 成正比，各情況下最高操作頻率會降低多少？延遲功率乘積（PDP）的變化比例各為何？
 
@@ -268,7 +268,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-33" title="Problem 17.33｜有限上升/下降時間造成的短路功耗" type="exercise" source="Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.33" topic="功率消耗">
+<PracticeCard id="elec-ch17-problem-17-33" title="Problem 17.33｜有限上升/下降時間造成的短路功耗" type="homework" source="Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.33" topic="功率消耗">
 
 **中文題幹：** 估計輸入脈波具有限上升與下降時間時，流經 $Q_N$ 與 $Q_P$ 的電流脈波所造成的 CMOS 反相器功耗。參考 Fig. 17.13，設 $V_{tn} = -V_{tp} = 0.4\,\text{V}$、$V_{DD} = 1.2\,\text{V}$ 與 $k_n = k_p = 500\,\mu\text{A/V}^2$。假設輸入上升與下降邊緣均為線性斜坡，$0$ 至 $V_{DD}$ 及 $V_{DD}$ 至 $0$ 各耗時 $1\,\text{ns}$。求峰值電流 $I_{\text{peak}}$。以三角形近似電流脈波（底邊為輸入由 $V_t$ 至 $V_{DD} - V_t$ 的時間，高為 $I_{\text{peak}}$）計算每次轉態由電源抽出的能量，並求 $100\,\text{MHz}$ 切換時的功率消耗。
 
@@ -276,7 +276,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-34" title="Problem 17.34｜0.13-μm 縮放至 65-nm 的效能分析" type="exercise" source="Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.34" topic="製程微縮與深次微米">
+<PracticeCard id="elec-ch17-problem-17-34" title="Problem 17.34｜0.13-μm 縮放至 65-nm 的效能分析" type="homework" source="Sedra/Smith 8e p.1189 (PDF 1219), Problem 17.34" topic="製程微縮與深次微米">
 
 **中文題幹：** 考慮由 0.13-μm 製程縮放至 65-nm 製程（$S = 2$）。 (a) 假設 $V_{DD}$ 與 $V_t$ 隨元件尺寸以相同倍率 $S = 2$ 縮小，求 $t_P$、最高操作速度、$P_{\text{dyn}}$、功率密度與 $PDP$ 減少（或增加）的倍率。 (b) 若 $V_{DD}$ 與 $V_t$ 維持不變，重複 (a)。
 
@@ -284,7 +284,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch17-problem-17-35" title="Problem 17.35｜臨界電壓變異對電流與延遲的影響" type="exercise" source="Sedra/Smith 8e p.1190 (PDF 1220), Problem 17.35" topic="製程微縮與深次微米">
+<PracticeCard id="elec-ch17-problem-17-35" title="Problem 17.35｜臨界電壓變異對電流與延遲的影響" type="homework" source="Sedra/Smith 8e p.1190 (PDF 1220), Problem 17.35" topic="製程微縮與深次微米">
 
 **中文題幹：** 一個參數為 $k_n = 0.4\,\text{mA/V}^2$、標稱 $V_{tn} = 0.4\,\text{V}$ 的 NMOS 電晶體，在飽和區工作於 $I_D = 0.2\,\text{mA}$。 (a) 若 $V_{tn}$ 可能變動達 $\pm 10\%$，預期的 $I_D$ 範圍為何？ (b) 若使用此電晶體對 $100\text{-fF}$ 負載電容放電且輸出電壓變化 $0.1\,\text{V}$，預期的延遲時間變動範圍為何？
 

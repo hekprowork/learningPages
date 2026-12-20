@@ -4,7 +4,7 @@
 
 > 本頁依 Sedra & Smith《Microelectronic Circuits》第 8 版第十六章（CMOS Digital Logic Circuits）原文整理，提供繁體中文與英文雙語題幹，並內嵌教材裁切之電路圖（`Figure P16.x`）。
 
-<PracticeCard id="elec-ch16-problem-16-1" title="Problem 16.1｜65-nm 製程 MOS 導通電阻計算" type="exercise" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.1" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-1" title="Problem 16.1｜65-nm 製程 MOS 導通電阻計算" type="homework" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.1" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 考慮採用 65-nm 製程的 MOS 電晶體，參數為 $\mu_n C_{ox} = 540\,\mu\text{A/V}^2$、$\mu_p C_{ox} = 100\,\mu\text{A/V}^2$、$V_{tn} = -V_{tp} = 0.35\,\text{V}$ 與 $V_{DD} = 1\,\text{V}$。 (a) 求 $W/L = 1.5$ 的 NMOS 電晶體導通電阻 $R_{\text{on}}$。 (b) 求 $W/L = 1.5$ 的 PMOS 電晶體導通電阻 $R_{\text{on}}$。 (c) 若欲使 PMOS 元件的 $R_{\text{on}}$ 等於 (a) 中 NMOS 元件的 $R_{\text{on}}$，$(W/L)_p$ 應為多少？
 
@@ -12,7 +12,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-2" title="Problem 16.2｜0.13-μm CMOS 反相器導通電阻匹配" type="exercise" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.2" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-2" title="Problem 16.2｜0.13-μm CMOS 反相器導通電阻匹配" type="homework" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.2" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** Fig. 16.2(b) 的 CMOS 反相器採用 0.13-μm 製程，參數為 $\mu_n C_{ox} = 500\,\mu\text{A/V}^2$、$\mu_p C_{ox} = 125\,\mu\text{A/V}^2$、$V_{tn} = -V_{tp} = 0.4\,\text{V}$ 與 $V_{DD} = 1.2\,\text{V}$。NMOS 電晶體的 $(W/L)_n = 1.5$。 (a) 若欲使 $Q_N$ 與 $Q_P$ 具有相同的導通電阻 $R_{\text{on}}$，$(W/L)_p$ 應為多少？ (b) 求 $R_{\text{on}}$ 的值。
 
@@ -20,7 +20,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-3" title="Problem 16.3｜三輸入 CMOS NOR 閘電路" type="exercise" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.3" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-3" title="Problem 16.3｜三輸入 CMOS NOR 閘電路" type="homework" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.3" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 繪出實現三輸入 NOR 閘的 CMOS 電路。
 
@@ -28,7 +28,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-4" title="Problem 16.4｜三輸入 CMOS NAND 閘電路" type="exercise" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.4" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-4" title="Problem 16.4｜三輸入 CMOS NAND 閘電路" type="homework" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.4" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 繪出實現三輸入 NAND 閘的 CMOS 電路。
 
@@ -36,7 +36,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-5" title="Problem 16.5｜由 PDN 推導 PUN 與布林函數" type="exercise" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.5" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-5" title="Problem 16.5｜由 PDN 推導 PUN 與布林函數" type="homework" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.5" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 找出與 Fig. P16.5 下拉網路（PDN）對應的上拉網路（PUN），並繪出完整的 CMOS 邏輯電路。此電路實現的布林函數為何？
 
@@ -46,7 +46,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-6" title="Problem 16.6｜由 PDN 推導 PUN 與布林函數（串並聯）" type="exercise" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.6" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-6" title="Problem 16.6｜由 PDN 推導 PUN 與布林函數（串並聯）" type="homework" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.6" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 找出與 Fig. P16.6 下拉網路（PDN）對應的上拉網路（PUN），並繪出完整的 CMOS 邏輯電路。此電路實現的布林函數為何？
 
@@ -56,7 +56,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-7" title="Problem 16.7｜由 PUN 推導 PDN 與布林函數" type="exercise" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.7" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-7" title="Problem 16.7｜由 PUN 推導 PDN 與布林函數" type="homework" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.7" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 找出與 Fig. P16.7 上拉網路（PUN）對應的下拉網路（PDN），並繪出完整的 CMOS 邏輯電路。此電路實現的布林函數為何？
 
@@ -66,7 +66,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-8" title="Problem 16.8｜複合邏輯閘 CMOS 實現" type="exercise" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.8" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-8" title="Problem 16.8｜複合邏輯閘 CMOS 實現" type="homework" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.8" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 繪出實現布林函數 $Y = \overline{AB + CDE}$ 的 CMOS 電路。
 
@@ -74,7 +74,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-9" title="Problem 16.9｜CMOS XOR 閘實現" type="exercise" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.9" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-9" title="Problem 16.9｜CMOS XOR 閘實現" type="homework" source="Sedra/Smith 8e p.1145 (PDF 1175), Problem 16.9" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 找出 Fig. 16.10(a) 中 PUN 的對偶 PDN，並據此繪出互斥或（XOR）函數的 CMOS 實現電路。
 
@@ -82,7 +82,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-10" title="Problem 16.10｜三輸入邏輯函數 CMOS 設計與精簡" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.10" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-10" title="Problem 16.10｜三輸入邏輯函數 CMOS 設計與精簡" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.10" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 設計實現布林函數 $Y = \overline{A}BC + A\overline{B}C + AB\overline{C}$ 的 CMOS 邏輯閘電路。需要多少顆電晶體？探討減少所需電晶體數量的可能性。
 
@@ -90,7 +90,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-11" title="Problem 16.11｜XNOR 等價函數 CMOS 電路" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.11" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-11" title="Problem 16.11｜XNOR 等價函數 CMOS 電路" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.11" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 繪出實現函數 $Y = AB + \overline{A}\overline{B}$ 的 CMOS 邏輯電路。此函數稱為等價（equivalence）或重合（coincidence）函數。
 
@@ -98,7 +98,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-12" title="Problem 16.12｜三輸入特定乘積和 CMOS 電路" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.12" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-12" title="Problem 16.12｜三輸入特定乘積和 CMOS 電路" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.12" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 繪出實現函數 $Y = ABC + \overline{A}\overline{B}\overline{C}$ 的 CMOS 邏輯電路。
 
@@ -106,7 +106,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-13" title="Problem 16.13｜三輸入偶同位檢查器 CMOS 設計" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.13" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-13" title="Problem 16.13｜三輸入偶同位檢查器 CMOS 設計" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.13" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 設計一個實現三輸入偶同位檢查器（even-parity checker）的 CMOS 邏輯電路：當輸入 $A, B, C$ 中有偶數個（0 或 2 個）為高電位時，輸出 $Y$ 為低電位。 (a) 寫出布林函數 $\overline{Y}$。 (b) 直接由 $\overline{Y}$ 表示式繪出 PDN（注意除了反相器外需 12 顆電晶體）。 (c) 觀察 PDN 電路，將電晶體數減至 10 顆（不計反相器）。 (d) 找出 (c) 中 PDN 的對偶 PUN，並繪出完整電路。
 
@@ -114,7 +114,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-14" title="Problem 16.14｜三輸入奇同位檢查器 CMOS 設計" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.14" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-14" title="Problem 16.14｜三輸入奇同位檢查器 CMOS 設計" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.14" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 繪出實現三輸入奇同位檢查器（odd-parity checker）的 CMOS 邏輯電路：當輸入中有奇數個（1 或 3 個）為高電位時輸出為低電位。嘗試在 PUN 與 PDN 中各僅用 10 顆電晶體（不計反相器）完成設計。
 
@@ -122,7 +122,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-15" title="Problem 16.15｜CMOS 全加器設計" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.15" topic="CMOS 邏輯閘電路">
+<PracticeCard id="elec-ch16-problem-16-15" title="Problem 16.15｜CMOS 全加器設計" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.15" topic="CMOS 邏輯閘電路">
 
 **中文題幹：** 設計一個具有輸入 $A, B, C$ 以及兩個輸出 $S$ 與 $C_o$ 的 CMOS 全加器（full-adder）電路：當輸入中有 1 個或 3 個為 1 時 $S = 1$，當輸入中有 2 個或以上為 1 時 $C_o = 1$。
 
@@ -130,7 +130,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-16" title="Problem 16.16｜反相器雜訊邊界計算" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.16" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-16" title="Problem 16.16｜反相器雜訊邊界計算" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.16" topic="數位邏輯反相器">
 
 **中文題幹：** 某邏輯反相器規格為 $V_{IL} = 0.5\,\text{V}$、$V_{IH} = 0.7\,\text{V}$、$V_{OL} = 0.1\,\text{V}$ 與 $V_{OH} = 1.2\,\text{V}$。求高、低電位雜訊邊界 $NM_H$ 與 $NM_L$。
 
@@ -138,7 +138,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-17" title="Problem 16.17｜三折線 VTC 模型分析" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.17" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-17" title="Problem 16.17｜三折線 VTC 模型分析" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.17" topic="數位邏輯反相器">
 
 **中文題幹：** 某邏輯反相器的電壓轉移特性（VTC）如 Fig. 16.13 以三段直線近似。若 $V_{IL} = 1.1\,\text{V}$、$V_{IH} = 1.2\,\text{V}$、$V_{OL} = 0.3\,\text{V}$ 與 $V_{OH} = 1.5\,\text{V}$，求： (a) 雜訊邊界； (b) $V_M$ 的值； (c) 過渡區（transition region）的電壓增益。
 
@@ -146,7 +146,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-18" title="Problem 16.18｜以電源電壓比例表示的反相器規格" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.18" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-18" title="Problem 16.18｜以電源電壓比例表示的反相器規格" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.18" topic="數位邏輯反相器">
 
 **中文題幹：** 某反相器使用電源電壓 $V_{DD}$，其參數為 $V_{OL} = 0.1V_{DD}$、$V_{OH} = 0.8V_{DD}$、$V_{IL} = 0.25V_{DD}$ 與 $V_{IH} = 0.6V_{DD}$。求其雜訊邊界及過渡區寬度。若要求最小雜訊邊界為 $0.25\,\text{V}$，所需的 $V_{DD}$ 為何？
 
@@ -154,7 +154,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-19" title="Problem 16.19｜含扇出負載與功耗的反相器分析" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.19" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-19" title="Problem 16.19｜含扇出負載與功耗的反相器分析" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.19" topic="數位邏輯反相器">
 
 **中文題幹：** 考慮依 Fig. 16.17 實作的反相器，設 $V_{DD} = 1.8\,\text{V}$、$R = 2\,\text{k}\Omega$、$R_{\text{on}} = 100\,\Omega$、$V_{IL} = 0.6\,\text{V}$ 與 $V_{IH} = 0.8\,\text{V}$。 (a) 求 $V_{OL}, V_{OH}, NM_H, NM_L$。 (b) 此反相器驅動 $N$ 個相同的負載（扇出，fan-out）反相器。每個負載反相器在輸入為高電位時需吸入 $0.1\,\text{mA}$ 輸入電流，輸入為低電位時電流為零。由於高電位輸出時輸入電流必須經由驅動反相器的電阻 $R$ 供應，求 $V_{OH}$ 與 $NM_H$ 作為 $N$ 的函數，並求仍能滿足 $NM_H \ge NM_L$ 的最大 $N$ 值。 (c) 求下列兩種情況下反相器的功率消耗：(i) 輸出為低電位；(ii) 輸出為高電位且驅動 (b) 所求之最大扇出數。
 
@@ -162,7 +162,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-20" title="Problem 16.20｜1.8-V 理想反相器參數與 VTC" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.20" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-20" title="Problem 16.20｜1.8-V 理想反相器參數與 VTC" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.20" topic="數位邏輯反相器">
 
 **中文題幹：** 對於使用 $1.8\text{-V}$ 電源的反相器，提出一組理想的 $V_M, V_{IL}, V_{IH}, V_{OL}, V_{OH}, NM_L, NM_H$ 數值並繪出 VTC。這組理想規格所隱含的過渡區電壓增益為何？
 
@@ -170,7 +170,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-21" title="Problem 16.21｜有限增益反相器最佳雜訊邊界" type="exercise" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.21" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-21" title="Problem 16.21｜有限增益反相器最佳雜訊邊界" type="homework" source="Sedra/Smith 8e p.1146 (PDF 1176), Problem 16.21" topic="數位邏輯反相器">
 
 **中文題幹：** 某反相器製程技術本質上將小訊號低頻電壓增益限制在 $50\,\text{V/V}$。若在 $1\text{-V}$ 電源下 $V_{OL}$ 與 $V_{OH}$ 均為理想值，但 $V_M = 0.4V_{DD}$，則最佳的 $V_{IL}$ 與 $V_{IH}$ 值為何？最佳雜訊邊界為何？求大訊號電壓增益 $(V_{OH} - V_{OL})/(V_{IL} - V_{IH})$。（提示：對 VTC 採用直線近似。）
 
@@ -178,7 +178,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-22" title="Problem 16.22｜助聽器低壓邏輯反相器規格推算" type="exercise" source="Sedra/Smith 8e p.1146–1147 (PDF 1176–1177), Problem 16.22" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-22" title="Problem 16.22｜助聽器低壓邏輯反相器規格推算" type="homework" source="Sedra/Smith 8e p.1146–1147 (PDF 1176–1177), Problem 16.22" topic="數位邏輯反相器">
 
 **中文題幹：** 一種用於新型助聽器數位訊號處理的邏輯電路，可工作於低至 $0.9\,\text{V}$ 的單電池電源。若其反相器輸出在 $0$ 至 $V_{DD}$ 間擺盪、「增益為 1」的兩點間距小於 $\frac{1}{3}V_{DD}$，且兩雜訊邊界相差在 $30\%$ 以內，則在最低電池電源下預期可得的 $V_{IL}, V_{IH}, V_{OL}, V_{OH}, NM_L, NM_H$ 範圍為何？
 
@@ -186,7 +186,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-23" title="Problem 16.23｜電阻負載 NMOS 反相器設計" type="exercise" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.23" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-23" title="Problem 16.23｜電阻負載 NMOS 反相器設計" type="homework" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.23" topic="數位邏輯反相器">
 
 **中文題幹：** 設計 Fig. 16.12(a) 的反相器電路，使其提供 $V_{OH} = 1.0\,\text{V}$、$V_{OL} = 50\,\text{mV}$，且低輸出狀態下由電源抽出的電流為 $30\,\mu\text{A}$。電晶體參數為 $V_t = 0.35\,\text{V}$、$\mu_n C_{ox} = 540\,\mu\text{A/V}^2$ 與 $\lambda = 0$。求所需的 $V_{DD}, R_D$ 與 $W/L$。輸出為高與低時各自從電源消耗多少功率？
 
@@ -194,7 +194,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-24" title="Problem 16.24｜電阻負載 MOS 反相器功耗設計" type="exercise" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.24" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-24" title="Problem 16.24｜電阻負載 MOS 反相器功耗設計" type="homework" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.24" topic="數位邏輯反相器">
 
 **中文題幹：** 參考 Example 16.2 對電阻負載 MOS 反相器的分析公式，設計滿足以下條件的電路：$V_{OH} = 1.2\,\text{V}$、$V_{OL} = 50\,\text{mV}$，且低輸出狀態功耗為 $50\,\mu\text{W}$。可用電晶體參數為 $V_t = 0.4\,\text{V}$、$\mu_n C_{ox} = 500\,\mu\text{A/V}^2$ 與 $\lambda = 0$。求所需的 $V_{DD}, R_D$ 與 $W/L$，以及所得的 $V_{IL}, V_M, V_{IH}, NM_L, NM_H$。
 
@@ -202,7 +202,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-25" title="Problem 16.25｜對稱臨界電壓電阻負載反相器設計" type="exercise" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.25" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-25" title="Problem 16.25｜對稱臨界電壓電阻負載反相器設計" type="homework" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.25" topic="數位邏輯反相器">
 
 **中文題幹：** 參考 Example 16.2 的電阻負載 MOS 反相器分析公式。對於 $V_t = 0.3V_{DD}$ 的製程技術，設計反相器使其 $V_M = V_{DD}/2$。以 $V_{DD}$ 表示所需的設計參數 $V_x$，並以 $V_{DD}$ 表示 $V_{OH}, V_{OL}, V_{IL}, V_{IH}, NM_H, NM_L$；再給出 $V_{DD} = 1.0\,\text{V}$ 時的數值。接著以電晶體 $W/L$ 比值表示低輸出狀態的功耗。設 $k'_n = 540\,\mu\text{A/V}^2$，若功耗須限制在約 $100\,\mu\text{W}$，所需的 $W/L$ 比值與 $R_D$ 為何？
 
@@ -210,7 +210,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-26" title="Problem 16.26｜65-nm 偽 NMOS 反相器分析" type="exercise" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.26" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-26" title="Problem 16.26｜65-nm 偽 NMOS 反相器分析" type="homework" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.26" topic="數位邏輯反相器">
 
 **中文題幹：** 考慮如 Fig. 16.21 所示、採用 65-nm CMOS 製程的偽 NMOS（pseudo-NMOS）反相器，參數為 $V_{DD} = 1.0\,\text{V}$、$|V_t| = 0.35\,\text{V}$、$k_n/k_p = 5.4$ 與 $k_n = 540\,\mu\text{A/V}^2$。 (a) 求 $V_{OH}$。 (b) 推導 $V_{OL}$ 作為 $V_{DD}, V_t$ 與 $k_n/k_p$ 的方程式。 (c) 代入題給製程參數計算 $V_{OL}$。
 
@@ -218,7 +218,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-27" title="Problem 16.27｜偽 NMOS 反相器切換臨界電壓推導" type="exercise" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.27" topic="數位邏輯反相器">
+<PracticeCard id="elec-ch16-problem-16-27" title="Problem 16.27｜偽 NMOS 反相器切換臨界電壓推導" type="homework" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.27" topic="數位邏輯反相器">
 
 **中文題幹：** 推導 Fig. 16.21 所示偽 NMOS 反相器的切換臨界電壓 $V_M$ 表示式。可假設 $V_t = V_{tn} = |V_{tp}|$ 與 $r \equiv k_n/k_p$。
 
@@ -226,7 +226,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-28" title="Problem 16.28｜65-nm 匹配 CMOS 反相器分析" type="exercise" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.28" topic="CMOS 反相器">
+<PracticeCard id="elec-ch16-problem-16-28" title="Problem 16.28｜65-nm 匹配 CMOS 反相器分析" type="homework" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.28" topic="CMOS 反相器">
 
 **中文題幹：** 考慮採用 65-nm CMOS 製程的反相器，參數為 $V_{DD} = 1\,\text{V}$、$V_{tn} = -V_{tp} = 0.35\,\text{V}$ 與 $\mu_n C_{ox} = 5.4\mu_p C_{ox} = 540\,\mu\text{A/V}^2$。此外，$Q_N$ 與 $Q_P$ 的通道長度 $L = 65\,\text{nm}$ 且 $(W/L)_n = 1.5$。 (a) 求使 $V_M = V_{DD}/2$ 的 $W_p$，以及此時反相器佔用的矽面積。 (b) 針對 (a) 的匹配情況，求 $V_{OH}, V_{OL}, V_{IH}, V_{IL}, NM_L, NM_H$。 (c) 針對 (a) 的匹配情況，求反相器在兩種輸出狀態下的輸出電阻。
 
@@ -234,7 +234,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-29" title="Problem 16.29｜寬度比對 CMOS 反相器 V_M 與面積影響" type="exercise" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.29" topic="CMOS 反相器">
+<PracticeCard id="elec-ch16-problem-16-29" title="Problem 16.29｜寬度比對 CMOS 反相器 V_M 與面積影響" type="homework" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.29" topic="CMOS 反相器">
 
 **中文題幹：** 考慮採用 0.25-μm CMOS 製程的反相器，$V_{DD} = 2.5\,\text{V}$、$V_{tn} = -V_{tp} = 0.5\,\text{V}$ 與 $\mu_n C_{ox} = 3.5\mu_p C_{ox} = 115\,\mu\text{A/V}^2$。此外，$Q_N$ 與 $Q_P$ 具有 $L = 0.25\,\mu\text{m}$ 與 $(W/L)_n = 1.5$。探討 $V_M$ 隨 $W_p/W_n$ 比值的變化，分別計算下列三種情況的 $V_M$：(a) $W_p = 3.5W_n$（匹配設計）；(b) $W_p = W_n$（最小尺寸設計）；(c) $W_p = 2W_n$（折衷設計）。並針對 (b) 與 (c) 估計相較於匹配情況 (a) 的 $NM_L$ 與矽面積近似縮減比例。
 
@@ -242,7 +242,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-30" title="Problem 16.30｜CMOS 反相器最大吸入電流" type="exercise" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.30" topic="CMOS 反相器">
+<PracticeCard id="elec-ch16-problem-16-30" title="Problem 16.30｜CMOS 反相器最大吸入電流" type="homework" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.30" topic="CMOS 反相器">
 
 **中文題幹：** 對於 $V_{tn} = 0.3V_{DD}$ 的製程技術，證明反相器在低輸出電位不超過 $0.1V_{DD}$ 的條件下所能吸入的最大電流為 $0.065k'_n(W/L)_n V_{DD}^2$。若 $V_{DD} = 1.2\,\text{V}$、$k'_n = 500\,\mu\text{A/V}^2$，求使此最大電流達 $0.1\,\text{mA}$ 的 $(W/L)_n$。
 
@@ -250,7 +250,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-31" title="Problem 16.31｜CMOS 反相器節點小訊號耦合" type="exercise" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.31" topic="CMOS 反相器">
+<PracticeCard id="elec-ch16-problem-16-31" title="Problem 16.31｜CMOS 反相器節點小訊號耦合" type="homework" source="Sedra/Smith 8e p.1147 (PDF 1177), Problem 16.31" topic="CMOS 反相器">
 
 **中文題幹：** 一個參數為 $k_n = 5k_p = 250\,\mu\text{A/V}^2$ 與 $V_t = 0.4\,\text{V}$ 的 CMOS 反相器，如 Fig. P16.31 連接至戴維寧等效電壓峰值為 $0.1\,\text{V}$、內阻為 $100\,\text{k}\Omega$ 的正弦訊號源。當 $v_I = +1.5\,\text{V}$ 以及 $v_I = -1.5\,\text{V}$ 時，節點 $A$ 出現的訊號電壓各為何？
 
@@ -260,7 +260,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-32" title="Problem 16.32｜刻意失配以設定 V_M" type="exercise" source="Sedra/Smith 8e p.1147–1148 (PDF 1177–1178), Problem 16.32" topic="CMOS 反相器">
+<PracticeCard id="elec-ch16-problem-16-32" title="Problem 16.32｜刻意失配以設定 V_M" type="homework" source="Sedra/Smith 8e p.1147–1148 (PDF 1177–1178), Problem 16.32" topic="CMOS 反相器">
 
 **中文題幹：** 在某些情況下會刻意讓 CMOS 反相器的 $Q_N$ 與 $Q_P$ 失配，以實現特定的切換臨界電壓 $V_M$。證明 Eq. (16.40) 中的參數 $r$ 須滿足：$r = \dfrac{V_M - V_{tn}}{V_{DD} - |V_{tp}| - V_M}$。對於 $V_{tn} = -V_{tp} = 0.35\,\text{V}$、$V_{DD} = 1.0\,\text{V}$ 與 $\mu_n = 5.4\mu_p$ 的 65-nm 製程，求實現 $V_M = 0.6V_{DD}$ 所需的 $W_p/W_n$ 比值。
 
@@ -268,7 +268,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-33" title="Problem 16.33｜CMOS 反相器切換峰值電流" type="exercise" source="Sedra/Smith 8e p.1148 (PDF 1178), Problem 16.33" topic="CMOS 反相器">
+<PracticeCard id="elec-ch16-problem-16-33" title="Problem 16.33｜CMOS 反相器切換峰值電流" type="homework" source="Sedra/Smith 8e p.1148 (PDF 1178), Problem 16.33" topic="CMOS 反相器">
 
 **中文題幹：** 考慮 Fig. 16.22 中 $Q_N$ 與 $Q_P$ 匹配的 CMOS 反相器，輸入 $v_I$ 從 $0$ 緩慢上升至 $V_{DD}$。流經 $Q_N$ 與 $Q_P$ 的電流在何種 $v_I$ 值達到峰值？忽略 $\lambda_n$ 與 $\lambda_p$，給出峰值電流的表示式。針對 $k'_n = 540\,\mu\text{A/V}^2$、$(W/L)_n = 1.5$、$V_{DD} = 1.0\,\text{V}$ 與 $V_{tn} = 0.35\,\text{V}$，求峰值電流值。
 
@@ -276,7 +276,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-34" title="Problem 16.34｜0.13-μm CMOS 反相器重做 Example 16.3" type="exercise" source="Sedra/Smith 8e p.1148 (PDF 1178), Problem 16.34" topic="CMOS 反相器">
+<PracticeCard id="elec-ch16-problem-16-34" title="Problem 16.34｜0.13-μm CMOS 反相器重做 Example 16.3" type="homework" source="Sedra/Smith 8e p.1148 (PDF 1178), Problem 16.34" topic="CMOS 反相器">
 
 **中文題幹：** 以 0.13-μm 製程 CMOS 反相器重做 Example 16.3，參數為 $V_{DD} = 1.3\,\text{V}$、$V_{tn} = |V_{tp}| = 0.4\,\text{V}$、$\mu_n = 4\mu_p$ 與 $\mu_n C_{ox} = 500\,\mu\text{A/V}^2$。此外，$Q_N$ 與 $Q_P$ 具有 $L = 0.13\,\mu\text{m}$ 與 $(W/L)_n = 1.5$。(a) 小題使用 $V_M = V_{DD}/2 = 0.65\,\text{V}$。
 
@@ -284,7 +284,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch16-problem-16-35" title="Problem 16.35｜28-nm CMOS 反相器重做 Exercise 16.5" type="exercise" source="Sedra/Smith 8e p.1148 (PDF 1178), Problem 16.35" topic="CMOS 反相器">
+<PracticeCard id="elec-ch16-problem-16-35" title="Problem 16.35｜28-nm CMOS 反相器重做 Exercise 16.5" type="homework" source="Sedra/Smith 8e p.1148 (PDF 1178), Problem 16.35" topic="CMOS 反相器">
 
 **中文題幹：** 使用下列 28-nm CMOS 製程參數重做 Exercise 16.5：$V_{DD} = 0.9\,\text{V}$、$V_{tn} = -V_{tp} = 0.3\,\text{V}$、$\mu_n/\mu_p = 1.5$ 與 $\mu_n C_{ox} = 750\,\mu\text{A/V}^2$。$Q_N$ 與 $Q_P$ 具有 $L = 28\,\text{nm}$ 與 $(W/L)_n = 2.0$。
 

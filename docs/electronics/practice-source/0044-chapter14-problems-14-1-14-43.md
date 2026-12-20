@@ -4,7 +4,7 @@
 
 > 本頁依 Sedra & Smith《Microelectronic Circuits》第 8 版第十四章（Filters）原文整理，提供繁體中文與英文雙語題幹，並內嵌教材裁切之電路圖（`Figure P14.x`）。
 
-<PracticeCard id="elec-ch14-problem-14-1" title="Problem 14.1｜一階低通濾波器頻率響應表" type="exercise" source="Sedra/Smith 8e p.1058 (PDF 1088), Problem 14.1" topic="基本概念">
+<PracticeCard id="elec-ch14-problem-14-1" title="Problem 14.1｜一階低通濾波器頻率響應表" type="homework" source="Sedra/Smith 8e p.1058 (PDF 1088), Problem 14.1" topic="基本概念">
 
 **中文題幹：** 一階低通濾波器的轉移函數可表示為 $T(s) = \omega_0/(s + \omega_0)$，其中 $\omega_0$ 為 3-dB 頻率。以表格形式列出在 $\omega = 0, 0.5\omega_0, \omega_0, 2\omega_0, 5\omega_0, 10\omega_0, 100\omega_0$ 時的 $|T|, \phi, G, A$ 值。
 
@@ -12,7 +12,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-2" title="Problem 14.2｜一階低通濾波器正弦穩態響應" type="exercise" source="Sedra/Smith 8e p.1058–1059 (PDF 1088–1089), Problem 14.2" topic="基本概念">
+<PracticeCard id="elec-ch14-problem-14-2" title="Problem 14.2｜一階低通濾波器正弦穩態響應" type="homework" source="Sedra/Smith 8e p.1058–1059 (PDF 1088–1089), Problem 14.2" topic="基本概念">
 
 **中文題幹：** 將峰值振幅 $1\,\text{V}$ 的正弦波輸入轉移函數為 $T(s) = \dfrac{2\pi \times 10^4}{s + 2\pi \times 10^4}$ 的濾波器。求輸入頻率為 (a) $1\,\text{kHz}$、(b) $10\,\text{kHz}$、(c) $100\,\text{kHz}$ 與 (d) $1\,\text{MHz}$ 時，輸出正弦波的峰值振幅與相對相位。
 
@@ -20,7 +20,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-3" title="Problem 14.3｜二階濾波器振幅與相位推導" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.3" topic="基本概念">
+<PracticeCard id="elec-ch14-problem-14-3" title="Problem 14.3｜二階濾波器振幅與相位推導" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.3" topic="基本概念">
 
 **中文題幹：** 某濾波器的轉移函數為 $T(s) = 1/[(s+1)(s^2+s+1)]$。證明 $|T| = 1/\sqrt{1+\omega^6}$ 並求其相位響應 $\phi(\omega)$ 表示式。計算 $\omega = 0.1, 0.2, 0.5, 1, 2, 5, 10\,\text{rad/s}$ 時的 $|T|$。
 
@@ -28,7 +28,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-4" title="Problem 14.4｜低通濾波器規格轉換" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.4" topic="基本概念">
+<PracticeCard id="elec-ch14-problem-14-4" title="Problem 14.4｜低通濾波器規格轉換" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.4" topic="基本概念">
 
 **中文題幹：** 對 Fig. 14.3 中藍色曲線所示振幅響應的濾波器，設 $A_{\max} = 0.5\,\text{dB}$、$A_{\min} = 80\,\text{dB}$，求 $\omega = 0, \omega_p, \omega_s$ 時的 $|T|$。
 
@@ -36,7 +36,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-5" title="Problem 14.5｜低通濾波器 dB 規格與選擇性因數" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.5" topic="基本概念">
+<PracticeCard id="elec-ch14-problem-14-5" title="Problem 14.5｜低通濾波器 dB 規格與選擇性因數" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.5" topic="基本概念">
 
 **中文題幹：** 某低通濾波器通帶為 $0$ 至 $5\,\text{kHz}$，要求通帶內最大與最小傳輸比不超過 $1.07$（變異至多 $7\%$）；阻帶為 $6\,\text{kHz}$ 至 $\infty$，要求傳輸不超過通帶最大值的 $0.1\%$。求 $A_{\max}$、$A_{\min}$ 與選擇性因數。
 
@@ -44,7 +44,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-6" title="Problem 14.6｜一階低通滿足規格計算" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.6" topic="基本概念">
+<PracticeCard id="elec-ch14-problem-14-6" title="Problem 14.6｜一階低通滿足規格計算" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.6" topic="基本概念">
 
 **中文題幹：** 某低通濾波器規格為 $f_p = 4\,\text{kHz}$ 與選擇性因數 $10$，恰好由一階轉移函數 $T(s) = \dfrac{2\pi \times 10^4}{s + 2\pi \times 10^4}$ 滿足。求 $A_{\max}$ 與 $A_{\min}$。
 
@@ -52,7 +52,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-7" title="Problem 14.7｜單時間常數 RC 濾波器規格" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.7" topic="基本概念">
+<PracticeCard id="elec-ch14-problem-14-7" title="Problem 14.7｜單時間常數 RC 濾波器規格" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.7" topic="基本概念">
 
 **中文題幹：** 某低通濾波器規格為 $A_{\max} = 1\,\text{dB}$ 與 $A_{\min} = 10\,\text{dB}$，恰好由時間常數 $1\,\text{s}$、直流傳輸為 1 的單時間常數 RC 電路滿足。求 $\omega_p, \omega_s$ 與選擇性因數。
 
@@ -60,7 +60,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-8" title="Problem 14.8｜高通濾波器傳輸規格繪製" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.8" topic="基本概念">
+<PracticeCard id="elec-ch14-problem-14-8" title="Problem 14.8｜高通濾波器傳輸規格繪製" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.8" topic="基本概念">
 
 **中文題幹：** 繪製高通濾波器的傳輸規格圖：通帶 $f > 5\,\text{kHz}$、阻帶 $f < 4\,\text{kHz}$、$A_{\max} = 0.5\,\text{dB}$、$A_{\min} = 70\,\text{dB}$。
 
@@ -68,7 +68,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-9" title="Problem 14.9｜帶阻濾波器傳輸規格繪製" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.9" topic="基本概念">
+<PracticeCard id="elec-ch14-problem-14-9" title="Problem 14.9｜帶阻濾波器傳輸規格繪製" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.9" topic="基本概念">
 
 **中文題幹：** 繪製帶阻濾波器的傳輸規格圖：通帶為 $0 < f < 12\,\text{kHz}$ 與 $20\,\text{kHz} < f < \infty$（$A_{\max} = 0.4\,\text{dB}$）；阻帶為 $15\,\text{kHz}$ 至 $18\,\text{kHz}$，最小衰減 $60\,\text{dB}$。
 
@@ -76,7 +76,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-10" title="Problem 14.10｜由極零點建立轉移函數" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.10" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-10" title="Problem 14.10｜由極零點建立轉移函數" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.10" topic="濾波器轉移函數">
 
 **中文題幹：** 某濾波器傳輸零點在 $\omega = 2\,\text{rad/s}$ 與 $\omega = \infty$，極點在 $s = -1$ 與 $s = -0.5 \pm j1.0$，直流增益為 1。求濾波器階數、類型與轉移函數 $T(s)$。
 
@@ -84,7 +84,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-11" title="Problem 14.11｜五階濾波器極零點配置" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.11" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-11" title="Problem 14.11｜五階濾波器極零點配置" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.11" topic="濾波器轉移函數">
 
 **中文題幹：** 考慮一個所有極點皆位於距原點徑向距離 $10\,\text{rad/s}$ 的五階濾波器，一對共軛複數極點距負實軸夾角 $18^\circ$，另一對夾角 $54^\circ$。分別針對以下兩種情況求極點的 $\omega_0, Q$、轉移函數與濾波器類型：(a) 傳輸零點全在 $s = \infty$ 且直流增益為 1；(b) 傳輸零點全在 $s = 0$ 且高頻增益為 1。
 
@@ -92,7 +92,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-12" title="Problem 14.12｜四階帶通濾波器轉移函數" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.12" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-12" title="Problem 14.12｜四階帶通濾波器轉移函數" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.12" topic="濾波器轉移函數">
 
 **中文題幹：** 求具有以下極零點的帶通濾波器階數與轉移函數：極點為兩對共軛複數（$\omega_0 = 10^3\,\text{rad/s}, Q = 1$ 與 $\omega_0 = 1.2\times 10^3\,\text{rad/s}, Q = 12$）；零點為 $\omega = 0$ 兩個、$\omega = \infty$ 兩個；且在 $\omega = 10^3\,\text{rad/s}$ 處傳輸大小為 1。
 
@@ -100,7 +100,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-13" title="Problem 14.13｜具有限零點的二階低通濾波器" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.13" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-13" title="Problem 14.13｜具有限零點的二階低通濾波器" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.13" topic="濾波器轉移函數">
 
 **中文題幹：** 某二階低通濾波器極點在 $-0.25 \pm j$，傳輸零點在 $\omega = 2.5\,\text{rad/s}$，直流增益為 1。寫出 $T(s)$ 並求 $\omega \to \infty$ 時的增益。
 
@@ -108,7 +108,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-14" title="Problem 14.14｜四階帶通等波紋阻帶響應草圖" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.14" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-14" title="Problem 14.14｜四階帶通等波紋阻帶響應草圖" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.14" topic="濾波器轉移函數">
 
 **中文題幹：** 求傳輸零點分別位於 $\omega = 0$、$10^3\,\text{rad/s}$、$3\times 10^3\,\text{rad/s}$、$\infty$ 的帶通濾波器階數 $N$ 與 $T(s)$ 形式。若此濾波器在中心頻率 $2\times 10^3\,\text{rad/s}$ 達峰值並向兩側單調遞減、且在阻帶呈等波紋響應，繪出 $|T|$ 形狀。
 
@@ -116,7 +116,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-15" title="Problem 14.15｜三階 RLC 階梯網路分析" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.15" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-15" title="Problem 14.15｜三階 RLC 階梯網路分析" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.15" topic="濾波器轉移函數">
 
 **中文題幹：** 分析 Fig. P14.15 的 RLC 網路，求轉移函數 $V_o(s)/V_i(s)$ 及其極點與零點。（提示：由輸出端往輸入端逆推分析。）
 
@@ -126,7 +126,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-16" title="Problem 14.16｜一階 Op Amp-RC 低通濾波器設計" type="exercise" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.16" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-16" title="Problem 14.16｜一階 Op Amp-RC 低通濾波器設計" type="homework" source="Sedra/Smith 8e p.1059 (PDF 1089), Problem 14.16" topic="濾波器轉移函數">
 
 **中文題幹：** 設計 Fig. 14.8 電路以實現 3-dB 頻率 $10\,\text{kHz}$、直流增益大小 $10$、輸入電阻 $10\,\text{k}\Omega$ 的一階 op amp-RC 低通濾波器。
 
@@ -134,7 +134,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-17" title="Problem 14.17｜一階 Op Amp-RC 高通濾波器設計" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.17" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-17" title="Problem 14.17｜一階 Op Amp-RC 高通濾波器設計" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.17" topic="濾波器轉移函數">
 
 **中文題幹：** 使用 Fig. E14.7 電路設計 3-dB 頻率 $100\,\text{Hz}$、高頻輸入電阻 $100\,\text{k}\Omega$、高頻增益大小為 1 的一階高通濾波器。
 
@@ -142,7 +142,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-18" title="Problem 14.18｜二階最大平坦低通濾波器" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.18" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-18" title="Problem 14.18｜二階最大平坦低通濾波器" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.18" topic="濾波器轉移函數">
 
 **中文題幹：** 寫出 $\omega_0 = 10^4\,\text{rad/s}$、直流增益為 $10$ 的二階最大平坦低通濾波器轉移函數。
 
@@ -150,7 +150,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-19" title="Problem 14.19｜二階高通濾波器轉移函數" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.19" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-19" title="Problem 14.19｜二階高通濾波器轉移函數" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.19" topic="濾波器轉移函數">
 
 **中文題幹：** 寫出兩個傳輸零點位於 $\omega = 0$、$f_0 = 10\,\text{kHz}$、$Q = 2.5$、高頻增益為 1 的二階高通濾波器轉移函數。
 
@@ -158,7 +158,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-20" title="Problem 14.20｜二階帶通濾波器轉移函數" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.20" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-20" title="Problem 14.20｜二階帶通濾波器轉移函數" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.20" topic="濾波器轉移函數">
 
 **中文題幹：** 寫出中心頻率 $10^5\,\text{Hz}$、3-dB 頻寬 $2000\,\text{Hz}$、中心頻率增益 $5$ 的帶通濾波器轉移函數。
 
@@ -166,7 +166,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-21" title="Problem 14.21｜低通陷波濾波器轉移函數" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.21" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-21" title="Problem 14.21｜低通陷波濾波器轉移函數" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.21" topic="濾波器轉移函數">
 
 **中文題幹：** 寫出 $\omega_0 = 10^4\,\text{rad/s}$、$\omega_n = 1.25 \times 10^4\,\text{rad/s}$、$Q = 2$、直流增益為 1 的低通陷波（low-pass notch）濾波器轉移函數，並求高頻漸近傳輸值。
 
@@ -174,7 +174,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-22" title="Problem 14.22｜寬頻帶通串接濾波器設計" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.22" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-22" title="Problem 14.22｜寬頻帶通串接濾波器設計" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.22" topic="濾波器轉移函數">
 
 **中文題幹：** 將 Fig. 14.8 的一階 op amp-RC 低通電路與 Fig. E14.7 的一階高通電路串接設計寬頻帶通濾波器。中頻增益為 $12\,\text{dB}$，3-dB 頻寬為 $100\,\text{Hz}$ 至 $100\,\text{kHz}$。在所有電阻不超過 $100\,\text{k}\Omega$ 且輸入電阻盡可能高的限制下，選擇適當元件值。
 
@@ -182,7 +182,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-23" title="Problem 14.23｜一階頻譜整形濾波器設計" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.23" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-23" title="Problem 14.23｜一階頻譜整形濾波器設計" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.23" topic="濾波器轉移函數">
 
 **中文題幹：** (a) 推導 Fig. P14.23 的 op amp-RC 電路轉移函數，並寫出傳輸零點頻率 $\omega_z$、極點頻率 $\omega_p$、直流增益與高頻增益表示式。 (b) 設計此電路實現 $\omega_z/2\pi = 100\,\text{Hz}$、$\omega_p/2\pi = 10\,\text{kHz}$、直流增益大小為 1、低頻輸入電阻 $10\,\text{k}\Omega$ 的一階頻譜整形函數。所得高頻增益為何？繪出轉移函數振幅對頻率的關係圖。
 
@@ -192,7 +192,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-24" title="Problem 14.24｜一階全通移相濾波器分析與設計" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.24" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-24" title="Problem 14.24｜一階全通移相濾波器分析與設計" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.24" topic="濾波器轉移函數">
 
 **中文題幹：** 推導 Fig. P14.24 中 op amp-RC 電路的 $T(s)$。證明 $|T(j\omega)| = 1$ 並求 $\phi(\omega)$。若欲藉調整 $R$ 將此電路作為可變移相器，在輸入頻率 $5 \times 10^3\,\text{rad/s}$、$C = 10\,\text{nF}$ 下，求實現 $-30^\circ, -60^\circ, -90^\circ, -120^\circ, -150^\circ$ 相移所需的 $R$ 值。
 
@@ -202,7 +202,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-25" title="Problem 14.25｜二階低通峰值頻率與振幅" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.25" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-25" title="Problem 14.25｜二階低通峰值頻率與振幅" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.25" topic="濾波器轉移函數">
 
 **中文題幹：** 求 $\omega_0 = 10\,\text{rad/s}$、$Q = 2$、直流增益為 1 的二階低通濾波器轉移函數。$|T|$ 在哪個頻率達到峰值？峰值傳輸大小為何？（提示：利用 Fig. 14.10。）
 
@@ -210,7 +210,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-26" title="Problem 14.26｜最大平坦與等波紋二階低通比較" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.26" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-26" title="Problem 14.26｜最大平坦與等波紋二階低通比較" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.26" topic="濾波器轉移函數">
 
 **中文題幹：** 利用 Fig. 14.10 資訊求恰好滿足 $\omega_p = 1\,\text{rad/s}$ 與 $A_{\max} = 3\,\text{dB}$ 規格的二階低通濾波器轉移函數，求 $\omega_0$ 與 $Q$。若 $\omega_s = 2\,\text{rad/s}$，求所得的 $A_{\min}$。分別探討：(a) 最大平坦通帶（$Q = 1/\sqrt{2}$）；(b) 等波紋通帶。
 
@@ -218,7 +218,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-27" title="Problem 14.27｜二階最大平坦高通濾波器" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.27" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-27" title="Problem 14.27｜二階最大平坦高通濾波器" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.27" topic="濾波器轉移函數">
 
 **中文題幹：** 求具有最大平坦通帶響應、3-dB 頻率在 $\omega = 1\,\text{rad/s}$、高頻增益為 1 的二階高通濾波器轉移函數，並給出極點與零點位置。
 
@@ -226,7 +226,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-28" title="Problem 14.28｜指定極點的二階高通濾波器" type="exercise" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.28" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-28" title="Problem 14.28｜指定極點的二階高通濾波器" type="homework" source="Sedra/Smith 8e p.1060 (PDF 1090), Problem 14.28" topic="濾波器轉移函數">
 
 **中文題幹：** 求極點位於 $-0.5 \pm j\sqrt{3}/2$、高頻增益為 1 的二階高通濾波器轉移函數。極點的 $\omega_0$ 與 $Q$ 各為何？
 
@@ -234,7 +234,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-29" title="Problem 14.29｜帶通濾波器幾何對稱性證明與設計" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.29" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-29" title="Problem 14.29｜帶通濾波器幾何對稱性證明與設計" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.29" topic="濾波器轉移函數">
 
 **中文題幹：** (a) 證明二階帶通函數的 $|T|$ 對中心頻率 $\omega_0$ 具幾何對稱性，即任何滿足 $|T(j\omega_1)| = |T(j\omega_2)|$ 的頻率對均滿足 $\omega_1\omega_2 = \omega_0^2$。 (b) 求滿足 $\omega_{p1} = 8100\,\text{rad/s}$、$\omega_{p2} = 10{,}000\,\text{rad/s}$、$A_{\max} = 3\,\text{dB}$ 的二階帶通濾波器轉移函數。若 $\omega_{s1} = 3000\,\text{rad/s}$，求 $A_{\min}$ 與 $\omega_{s2}$。
 
@@ -242,7 +242,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-30" title="Problem 14.30｜60-Hz 陷波濾波器 Q 值條件與設計" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.30" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-30" title="Problem 14.30｜60-Hz 陷波濾波器 Q 值條件與設計" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.30" topic="濾波器轉移函數">
 
 **中文題幹：** (a) 針對 $\omega_n = \omega_0$ 的二階陷波函數，證明欲在頻寬 $W$ 內獲得大於 $A\,\text{dB}$ 的衰減，品質因數須滿足 $Q \le \dfrac{\omega_0}{BW\sqrt{10^{A/10}-1}}$。（提示：先證明 $|T|$ 相同的兩頻率滿足 $\omega_1\omega_2 = \omega_0^2$。） (b) 利用 (a) 設計消除 $60\text{-Hz}$ 干擾的陷波濾波器，要求在以 $60\,\text{Hz}$ 為中心的 $6\text{-Hz}$ 頻帶內提供 $> 20\,\text{dB}$ 衰減，且直流傳輸為 1。
 
@@ -250,7 +250,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-31" title="Problem 14.31｜高通陷波濾波器轉移函數" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.31" topic="濾波器轉移函數">
+<PracticeCard id="elec-ch14-problem-14-31" title="Problem 14.31｜高通陷波濾波器轉移函數" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.31" topic="濾波器轉移函數">
 
 **中文題幹：** 求 $\omega_n = 1\,\text{rad/s}$、$\omega_0 = 1.3\,\text{rad/s}$、$Q = 3$、高頻漸近增益為 1 的二階高通陷波濾波器轉移函數。繪出 $|T(j\omega)|$ 並求直流增益。
 
@@ -258,7 +258,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-32" title="Problem 14.32｜七階巴特沃斯濾波器阻帶衰減" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.32" topic="巴特沃斯與柴比雪夫濾波器">
+<PracticeCard id="elec-ch14-problem-14-32" title="Problem 14.32｜七階巴特沃斯濾波器阻帶衰減" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.32" topic="巴特沃斯與柴比雪夫濾波器">
 
 **中文題幹：** 計算七階巴特沃斯（Butterworth）濾波器在 3-dB 頻率兩倍處的衰減值。
 
@@ -266,7 +266,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-33" title="Problem 14.33｜六階巴特沃斯濾波器極點" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.33" topic="巴特沃斯與柴比雪夫濾波器">
+<PracticeCard id="elec-ch14-problem-14-33" title="Problem 14.33｜六階巴特沃斯濾波器極點" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.33" topic="巴特沃斯與柴比雪夫濾波器">
 
 **中文題幹：** 求 0.5-dB 頻寬為 $10^3\,\text{rad/s}$、階數 $N = 6$ 的巴特沃斯濾波器極點。
 
@@ -274,7 +274,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-34" title="Problem 14.34｜巴特沃斯濾波器階數決定" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.34" topic="巴特沃斯與柴比雪夫濾波器">
+<PracticeCard id="elec-ch14-problem-14-34" title="Problem 14.34｜巴特沃斯濾波器階數決定" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.34" topic="巴特沃斯與柴比雪夫濾波器">
 
 **中文題幹：** 求滿足 $A_{\max} = 0.5\,\text{dB}$、$A_{\min} = 20\,\text{dB}$、選擇性比值 $\omega_s/\omega_p = 1.7$ 的巴特沃斯濾波器階數 $N$。實際達到的最小阻帶衰減為何？若欲使 $A_{\min}$ 恰好為 $20\,\text{dB}$，$A_{\max}$ 可降至多少？
 
@@ -282,7 +282,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-35" title="Problem 14.35｜巴特沃斯階數近似公式證明" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.35" topic="巴特沃斯與柴比雪夫濾波器">
+<PracticeCard id="elec-ch14-problem-14-35" title="Problem 14.35｜巴特沃斯階數近似公式證明" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.35" topic="巴特沃斯與柴比雪夫濾波器">
 
 **中文題幹：** 證明巴特沃斯濾波器階數 $N$ 可由近似式 $N \ge \dfrac{A_{\min} - 20\log\epsilon}{20\log(\omega_s/\omega_p)}$ 估計。（提示：使用 Eq. (14.23) 並忽略常数項 1。）
 
@@ -290,7 +290,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-36" title="Problem 14.36｜巴特沃斯低通濾波器設計" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.36" topic="巴特沃斯與柴比雪夫濾波器">
+<PracticeCard id="elec-ch14-problem-14-36" title="Problem 14.36｜巴特沃斯低通濾波器設計" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.36" topic="巴特沃斯與柴比雪夫濾波器">
 
 **中文題幹：** 設計滿足以下規格的巴特沃斯低通濾波器：$f_p = 10\,\text{kHz}$、$A_{\max} = 3\,\text{dB}$、$f_s = 20\,\text{kHz}$、$A_{\min} = 40\,\text{dB}$、直流增益 1。求 $N$、極點與 $T(s)$，以及 $30\,\text{kHz}$ 處的衰減量。
 
@@ -298,7 +298,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-37" title="Problem 14.37｜六階與七階柴比雪夫振幅草圖" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.37" topic="巴特沃斯與柴比雪夫濾波器">
+<PracticeCard id="elec-ch14-problem-14-37" title="Problem 14.37｜六階與七階柴比雪夫振幅草圖" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.37" topic="巴特沃斯與柴比雪夫濾波器">
 
 **中文題幹：** 繪出 (a) 六階與 (b) 七階低通柴比雪夫（Chebyshev）濾波器的轉移函數振幅響應。
 
@@ -306,7 +306,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-38" title="Problem 14.38｜五階巴特沃斯與柴比雪夫比較" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.38" topic="巴特沃斯與柴比雪夫濾波器">
+<PracticeCard id="elec-ch14-problem-14-38" title="Problem 14.38｜五階巴特沃斯與柴比雪夫比較" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.38" topic="巴特沃斯與柴比雪夫濾波器">
 
 **中文題幹：** 在同一座標圖上繪出具有相同 $\omega_p$ 與 $A_{\max}$ 的五階巴特沃斯與柴比雪夫低通濾波器振幅響應。在阻帶邊緣 $\omega_s$ 處，何者提供較大的衰減？
 
@@ -314,7 +314,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-39" title="Problem 14.39｜五階柴比雪夫濾波器阻帶衰減" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.39" topic="巴特沃斯與柴比雪夫濾波器">
+<PracticeCard id="elec-ch14-problem-14-39" title="Problem 14.39｜五階柴比雪夫濾波器阻帶衰減" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.39" topic="巴特沃斯與柴比雪夫濾波器">
 
 **中文題幹：** 對直流傳輸為 1、通帶波紋 $1\,\text{dB}$ 的五階柴比雪夫濾波器，求在 $f = 2f_p$ 處的衰減量。
 
@@ -322,7 +322,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-40" title="Problem 14.40｜五階柴比雪夫通帶峰谷頻率" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.40" topic="巴特沃斯與柴比雪夫濾波器">
+<PracticeCard id="elec-ch14-problem-14-40" title="Problem 14.40｜五階柴比雪夫通帶峰谷頻率" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.40" topic="巴特沃斯與柴比雪夫濾波器">
 
 **中文題幹：** 利用 Eq. (14.28) 求五階柴比雪夫濾波器在通帶中 $|T|$ 達到峰值（$\cos^{-1}[\,]$ 項為零）與谷值（$\cos^{-1}[\,]$ 項為 1）的頻率。
 
@@ -330,7 +330,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-41" title="Problem 14.41｜六階柴比雪夫與巴特沃斯阻帶比較" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.41" topic="巴特沃斯與柴比雪夫濾波器">
+<PracticeCard id="elec-ch14-problem-14-41" title="Problem 14.41｜六階柴比雪夫與巴特沃斯阻帶比較" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.41" topic="巴特沃斯與柴比雪夫濾波器">
 
 **中文題幹：** 比較六階柴比雪夫濾波器與同階巴特沃斯濾波器在 $\omega_s = 2\omega_p$ 處的衰減量（兩者均為 $A_{\max} = 1\,\text{dB}$），並在同一座標軸繪出兩者的 $|T|$。
 
@@ -338,7 +338,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-42" title="Problem 14.42｜柴比雪夫低通濾波器完整設計" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.42" topic="巴特沃斯與柴比雪夫濾波器">
+<PracticeCard id="elec-ch14-problem-14-42" title="Problem 14.42｜柴比雪夫低通濾波器完整設計" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.42" topic="巴特沃斯與柴比雪夫濾波器">
 
 **中文題幹：** 設計滿足 $f_p = 3.4\,\text{kHz}$、$A_{\max} = 1\,\text{dB}$、$f_s = 4\,\text{kHz}$、$A_{\min} = 35\,\text{dB}$、直流傳輸為 1 的低通濾波器。 (a) 求所需柴比雪夫濾波器階數及超過 $35\,\text{dB}$ 的額外阻帶衰減量。 (b) 求極點與轉移函數。
 
@@ -346,7 +346,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-43" title="Problem 14.43｜LCR 諧振器轉移函數與極點推導" type="exercise" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.43" topic="二階被動 LCR 濾波器">
+<PracticeCard id="elec-ch14-problem-14-43" title="Problem 14.43｜LCR 諧振器轉移函數與極點推導" type="homework" source="Sedra/Smith 8e p.1061 (PDF 1091), Problem 14.43" topic="二階被動 LCR 濾波器">
 
 **中文題幹：** 分析 Fig. 14.18(c) 電路以求轉移函數 $T(s) = V_o(s)/V_i(s)$，並證明其極點由 Eqs. (14.39) 與 (14.40) 的 $\omega_0$ 與 $Q$ 描述。
 

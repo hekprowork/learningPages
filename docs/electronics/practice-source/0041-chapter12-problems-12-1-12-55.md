@@ -4,7 +4,7 @@
 
 > 本頁依 Sedra & Smith《Microelectronic Circuits》第 8 版第十二章（Output Stages and Power Amplifiers）原文整理，提供繁體中文與英文雙語題幹，並內嵌教材裁切之電路圖（`Figure P12.x`）。
 
-<PracticeCard id="elec-ch12-problem-12-1" title="Problem 12.1｜A 類射極隨耦器輸出擺幅與面積比" type="exercise" source="Sedra/Smith 8e p.928 (PDF 958), Problem 12.1" topic="A 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-1" title="Problem 12.1｜A 類射極隨耦器輸出擺幅與面積比" type="homework" source="Sedra/Smith 8e p.928 (PDF 958), Problem 12.1" topic="A 類輸出級">
 
 **中文題幹：** 依 Fig. 12.3 電路偏壓的 A 類射極隨耦器使用 $V_{CC} = 10\,\text{V}$、$R = R_L = 1\,\text{k}\Omega$，所有電晶體（含 $Q_3$）皆相同。假設 $V_{BE} = 0.7\,\text{V}$、$V_{CE\text{sat}} = 0.3\,\text{V}$ 且 $\beta$ 很大。線性操作下輸出電壓的上下限及對應輸入為何？若 $Q_3$ 射基接面面積改為 $Q_2$ 的兩倍或一半，上述數值如何改變？
 
@@ -12,7 +12,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-2" title="Problem 12.2｜A 類 NMOS 源極隨耦器擺幅" type="exercise" source="Sedra/Smith 8e p.928 (PDF 958), Problem 12.2" topic="A 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-2" title="Problem 12.2｜A 類 NMOS 源極隨耦器擺幅" type="homework" source="Sedra/Smith 8e p.928 (PDF 958), Problem 12.2" topic="A 類輸出級">
 
 **中文題幹：** 依 Fig. 12.3 架構以 NMOS 電晶體組成源極隨耦器。三顆電晶體完全相同，$V_t = 0.5\,\text{V}$、$\mu_n C_{ox} W/L = 20\,\text{mA/V}^2$；$V_{CC} = 2.5\,\text{V}$、$R = R_L = 1\,\text{k}\Omega$。求線性操作下的輸出電壓上下限與對應輸入電壓。
 
@@ -20,7 +20,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-3" title="Problem 12.3｜最小功耗 A 類射極隨耦器設計" type="exercise" source="Sedra/Smith 8e p.928 (PDF 958), Problem 12.3" topic="A 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-3" title="Problem 12.3｜最小功耗 A 類射極隨耦器設計" type="homework" source="Sedra/Smith 8e p.928 (PDF 958), Problem 12.3" topic="A 類輸出級">
 
 **中文題幹：** 使用 Fig. 12.3 的隨耦器組態與 $\pm 5\text{-V}$ 電源，設計可在 $200\text{-}\Omega$ 負載產生 $\pm 3\text{-V}$ 輸出且總電源電流最小的電路。提供四顆相同高 $\beta$ 的 BJT 與任選一顆電阻；請選用標準 $5\%$ 誤差電阻值並求負電源抽出的最大功率。
 
@@ -28,7 +28,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-4" title="Problem 12.4｜A 類隨耦器電流變動與增量增益" type="exercise" source="Sedra/Smith 8e p.928 (PDF 958), Problem 12.4" topic="A 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-4" title="Problem 12.4｜A 類隨耦器電流變動與增量增益" type="homework" source="Sedra/Smith 8e p.928 (PDF 958), Problem 12.4" topic="A 類輸出級">
 
 **中文題幹：** 使用 Fig. 12.3 電路與 $V_{CC} = 10\,\text{V}$ 設計輸出範圍 $\pm 5\,\text{V}$ 的射極隨耦器，要求在負載電阻低至 $100\,\Omega$ 時射極隨耦電晶體的電流變化倍率不超過 10 倍。求所需的 $R$ 值；並在 $100\text{-}\Omega$ 負載下求 $v_O = +5, 0, -5\,\text{V}$ 時的增量電壓增益與該範圍內增益的百分比變化。
 
@@ -36,7 +36,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-5" title="Problem 12.5｜16-Ω 負載 A 類輸出級偏壓與效率" type="exercise" source="Sedra/Smith 8e p.928 (PDF 958), Problem 12.5" topic="A 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-5" title="Problem 12.5｜16-Ω 負載 A 類輸出級偏壓與效率" type="homework" source="Sedra/Smith 8e p.928 (PDF 958), Problem 12.5" topic="A 類輸出級">
 
 **中文題幹：** Fig. 12.3 的 A 類射極隨耦器使用 $\pm 10\text{-V}$ 電源驅動 $16\text{-}\Omega$ 負載，輸出為峰值 $5\,\text{V}$ 的正弦波。若要求增量增益維持在 1 的 $2\%$ 以內，偏壓電流 $I$ 應為多少？所得功率轉換效率為何？
 
@@ -44,7 +44,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-6" title="Problem 12.6｜方波輸入下 A 類隨耦器功耗分析" type="exercise" source="Sedra/Smith 8e p.928–929 (PDF 958–959), Problem 12.6" topic="A 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-6" title="Problem 12.6｜方波輸入下 A 類隨耦器功耗分析" type="homework" source="Sedra/Smith 8e p.928–929 (PDF 958–959), Problem 12.6" topic="A 類輸出級">
 
 **中文題幹：** 考慮 $R_L = V_{CC}/I$ 的 Fig. 12.3 隨耦器，受方波驅動使輸出在 $+V_{CC}$ 與 $-V_{CC}$ 間切換（忽略 $V_{CE\text{sat}}$）。繪出類似 Fig. 12.5 的 $v_O, i_{C1}, p_{D1}$ 波形，並對峰值 $\pm V_{CC}/2$ 的方波重複繪製。求兩種情況下 $Q_1$ 的平均功耗，並分別與同峰值正弦波的結果比較。
 
@@ -52,7 +52,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-7" title="Problem 12.7｜電流源電晶體 Q2 平均功率損耗" type="exercise" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.7" topic="A 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-7" title="Problem 12.7｜電流源電晶體 Q2 平均功率損耗" type="homework" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.7" topic="A 類輸出級">
 
 **中文題幹：** 考慮 Problem 12.6 的情境，分別針對 $\pm V_{CC}$ 與 $\pm \frac{1}{2}V_{CC}$ 方波輸出以及相同峰對峰值的正弦波輸出，求電流源電晶體 $Q_2$ 的平均功率損耗。
 
@@ -60,7 +60,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-8" title="Problem 12.8｜不同電源電壓下之 A 類效率" type="exercise" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.8" topic="A 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-8" title="Problem 12.8｜不同電源電壓下之 A 類效率" type="homework" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.8" topic="A 類輸出級">
 
 **中文題幹：** 重新考慮 Exercise 12.3 中電源電壓 $V_{CC}$ 變化的情形：$V_{CC} = 16\,\text{V}, 12\,\text{V}, 10\,\text{V}, 8\,\text{V}$（假設 $V_{CE\text{sat}} \approx 0$）。求每種情況的功率轉換效率。
 
@@ -68,7 +68,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-9" title="Problem 12.9｜A 類最小電源與半幅效率" type="exercise" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.9" topic="A 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-9" title="Problem 12.9｜A 類最小電源與半幅效率" type="homework" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.9" topic="A 類輸出級">
 
 **中文題幹：** Fig. 12.3 的射極隨耦器設計用於跨負載 $R_L$ 提供 $\pm V$ 的最大輸出擺幅。忽略飽和電壓，求所需的最小 $V_{CC}$ 與 $I$。若輸出為峰值振幅 $V/2$ 的正弦波，所得的功率轉換效率為何？
 
@@ -76,7 +76,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-10" title="Problem 12.10｜B 類輸出級交越失真峰值損耗" type="exercise" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.10" topic="B 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-10" title="Problem 12.10｜B 類輸出級交越失真峰值損耗" type="homework" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.10" topic="B 類輸出級">
 
 **中文題幹：** 考慮互補型 BJT B 類輸出級電路。在何種輸入訊號振幅下，交越失真會造成 $20\%$ 的峰值振幅損失？
 
@@ -84,7 +84,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-11" title="Problem 12.11｜具負回授的 B 類輸出級轉移特性" type="exercise" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.11" topic="B 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-11" title="Problem 12.11｜具負回授的 B 類輸出級轉移特性" type="homework" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.11" topic="B 類輸出級">
 
 **中文題幹：** 考慮 Fig. P12.11 中含 B 類輸出級的回授組態，設放大器增益 $A_0 = 20\,\text{V/V}$、$|V_{BE}| = 0.7\,\text{V}$。推導 $v_O$ 對 $v_I$ 的表示式，繪製轉移特性曲線 $v_O\text{–}v_I$，並與無回授情況比較。
 
@@ -94,7 +94,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-12" title="Problem 12.12｜MOSFET B 類輸出級交越分析" type="exercise" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.12" topic="B 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-12" title="Problem 12.12｜MOSFET B 類輸出級交越分析" type="homework" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.12" topic="B 類輸出級">
 
 **中文題幹：** 考慮 Fig. P12.12 使用 MOSFET 的 B 類輸出級，設 $|V_t| = 0.5\,\text{V}$、$\mu C_{ox} W/L = 2\,\text{mA/V}^2$。當輸入為 $10\,\text{kHz}$、峰值 $5\,\text{V}$ 的正弦波且負載電阻很大時，預期輸出峰值為何？交越區間佔正弦波週期的比例為何？在何種負載電阻值下輸出峰值會降至輸入的一半？
 
@@ -104,7 +104,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-13" title="Problem 12.13｜B 類輸出級輸出功率與效率" type="exercise" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.13" topic="B 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-13" title="Problem 12.13｜B 類輸出級輸出功率與效率" type="homework" source="Sedra/Smith 8e p.929 (PDF 959), Problem 12.13" topic="B 類輸出級">
 
 **中文題幹：** 考慮互補型 BJT B 類輸出級，忽略有限 $V_{BE}$ 與 $V_{CE\text{sat}}$。對 $\pm 5\text{-V}$ 電源與 $8\text{-}\Omega$ 負載，求最大可用正弦波輸出功率、對應電源功率與功率轉換效率。若輸出振幅減半，求新的輸出功率、電源功率與效率。
 
@@ -112,7 +112,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-14" title="Problem 12.14｜B 類最大功耗與最小安全負載設計" type="exercise" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.14" topic="B 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-14" title="Problem 12.14｜B 類最大功耗與最小安全負載設計" type="homework" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.14" topic="B 類輸出級">
 
 **中文題幹：** 某 B 類輸出級使用 $\pm 10\text{-V}$ 電源。假設電晶體接近理想，求最大功率轉換效率與最大元件耗散各自對應的輸出電壓。若每顆輸出元件額定功耗為 $5\,\text{W}$ 且採用 2 倍安全係數，在 (a) 恆於滿幅度輸出操作與 (b) 允許於半幅度輸出操作下，求最小容許負載電阻及各自的最大可能輸出功率。
 
@@ -120,7 +120,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-15" title="Problem 12.15｜10-W B 類音響輸出級設計" type="exercise" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.15" topic="B 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-15" title="Problem 12.15｜10-W B 類音響輸出級設計" type="homework" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.15" topic="B 類輸出級">
 
 **中文題幹：** 某 B 類輸出級須對 $8\text{-}\Omega$ 負載提供 $10\,\text{W}$ 平均功率，電源電壓須比對應峰值正弦輸出電壓高 $2\,\text{V}$。求所需電源電壓（無條件進位至整數伏特）、各電源峰值電流、總電源功率、功率轉換效率，以及正弦波輸入下每顆電晶體的最大可能功耗。
 
@@ -128,7 +128,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-16" title="Problem 12.16｜方波輸出下的 B 類效率與功耗" type="exercise" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.16" topic="B 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-16" title="Problem 12.16｜方波輸出下的 B 類效率與功耗" type="homework" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.16" topic="B 類輸出級">
 
 **中文題幹：** 考慮採用 $\pm V_{SS}$ 電源、跨負載 $R_L$ 產生振幅 $V_o$ 方波的 B 類 BJT 輸出級（忽略有限 $V_{BE}$ 與 $V_{CE\text{sat}}$）。求負載功率、電源功率、功率轉換效率、最大可達效率與對應 $V_o$、最大可用負載功率，以及電晶體功耗達峰值時的 $V_o$ 與對應效率。
 
@@ -136,7 +136,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-17" title="Problem 12.17｜B 類小訊號電壓增益對輸入關係圖" type="exercise" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.17" topic="B 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-17" title="Problem 12.17｜B 類小訊號電壓增益對輸入關係圖" type="homework" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.17" topic="B 類輸出級">
 
 **中文題幹：** 繪出 Fig. 12.6 的 B 類輸出級小訊號電壓增益隨輸入 $v_I$（包含正、負值）變化的圖形。
 
@@ -144,7 +144,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-18" title="Problem 12.18｜AB 類輸出級靜態輸出電阻與增益" type="exercise" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.18" topic="AB 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-18" title="Problem 12.18｜AB 類輸出級靜態輸出電阻與增益" type="homework" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.18" topic="AB 類輸出級">
 
 **中文題幹：** 如 Fig. 12.10 的 AB 類輸出級使用 $I_S = 10^{-15}\,\text{A}$ 的電晶體，偏壓於靜態電流 $I_Q = 1\,\text{mA}$。若 $R_L = 100\,\Omega$，求 $V_{BB}$、在 $v_I = 0$ 處的輸出電阻 $R_{\text{out}}$ 與對應小訊號電壓增益；以及當 $v_O = 10\,\text{V}$ 時的增量增益。
 
@@ -152,7 +152,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-19" title="Problem 12.19｜AB 類輸出級最小靜態電流設計" type="exercise" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.19" topic="AB 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-19" title="Problem 12.19｜AB 類輸出級最小靜態電流設計" type="homework" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.19" topic="AB 類輸出級">
 
 **中文題幹：** 設計 AB 類 BJT 輸出級的靜態電流，使負載大於 $50\,\Omega$ 時原點附近的增量電壓增益大於 $0.97\,\text{V/V}$。假設 BJT 在 $100\,\text{mA}$ 時 $V_{BE} = 0.7\,\text{V}$，求所需的 $V_{BB}$。
 
@@ -160,7 +160,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-20" title="Problem 12.20｜限制 AB 類增益變化率的偏壓設計" type="exercise" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.20" topic="AB 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-20" title="Problem 12.20｜限制 AB 類增益變化率的偏壓設計" type="homework" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.20" topic="AB 類輸出級">
 
 **中文題幹：** Fig. 12.10 的 AB 類輸出級驅動 $R_L = 100\,\Omega$ 負載。當 $i_L$ 由 $0$ 變至 $50\,\text{mA}$ 時，需多大的靜態電流 $I_Q$ 才能將小訊號電壓增益變化限制在 $2\%$ 以內？
 
@@ -168,7 +168,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-21" title="Problem 12.21｜AB 類輸出級輸入電阻比較" type="exercise" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.21" topic="AB 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-21" title="Problem 12.21｜AB 類輸出級輸入電阻比較" type="homework" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.21" topic="AB 類輸出級">
 
 **中文題幹：** 對 Example 12.4 的 AB 類輸出級結果表新增兩欄：從 $v_I$ 抽出的總輸入電流 $i_I\,(\text{mA})$，以及大訊號輸入電阻 $R_{\text{in}} = v_I/i_I$。假設 $\beta_N = \beta_P = 49$，並將 $R_{\text{in}}$ 與使用電阻反射規則所得的近似值比較。
 
@@ -176,7 +176,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-22" title="Problem 12.22｜AB 類靜態功耗與線性誤差權衡" type="exercise" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.22" topic="AB 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-22" title="Problem 12.22｜AB 類靜態功耗與線性誤差權衡" type="homework" source="Sedra/Smith 8e p.930 (PDF 960), Problem 12.22" topic="AB 類輸出級">
 
 **中文題幹：** 探討 Fig. 12.10 AB 類輸出級中增加 $I_Q$ 改善線性度與增加靜態功耗的權衡。定義非線性誤差 $\epsilon$ 為 $v_O = 0$ 處增量增益與 1 的最大偏差。 (a) 證明 $\epsilon = \dfrac{V_T/2I_Q}{R_L + (V_T/2I_Q)} \simeq \dfrac{V_T}{2I_Q R_L}$（當 $2I_Q R_L \gg V_T$）。 (b) 若使用 $\pm V_{CC}$ 電源，求靜態功耗 $P_D$。 (c) 證明在給定 $V_{CC}$ 與 $R_L$ 下，靜態功耗與增益誤差之乘積為常數。 (d) 對 $V_{CC} = 10\,\text{V}$ 與 $R_L = 100\,\Omega$，求 $\epsilon = 5\%, 2\%, 1\%$ 時的 $P_D$ 與 $I_Q$。
 
@@ -184,7 +184,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-23" title="Problem 12.23｜單電源電容耦合 AB 類輸出級" type="exercise" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.23" topic="AB 類輸出級">
+<PracticeCard id="elec-ch12-problem-12-23" title="Problem 12.23｜單電源電容耦合 AB 類輸出級" type="homework" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.23" topic="AB 類輸出級">
 
 **中文題幹：** 類似 Fig. 12.10 但改用單一 $+10\text{-V}$ 電源、偏壓在 $V_I = 6\,\text{V}$ 並電容耦合至 $100\text{-}\Omega$ 負載的 AB 類輸出級。電晶體在 $10\,\text{mA}$ 時 $|V_{BE}| = 0.7\,\text{V}$ 且 $V_{BB} = 1.3\,\text{V}$。求靜態電流、使輸出由 $0$ 階躍至 $-1\,\text{V}$ 所需的輸入階躍，以及（假設飽和電壓為零）最大可能的正向與負向輸出階躍。
 
@@ -192,7 +192,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-24" title="Problem 12.24｜二極體偏壓 AB 類元件面積比設計" type="exercise" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.24" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-24" title="Problem 12.24｜二極體偏壓 AB 類元件面積比設計" type="homework" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.24" topic="AB 類電路偏壓">
 
 **中文題幹：** 考慮 Fig. 12.13 二極體偏壓的 AB 類電路，設 $I_{\text{BIAS}} = 200\,\mu\text{A}$。忽略偏壓二極體的小訊號電阻，求確保靜態輸出電阻不超過 $5\,\Omega$ 所需的輸出元件相對於偏壓元件之面積比 $n$。
 
@@ -200,7 +200,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-25" title="Problem 12.25｜二極體偏壓 AB 類擺幅對稱化設計" type="exercise" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.25" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-25" title="Problem 12.25｜二極體偏壓 AB 類擺幅對稱化設計" type="homework" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.25" topic="AB 類電路偏壓">
 
 **中文題幹：** Fig. 12.13 的 AB 類輸出級使用與輸出電晶體接面面積相同的二極體。設 $V_{CC} = 10\,\text{V}$、$I_{\text{BIAS}} = 2\,\text{mA}$、$R_L = 50\,\Omega$、$\beta_N = 50$ 與 $|V_{CE\text{sat}}| = 0\,\text{V}$。求靜態電流及最大正、負輸出電位。若不改變 $I_{\text{BIAS}}$，欲使正負輸出峰值相等，需要多大的 $\beta_N$？若維持 $\beta_N = 50$，需要多大的 $I_{\text{BIAS}}$？此時 $I_Q$ 為何？
 
@@ -208,7 +208,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-26" title="Problem 12.26｜AB 類小訊號等效射極隨耦器證明" type="exercise" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.26" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-26" title="Problem 12.26｜AB 類小訊號等效射極隨耦器證明" type="homework" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.26" topic="AB 類電路偏壓">
 
 **中文題幹：** 忽略 $D_1, D_2$ 小訊號電阻與 $r_o$，以 hybrid-$\pi$ 模型取代 Fig. 12.13 中的 $Q_N$ 與 $Q_P$，證明 AB 類輸出級在小訊號觀點下等效於一顆 $r_\pi = r_{\pi N} \parallel r_{\pi P}$、$g_m = g_{mN} + g_{mP}$、$r_e = r_{eN} \parallel r_{eP}$ 與 $\beta = (g_{mN} + g_{mP})(r_{\pi N} \parallel r_{\pi P})$ 的射極隨耦器，進而證明 $\dfrac{v_o}{v_i} = \dfrac{R_L}{R_L + (r_{eN} \parallel r_{eP})}$ 與 $R_{\text{in}} = (\beta + 1)[R_L + (r_{eN} \parallel r_{eP})]$。
 
@@ -216,7 +216,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-27" title="Problem 12.27｜含 CE 驅動級的 AB 類電壓增益" type="exercise" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.27" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-27" title="Problem 12.27｜含 CE 驅動級的 AB 類電壓增益" type="homework" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.27" topic="AB 類電路偏壓">
 
 **中文題幹：** Fig. P12.27 顯示一個加入共射極電晶體 $Q_3$ 以提高電壓增益並降低 $v_i$ 驅動電流的 AB 類輸出級。忽略 $D_1, D_2$ 小訊號電阻，利用 Problem 12.26 的結論求小訊號電壓增益 $v_o/v_i$。
 
@@ -226,7 +226,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-28" title="Problem 12.28｜含 CE 驅動級的 AB 類輸出電阻" type="exercise" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.28" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-28" title="Problem 12.28｜含 CE 驅動級的 AB 類輸出電阻" type="homework" source="Sedra/Smith 8e p.931 (PDF 961), Problem 12.28" topic="AB 類電路偏壓">
 
 **中文題幹：** 求 Fig. P12.27 中 AB 類輸出級的輸出電阻 $R_{\text{out}}$ 表示式（忽略 $D_1, D_2$ 小訊號電阻，並假設供應 $I_{\text{BIAS}}$ 的電流源輸出電阻為 $R_{\text{BIAS}}$；$Q_N, Q_P$ 等效為單一電晶體 $r_\pi = r_{\pi N} \parallel r_{\pi P}$、$r_e = r_{eN} \parallel r_{eP}$、$g_m = g_{mN} + g_{mP}$）。
 
@@ -234,7 +234,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-29" title="Problem 12.29｜熱失控與熱耦合失效分析" type="exercise" source="Sedra/Smith 8e p.931–932 (PDF 961–962), Problem 12.29" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-29" title="Problem 12.29｜熱失控與熱耦合失效分析" type="homework" source="Sedra/Smith 8e p.931–932 (PDF 961–962), Problem 12.29" topic="AB 類電路偏壓">
 
 **中文題幹：** Fig. 12.13 二極體偏壓 AB 類輸出級使用與輸出電晶體面積相同的二極體。在室溫 $20^\circ\text{C}$ 下 $I_Q = 1\,\text{mA}$ 且 $|V_{BB}| = 0.6\,\text{V}$。因製造疏失遺漏了輸出與偏壓元件間的熱耦合，導致輸出電晶體升溫至 $70^\circ\text{C}$ 而偏壓元件維持 $20^\circ\text{C}$。考量 $I_S$ 每 $^\circ\text{C}$ 增加約 $14\%$ 且 $V_T = kT/q$ 隨溫度變化（假設 $\beta_N$ 不變），求新的 $I_Q$ 值。若電源為 $\pm 20\,\text{V}$，額外耗散多少功率？若每瓦額外功耗再使溫度上升 $10^\circ\text{C}$，造成的額外溫升與電流增加為何？
 
@@ -242,7 +242,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-30" title="Problem 12.30｜200-mA 峰值電流之 V_BE 倍增器設計" type="exercise" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.30" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-30" title="Problem 12.30｜200-mA 峰值電流之 V_BE 倍增器設計" type="homework" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.30" topic="AB 類電路偏壓">
 
 **中文題幹：** 針對峰值正輸出電流 $200\,\text{mA}$ 的情境重做 Example 12.6，採用相同的安全係數設計方法，列出選用的 $R_1$ 與 $R_2$ 值。
 
@@ -250,7 +250,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-31" title="Problem 12.31｜V_BE 倍增器端電壓對電流變化" type="exercise" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.31" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-31" title="Problem 12.31｜V_BE 倍增器端電壓對電流變化" type="homework" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.31" topic="AB 類電路偏壓">
 
 **中文題幹：** 一個使用相等電阻的 $V_{BE}$ 倍增器設計於標稱端電流 $1\,\text{mA}$ 下工作，其中一半電流流過偏壓電阻網路（初始假設 $\beta = \infty$，在 $1\,\text{mA}$ 時 $V_{BE} = 0.7\,\text{V}$）。 (a) 求所需電阻值與端電壓。 (b) 當端電流增至 $2\,\text{mA}$ 時求端電壓（$\beta = \infty$）。 (c) 端電流增至 $20\,\text{mA}$ 時重複 (b)。 (d) 改採較實際的 $\beta = 100$ 重複 (c)。
 
@@ -258,7 +258,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-32" title="Problem 12.32｜V_BE 倍增器增量電阻推導" type="exercise" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.32" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-32" title="Problem 12.32｜V_BE 倍增器增量電阻推導" type="homework" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.32" topic="AB 類電路偏壓">
 
 **中文題幹：** 以 hybrid-$\pi$ 小訊號模型（忽略 $r_o$）取代 $V_{BE}$ 倍增器中的電晶體，證明兩端點間增量電阻為 $r = \dfrac{r_\pi + (R_1 \parallel R_2)}{1 + g_m (R_1 \parallel R_2)} \cdot \dfrac{R_1 + R_2}{R_1}$。針對 $R_1 = R_2 = 1.2\,\text{k}\Omega$、$I_C = 1\,\text{mA}$、$\beta = 100$ 計算 $r$。
 
@@ -266,7 +266,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-33" title="Problem 12.33｜Fig. 12.16 電路輸入電流計算" type="exercise" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.33" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-33" title="Problem 12.33｜Fig. 12.16 電路輸入電流計算" type="homework" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.33" topic="AB 類電路偏壓">
 
 **中文題幹：** 利用 Exercise 12.9 的解答，求 Fig. 12.16 電路在 $v_I = 0$ 與 $\pm 10\,\text{V}$、負載為無窮大與 $100\,\Omega$ 時的輸入電流。
 
@@ -274,7 +274,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-34" title="Problem 12.34｜Fig. 12.16 輸出電阻推導" type="exercise" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.34" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-34" title="Problem 12.34｜Fig. 12.16 輸出電阻推導" type="homework" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.34" topic="AB 類電路偏壓">
 
 **中文題幹：** 假設上下兩半電路完全匹配，證明 Fig. 12.16 電路在 $v_I = 0$ 附近由零內阻訊號源驅動時的輸出電阻為 $R_{\text{out}} = \frac{1}{2}[r_{e3} + R_3 + (r_{e1} + R_1)/(\beta_3 + 1)]$。
 
@@ -282,7 +282,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-35" title="Problem 12.35｜雙層射極隨耦器 AB 類設計" type="exercise" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.35" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-35" title="Problem 12.35｜雙層射極隨耦器 AB 類設計" type="homework" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.35" topic="AB 類電路偏壓">
 
 **中文題幹：** 考慮 Fig. 12.16 電路，$Q_1, Q_2$ 匹配，$Q_3, Q_4$ 匹配且接面面積為前者的 3 倍，$R_3 = R_4$。設 $V_{CC} = 10\,\text{V}$，求 $R_1$ 至 $R_4$ 使 $Q_3$（與 $Q_4$）在 $v_I = \pm 5\,\text{V}$ 時能提供至少 $10\,\text{mA}$ 基極電流，且 $Q_1, Q_2$ 電流變動倍率至多 2 倍。$Q_3$ 靜態電流為 $40\,\text{mA}$，$\beta_{1,2} \ge 150$、$\beta_{3,4} \ge 50$，$Q_1, Q_2$ 在 $10\,\text{mA}$ 時 $|V_{BE}| = 0.7\,\text{V}$。估計 $v_I = 0$ 附近由零內阻訊號源驅動時的輸出電阻，並求 $v_I = +1\,\text{V}$、負載 $2\,\Omega$ 時的輸出電壓。
 
@@ -290,7 +290,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-36" title="Problem 12.36｜AB 類半電路對稱分析" type="exercise" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.36" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-36" title="Problem 12.36｜AB 類半電路對稱分析" type="homework" source="Sedra/Smith 8e p.932 (PDF 962), Problem 12.36" topic="AB 類電路偏壓">
 
 **中文題幹：** Fig. P12.36 為 Fig. 12.16 AB 類電路的變形，所有四顆電晶體匹配且 $\beta = 100$，但 $Q_{3,4}$ 射極面積為 $Q_{1,2}$ 的 10 倍。 (a) 当 $v_I = 0$ 時求 $Q_3, Q_4$ 靜態電流、輸入電流 $i_I$ 與輸出電壓 $v_O$。 (b) 利用半電路對稱性（負載為 $2R_L$、所得輸入/輸出電阻分別為 $2R_{\text{in}}$ 與 $2R_{\text{out}}$），求 $R_{\text{in}}$、$v_o/v_i$ 與 $R_{\text{out}}$（假設訊號源內阻為零）。
 
@@ -300,7 +300,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-37" title="Problem 12.37｜達靈頓複合電晶體特性證明" type="exercise" source="Sedra/Smith 8e p.933 (PDF 963), Problem 12.37" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-37" title="Problem 12.37｜達靈頓複合電晶體特性證明" type="homework" source="Sedra/Smith 8e p.933 (PDF 963), Problem 12.37" topic="AB 類電路偏壓">
 
 **中文題幹：** 對 Fig. 12.17 的達靈頓（Darlington）組態，證明當 $\beta_1 \gg 1$ 且 $\beta_2 \gg 1$ 時： (a) 等效複合 $\beta \simeq \beta_1\beta_2$； (b) 若複合電流為 $I_C$，則 $I_{C2} \simeq I_C$ 且 $I_{C1} \simeq I_C/\beta_2$； (c) $V_{BE} \simeq 2V_T\ln(I_C/I_S) - V_T\ln(\beta_2)$； (d) 等效 $r_\pi \simeq 2\beta_1\beta_2(V_T/I_C)$； (e) 等效 $g_m \simeq I_C/(2V_T)$。
 
@@ -308,7 +308,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-38" title="Problem 12.38｜達靈頓放大器直流與小訊號分析" type="exercise" source="Sedra/Smith 8e p.933 (PDF 963), Problem 12.38" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-38" title="Problem 12.38｜達靈頓放大器直流與小訊號分析" type="homework" source="Sedra/Smith 8e p.933 (PDF 963), Problem 12.38" topic="AB 類電路偏壓">
 
 **中文題幹：** Fig. P12.38 中電晶體的 $V_{BE} = 0.7\,\text{V}$、$\beta = 100$。 (a) 求 $Q_1, Q_2$ 的直流集極電流。 (b) 求輸入訊號 $v_i$ 造成的小訊號電流 $i_c$ 及電壓增益 $v_o/v_i$。 (c) 求輸入電阻 $R_{\text{in}}$。
 
@@ -318,7 +318,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-39" title="Problem 12.39｜複合 NPN-PNP 射極隨耦器分析" type="exercise" source="Sedra/Smith 8e p.933 (PDF 963), Problem 12.39" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-39" title="Problem 12.39｜複合 NPN-PNP 射極隨耦器分析" type="homework" source="Sedra/Smith 8e p.933 (PDF 963), Problem 12.39" topic="AB 類電路偏壓">
 
 **中文題幹：** Fig. P12.39 中 BJT 參數為 $\beta_P = 10$、$\beta_N = 100$、$|V_{BE}| = 0.7\,\text{V}$ 與 $|V_A| = 100\,\text{V}$。 (a) 求各電晶體直流集極電流與 $V_C$。 (b) 以 hybrid-$\pi$ 模型取代 BJT，證明 $\dfrac{v_o}{v_i} \simeq \dfrac{1}{1 + \frac{r_{e1}}{r_{o2}} + \frac{r_{e1}}{(\beta_2+1)(R_B \parallel R_F)}}$。 (c) 求 $v_o/v_i$ 與 $R_{\text{in}}$ 數值。
 
@@ -328,7 +328,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-40" title="Problem 12.40｜複合電晶體 AB 類輸出級設計" type="exercise" source="Sedra/Smith 8e p.933 (PDF 963), Problem 12.40" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-40" title="Problem 12.40｜複合電晶體 AB 類輸出級設計" type="homework" source="Sedra/Smith 8e p.933 (PDF 963), Problem 12.40" topic="AB 類電路偏壓">
 
 **中文題幹：** 考慮 Fig. 12.19 的複合電晶體 AB 類輸出級：$Q_2, Q_4$ 匹配（$10\,\text{mA}$ 時 $V_{BE} = 0.7\,\text{V}$、$\beta = 100$）；$Q_1, Q_5$ 在 $1\,\text{mA}$ 時 $V_{BE} = 0.7\,\text{V}$、$\beta = 100$；$Q_3$ 在 $1\,\text{mA}$ 時 $V_{EB} = 0.7\,\text{V}$、$\beta = 10$。使用 $V_{CC} = 15\,\text{V}$ 設計 $Q_2, Q_4$ 靜態電流為 $1\,\text{mA}$、$I_{\text{BIAS}}$ 為 $Q_1$ 待機基極電流的 100 倍、$Q_5$ 電流為相關電阻電流的 9 倍。求 $1\text{-k}\Omega$ 負載下產生 $\pm 10\,\text{V}$ 輸出所需的輸入電壓。
 
@@ -336,7 +336,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-41" title="Problem 12.41｜G 類（Class G）雙電源輸出級分析" type="exercise" source="Sedra/Smith 8e p.933–934 (PDF 963–964), Problem 12.41" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-41" title="Problem 12.41｜G 類（Class G）雙電源輸出級分析" type="homework" source="Sedra/Smith 8e p.933–934 (PDF 963–964), Problem 12.41" topic="AB 類電路偏壓">
 
 **中文題幹：** Fig. P12.41 顯示 G 類（class G）輸出級，除正常電源 $\pm V_{CC1}$ 外還配置較高電源 $\pm V_{CC2}$。設 $V_{CC1} = 35\,\text{V}$、$V_{CC2} = 70\,\text{V}$、$V_{Z1} = 3.3\,\text{V}$、$V_{BE}$ 倍增器電壓 $V_{BB} = 1.2\,\text{V}$。 (a) 求 $Q_3$ 導通時 $v_I$ 的正臨界值。 (b) 若 $95\%$ 時間 $v_I$ 在 $30\,\text{V}$ 附近、僅 $5\%$ 時間在 $65\,\text{V}$ 附近，利用 Eq. (12.19) 估算電晶體平均功耗 $P_D$，並與採用固定 $\pm 70\,\text{V}$ 電源的 AB 類輸出級比較。
 
@@ -346,7 +346,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-42" title="Problem 12.42｜AB 類輸出短路保護電阻設計" type="exercise" source="Sedra/Smith 8e p.934 (PDF 964), Problem 12.42" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-42" title="Problem 12.42｜AB 類輸出短路保護電阻設計" type="homework" source="Sedra/Smith 8e p.934 (PDF 964), Problem 12.42" topic="AB 類電路偏壓">
 
 **中文題幹：** Fig. P12.42 顯示具短路保護功能的 AB 類輸出級。求使輸出電流達 $100\,\text{mA}$ 時 $Q_5$ 導通並吸收全部 $2\text{-mA}$ 偏壓電流（奪走 $Q_1$ 基極電流）所需的 $R_{E1}$。對 $Q_5$ 設 $I_S = 10^{-14}\,\text{A}$；若正常峰值輸出電流為 $60\,\text{mA}$，求 $R_{E1}$ 跨壓與 $Q_5$ 集極電流。
 
@@ -356,7 +356,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-43" title="Problem 12.43｜不串接於輸出端的限流保護設計" type="exercise" source="Sedra/Smith 8e p.934 (PDF 964), Problem 12.43" topic="AB 類電路偏壓">
+<PracticeCard id="elec-ch12-problem-12-43" title="Problem 12.43｜不串接於輸出端的限流保護設計" type="homework" source="Sedra/Smith 8e p.934 (PDF 964), Problem 12.43" topic="AB 類電路偏壓">
 
 **中文題幹：** Fig. P12.43 電路在短路或異常時限制 $Q_3$ 的輸出電流，且優點是感測電阻 $R$ 不直接位於輸出路徑。求使輸出電流達 $150\,\text{mA}$ 時 $Q_5$ 導通並吸收全部 $I_{\text{BIAS}} = 2\,\text{mA}$ 所需的 $R$。對 $Q_5$ 設 $I_S = 10^{-14}\,\text{A}$；若正常峰值輸出電流為 $75\,\text{mA}$，求 $R$ 跨壓與 $Q_5$ 集極電流。
 
@@ -366,7 +366,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-44" title="Problem 12.44｜CMOS 源極隨耦器輸出級分析" type="exercise" source="Sedra/Smith 8e p.934 (PDF 964), Problem 12.44" topic="CMOS 輸出級">
+<PracticeCard id="elec-ch12-problem-12-44" title="Problem 12.44｜CMOS 源極隨耦器輸出級分析" type="homework" source="Sedra/Smith 8e p.934 (PDF 964), Problem 12.44" topic="CMOS 輸出級">
 
 **中文題幹：** 對 Fig. 12.20 的源極隨耦器，假設 $V_{DD} = V_{SS} = 2.5\,\text{V}$、所有電晶體 $k_n = 50\,\text{mA/V}^2$ 與 $V_{tn} = 0.5\,\text{V}$。若 $I = 15\,\text{mA}$ 且 $R_L = 150\,\Omega$，求 $v_O = +1, 0, -1\,\text{V}$ 時的 $i_{D1}, v_I$ 與增量增益。
 
@@ -374,7 +374,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-45" title="Problem 12.45｜5-Ω 輸出電阻偏壓電流比較" type="exercise" source="Sedra/Smith 8e p.934–935 (PDF 964–965), Problem 12.45" topic="CMOS 輸出級">
+<PracticeCard id="elec-ch12-problem-12-45" title="Problem 12.45｜5-Ω 輸出電阻偏壓電流比較" type="homework" source="Sedra/Smith 8e p.934–935 (PDF 964–965), Problem 12.45" topic="CMOS 輸出級">
 
 **中文題幹：** 假設 $V_{OV1} = 350\,\text{mV}$，Fig. 12.20 在空載時需多大的偏壓電流 $I$ 才能確保輸出電阻僅為 $5\,\Omega$？將此電流與 Fig. 12.3 射極隨耦器達成相同輸出電阻所需的電流比較。
 
@@ -382,7 +382,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-46" title="Problem 12.46｜CMOS AB 類輸出級電壓擺幅" type="exercise" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.46" topic="CMOS 輸出級">
+<PracticeCard id="elec-ch12-problem-12-46" title="Problem 12.46｜CMOS AB 類輸出級電壓擺幅" type="homework" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.46" topic="CMOS 輸出級">
 
 **中文題幹：** Fig. 12.23 的 AB 類輸出級使用兩顆匹配電晶體 $k_n = k_p = 250\,\text{mA/V}^2$ 與 $\pm 2.5\text{-V}$ 電源。若須提供 $\pm 20\,\text{mA}$ 最大電流且保持 $Q_N, Q_P$ 在飽和區，輸出電壓擺幅為何？
 
@@ -390,7 +390,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-47" title="Problem 12.47｜CMOS AB 類靜態輸出電阻" type="exercise" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.47" topic="CMOS 輸出級">
+<PracticeCard id="elec-ch12-problem-12-47" title="Problem 12.47｜CMOS AB 類靜態輸出電阻" type="homework" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.47" topic="CMOS 輸出級">
 
 **中文題幹：** Fig. 12.23 的 CMOS 輸出級靜態電流為 $I_Q = 1\,\text{mA}$，靜態點 $|V_{OV}| = 0.2\,\text{V}$ 且 $\mu = 5$。求靜態點處的輸出電阻。
 
@@ -398,7 +398,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-48" title="Problem 12.48｜CMOS AB 類增益誤差分析" type="exercise" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.48" topic="CMOS 輸出級">
+<PracticeCard id="elec-ch12-problem-12-48" title="Problem 12.48｜CMOS AB 類增益誤差分析" type="homework" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.48" topic="CMOS 輸出級">
 
 **中文題幹：** (a) 證明對 Fig. 12.23 的 CMOS 輸出級（假設 $R_{\text{out}} \ll R_L$），增益與 1 的偏差為 $|\text{Gain error}| \simeq \dfrac{R_{\text{out}}}{R_L}$。 (b) 若驅動 $200\text{-}\Omega$ 負載且要求增益誤差小於 $3\%$（設 $I_Q = 2\,\text{mA}$、$\mu = 5$），求 $Q_P$ 與 $Q_N$ 的過驅動電壓應為何？
 
@@ -406,7 +406,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-49" title="Problem 12.49｜CMOS AB 類電晶體截止條件" type="exercise" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.49" topic="CMOS 輸出級">
+<PracticeCard id="elec-ch12-problem-12-49" title="Problem 12.49｜CMOS AB 類電晶體截止條件" type="homework" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.49" topic="CMOS 輸出級">
 
 **中文題幹：** 證明在 CMOS AB 類共源極輸出級（Fig. 12.23）中，當 $v_O = 4I_Q R_L$ 時 $Q_N$ 截止，當 $v_O = -4I_Q R_L$ 時 $Q_P$ 截止（即 $|i_L|$ 達到 $4I_Q$ 時其中一顆電晶體截止）。
 
@@ -414,7 +414,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-50" title="Problem 12.50｜50-Ω 負載 CMOS AB 類輸出級設計" type="exercise" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.50" topic="CMOS 輸出級">
+<PracticeCard id="elec-ch12-problem-12-50" title="Problem 12.50｜50-Ω 負載 CMOS AB 類輸出級設計" type="homework" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.50" topic="CMOS 輸出級">
 
 **中文題幹：** 設計 Fig. 12.23 電路驅動 $50\text{-}\Omega$ 負載且靜態輸出電阻為 $2.5\,\Omega$，操作點為 $I_Q = 1.5\,\text{mA}$、$|V_{OV}| = 0.15\,\text{V}$。製程參數為 $k'_n = 250\,\mu\text{A/V}^2$、$k'_p = 100\,\mu\text{A/V}^2$、$V_{tn} = -V_{tp} = 0.5\,\text{V}$、$V_{DD} = V_{SS} = 2.5\,\text{V}$。求：(a) $Q_N, Q_P$ 的 $(W/L)$；(b) 所需的 $\mu$；(c) 預期增益誤差；(d) 靜態下各誤差放大器輸出的直流電壓；(e) $Q_P$ 與 $Q_N$ 分別提供全部負載電流時的 $v_O$；(f) $v_O$ 的線性操作範圍。
 
@@ -422,7 +422,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-51" title="Problem 12.51｜D 類 PWM 波形繪製" type="exercise" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.51" topic="CMOS 輸出級">
+<PracticeCard id="elec-ch12-problem-12-51" title="Problem 12.51｜D 類 PWM 波形繪製" type="homework" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.51" topic="CMOS 輸出級">
 
 **中文題幹：** 繪製類似 Fig. 12.24(a) 的波形。設三角波 $v_T$ 峰值為 $\pm 10\,\text{V}$，$v_A$ 為峰值 $5\,\text{V}$ 的正弦波，$v_T$ 頻率為 $v_A$ 的 5 倍，比較器輸出電位為 $\pm 10\,\text{V}$。
 
@@ -430,7 +430,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-52" title="Problem 12.52｜PWM 脈波平均值計算" type="exercise" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.52" topic="CMOS 輸出級">
+<PracticeCard id="elec-ch12-problem-12-52" title="Problem 12.52｜PWM 脈波平均值計算" type="homework" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.52" topic="CMOS 輸出級">
 
 **中文題幹：** 在 $\pm 10\,\text{V}$ 間擺盪且佔空比（duty ratio）為 $0.7$ 的脈波波形平均值為何？若佔空比改為 $0.3$，平均值變為多少？
 
@@ -438,7 +438,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-53" title="Problem 12.53｜D 類放大器最大負載功率" type="exercise" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.53" topic="CMOS 輸出級">
+<PracticeCard id="elec-ch12-problem-12-53" title="Problem 12.53｜D 類放大器最大負載功率" type="homework" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.53" topic="CMOS 輸出級">
 
 **中文題幹：** 考慮 Fig. 12.24(b) 電路。若 $v_A$ 為正弦波，以 $V_{DD}$ 表示供給負載電阻 $R_L$ 的最大功率。
 
@@ -446,7 +446,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-54" title="Problem 12.54｜功率電晶體峰值功耗與安全規格" type="exercise" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.54" topic="功率電晶體">
+<PracticeCard id="elec-ch12-problem-12-54" title="Problem 12.54｜功率電晶體峰值功耗與安全規格" type="homework" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.54" topic="功率電晶體">
 
 **中文題幹：** Fig. 12.3 的射極隨耦器以 $V_{CC} = 10\,\text{V}$、$I = 200\,\text{mA}$ 驅動 $R_L = 50\,\Omega$ 負載，輸出在 $\pm 5\,\text{V}$ 間擺盪。求 $Q_1$ 與 $Q_2$ 各自的峰值功耗及對應的 $v_O$。若 $Q_1, Q_2$ 採用相同電晶體並留 2 倍安全係數，所需的最小 $I_{C\max}$ 與 $BV_{CEO}$ 規格為何？
 
@@ -454,7 +454,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch12-problem-12-55" title="Problem 12.55｜功率 MOSFET 安全工作區（SOA）分析" type="exercise" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.55" topic="功率電晶體">
+<PracticeCard id="elec-ch12-problem-12-55" title="Problem 12.55｜功率 MOSFET 安全工作區（SOA）分析" type="homework" source="Sedra/Smith 8e p.935 (PDF 965), Problem 12.55" topic="功率電晶體">
 
 **中文題幹：** 某功率 MOSFET 規格為 $I_{D\max} = 5\,\text{A}$、$V_{DS\max} = 50\,\text{V}$ 與 $P_{D\max} = 50\,\text{W}$。 (a) 繪出安全工作區（SOA）邊界。 (b) 若接成 Fig. P12.55 的共源極組態，證明最大電流發生在 $V_{DS} = 0$、最大 $V_{DS}$ 發生在 $I_D = 0$、最大功耗發生在 $V_{DS} = V_{DD}/2$。 (c) 當 $V_{DD} = 40\,\text{V}$ 時，求使操作點始終位於 SOA 內的最小電阻 $R$，以及對應的 $I_{D\max}$ 與 $P_{D\max}$。 (d) 對 $V_{DD} = 30\,\text{V}$ 重複 (c)。 (e) 對 $V_{DD} = 15\,\text{V}$ 重複 (c)。
 

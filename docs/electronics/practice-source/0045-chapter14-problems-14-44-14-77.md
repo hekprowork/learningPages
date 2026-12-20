@@ -4,7 +4,7 @@
 
 > 本頁依 Sedra & Smith《Microelectronic Circuits》第 8 版第十四章（Filters）原文整理，提供繁體中文與英文雙語題幹，並內嵌教材裁切之電路圖（`Figure P14.x`）。
 
-<PracticeCard id="elec-ch14-problem-14-44" title="Problem 14.44｜LCR 諧振器元件設計" type="exercise" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.44" topic="二階被動 LCR 濾波器">
+<PracticeCard id="elec-ch14-problem-14-44" title="Problem 14.44｜LCR 諧振器元件設計" type="homework" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.44" topic="二階被動 LCR 濾波器">
 
 **中文題幹：** 設計 Fig. 14.18(a) 的 LCR 諧振器以獲得 $\omega_0 = 2 \times 10^5\,\text{rad/s}$ 與 $Q = 4$ 的極點，使用 $R = 10\,\text{k}\Omega$。
 
@@ -12,7 +12,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-45" title="Problem 14.45｜LCR 諧振器參數靈敏度" type="exercise" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.45" topic="二階被動 LCR 濾波器">
+<PracticeCard id="elec-ch14-problem-14-45" title="Problem 14.45｜LCR 諧振器參數靈敏度" type="homework" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.45" topic="二階被動 LCR 濾波器">
 
 **中文題幹：** 對 Fig. 14.18(a) 的 LCR 諧振器，求以下變化所造成的 $\omega_0$ 變化：(a) $C$ 增加 $1\%$；(b) $L$ 增加 $1\%$；(c) $R$ 減少 $1\%$。
 
@@ -20,7 +20,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-46" title="Problem 14.46｜被動濾波網路傳輸零點判定" type="exercise" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.46" topic="二階被動 LCR 濾波器">
+<PracticeCard id="elec-ch14-problem-14-46" title="Problem 14.46｜被動濾波網路傳輸零點判定" type="homework" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.46" topic="二階被動 LCR 濾波器">
 
 **中文題幹：** 對 Fig. P14.46 中的每個電路，求 $\omega \to 0$ 與 $\omega \to \infty$ 時的傳輸值，並據此判定傳輸零點。
 
@@ -30,7 +30,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-47" title="Problem 14.47｜LCR 高通濾波器推導與設計" type="exercise" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.47" topic="二階被動 LCR 濾波器">
+<PracticeCard id="elec-ch14-problem-14-47" title="Problem 14.47｜LCR 高通濾波器推導與設計" type="homework" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.47" topic="二階被動 LCR 濾波器">
 
 **中文題幹：** 將 Fig. 14.18(a) 諧振器的節點 $y$ 離地，接上輸入訊號源 $V_i$ 並跨諧振器量測輸出 $V_o$。推導轉移函數 $V_o/V_i$，證明其為 $\omega_0$ 與 $Q$ 由 Eqs. (14.39) 與 (14.40) 給定的高通濾波器。使用 $R = 1\,\text{k}\Omega$ 設計 $\omega_0 = 10^5\,\text{rad/s}$、$Q = 1$ 的高通電路。
 
@@ -38,7 +38,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-48" title="Problem 14.48｜LCR 低通陷波濾波器設計" type="exercise" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.48" topic="二階被動 LCR 濾波器">
+<PracticeCard id="elec-ch14-problem-14-48" title="Problem 14.48｜LCR 低通陷波濾波器設計" type="homework" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.48" topic="二階被動 LCR 濾波器">
 
 **中文題幹：** 證明令 $C_2 = \infty$ 可使 Fig. 14.19(e) 通用陷波電路實現低通陷波（LPN，其中 $\omega_n > \omega_0$）濾波器。使用 $R = 1\,\text{k}\Omega$ 設計 $\omega_0 = 10^5\,\text{rad/s}$、$\omega_n = \sqrt{2} \times 10^5\,\text{rad/s}$、$Q = 2$ 的電路，求所有元件值、直流增益與高頻增益。
 
@@ -46,7 +46,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-49" title="Problem 14.49｜LCR 高通陷波濾波器設計" type="exercise" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.49" topic="二階被動 LCR 濾波器">
+<PracticeCard id="elec-ch14-problem-14-49" title="Problem 14.49｜LCR 高通陷波濾波器設計" type="homework" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.49" topic="二階被動 LCR 濾波器">
 
 **中文題幹：** 證明令 $C_2 = 0$ 可使 Fig. 14.19(e) 通用陷波電路實現高通陷波（HPN，其中 $\omega_n < \omega_0$）濾波器。使用 $R = 1\,\text{k}\Omega$ 設計 $\omega_0 = 10^5\,\text{rad/s}$、$\omega_n = 10^5/\sqrt{2}\,\text{rad/s}$、$Q = 2$ 的電路，求所有元件值、直流增益與高頻增益。
 
@@ -54,7 +54,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-50" title="Problem 14.50｜帶通濾波器中心增益調整" type="exercise" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.50" topic="二階被動 LCR 濾波器">
+<PracticeCard id="elec-ch14-problem-14-50" title="Problem 14.50｜帶通濾波器中心增益調整" type="homework" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.50" topic="二階被動 LCR 濾波器">
 
 **中文題幹：** 修改 Fig. 14.19(c) 的帶通電路，在不改變 $\omega_0$ 與 $Q$ 的前提下，將其中心頻率增益從 $1$ 改為 $0.5$。
 
@@ -62,7 +62,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-51" title="Problem 14.51｜三輸入 LCR 諧振器重疊分析" type="exercise" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.51" topic="二階被動 LCR 濾波器">
+<PracticeCard id="elec-ch14-problem-14-51" title="Problem 14.51｜三輸入 LCR 諧振器重疊分析" type="homework" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.51" topic="二階被動 LCR 濾波器">
 
 **中文題幹：** 將 Fig. 14.18(a) LCR 諧振器的節點 $x, y, z$ 皆自地斷開，分別接上輸入訊號源 $V_x, V_y, V_z$。使用重疊定理求跨諧振器的輸出電壓 $V_o$（以 $V_x, V_y, V_z$ 表示）。
 
@@ -70,7 +70,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-52" title="Problem 14.52｜Antoniou 電感模擬電路設計" type="exercise" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.52" topic="電感模擬主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-52" title="Problem 14.52｜Antoniou 電感模擬電路設計" type="homework" source="Sedra/Smith 8e p.1062 (PDF 1092), Problem 14.52" topic="電感模擬主動濾波器">
 
 **中文題幹：** 選用合適元件值設計 Fig. 14.20(a) 電路以實現以下模擬電感值：(a) $10\,\text{H}$；(b) $1.0\,\text{H}$；(c) $0.1\,\text{H}$。
 
@@ -78,7 +78,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-53" title="Problem 14.53｜廣義阻抗轉換器（GIC）分析" type="exercise" source="Sedra/Smith 8e p.1062–1063 (PDF 1092–1093), Problem 14.53" topic="電感模擬主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-53" title="Problem 14.53｜廣義阻抗轉換器（GIC）分析" type="homework" source="Sedra/Smith 8e p.1062–1063 (PDF 1092–1093), Problem 14.53" topic="電感模擬主動濾波器">
 
 **中文題幹：** Fig. P14.53 顯示 Fig. 14.20(a) Antoniou 電路的廣義形式，其中移除 $R_5$，其餘四元件換為一般阻抗 $Z_1, Z_2, Z_3, Z_4$。 (a) 當節點 2 與地間接有阻抗 $Z_5$ 時，證明從埠 1 看入的輸入阻抗為 $Z_{i1} = \left(\dfrac{Z_1 Z_3}{Z_2 Z_4}\right)Z_5$。 (b) 由電路對稱性證明若端點 1 與地間接有阻抗 $Z_6$，從埠 2 看入的輸入阻抗為 $Z_{i2} = \left(\dfrac{Z_2 Z_4}{Z_1 Z_3}\right)Z_6$。 (c) 說明此二埠網路為何稱為廣義阻抗轉換器（GIC）。
 
@@ -88,7 +88,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-54" title="Problem 14.54｜頻率相關負電阻（FDNR）推導" type="exercise" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.54" topic="電感模擬主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-54" title="Problem 14.54｜頻率相關負電阻（FDNR）推導" type="homework" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.54" topic="電感模擬主動濾波器">
 
 **中文題幹：** 將 Fig. 14.20(a) Antoniou 電路中的 $R_5$ 移除，在節點 1 與地間接電容 $C_6$，並在節點 2 接電壓源 $V_2$。證明 $V_2$ 所見的輸入阻抗為 $R_2 / s^2 C_4 C_6 R_1 R_3$。此阻抗在實際頻率 $s = j\omega$ 下如何表現？（此元件稱為頻率相關負電阻，FDNR。）
 
@@ -96,7 +96,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-55" title="Problem 14.55｜主動低通濾波器轉移函數推導" type="exercise" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.55" topic="電感模擬主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-55" title="Problem 14.55｜主動低通濾波器轉移函數推導" type="homework" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.55" topic="電感模擬主動濾波器">
 
 **中文題幹：** 假設運算放大器為理想元件，由基本原理推導 Fig. 14.22(a) 電路的轉移函數。
 
@@ -104,7 +104,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-56" title="Problem 14.56｜五階巴特沃斯主動低通濾波器設計" type="exercise" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.56" topic="電感模擬主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-56" title="Problem 14.56｜五階巴特沃斯主動低通濾波器設計" type="homework" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.56" topic="電感模擬主動濾波器">
 
 **中文題幹：** 設計 3-dB 頻寬 $10^4\,\text{rad/s}$、直流增益 $10\,\text{V/V}$ 的五階巴特沃斯濾波器，使用兩級 Fig. 14.22(a) 電路與一級一階 op amp-RC 電路串接，選擇適當元件值。
 
@@ -112,7 +112,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-57" title="Problem 14.57｜Op Amp-RC 諧振器高通濾波器設計" type="exercise" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.57" topic="電感模擬主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-57" title="Problem 14.57｜Op Amp-RC 諧振器高通濾波器設計" type="homework" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.57" topic="電感模擬主動濾波器">
 
 **中文題幹：** 繪出基於 Fig. 14.21(b) 諧振器的高通濾波器電路，並設計使其達到 $\omega_0 = 10^3\,\text{rad/s}$、$Q = 5$、高頻增益為 1。
 
@@ -120,7 +120,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-58" title="Problem 14.58｜主動高通陷波濾波器設計" type="exercise" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.58" topic="電感模擬主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-58" title="Problem 14.58｜主動高通陷波濾波器設計" type="homework" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.58" topic="電感模擬主動濾波器">
 
 **中文題幹：** 證明選取 $C_{62} = 0$ 可使 Fig. 14.22(c) 電路實現高通陷波濾波器（$\omega_n < \omega_0$）。設計 $\omega_0 = 10^3\,\text{rad/s}$、$\omega_n = 0.8 \times 10^3\,\text{rad/s}$、$Q = 5$、高頻增益 $5$ 的電路。
 
@@ -128,7 +128,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-59" title="Problem 14.59｜主動帶通濾波器設計" type="exercise" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.59" topic="電感模擬主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-59" title="Problem 14.59｜主動帶通濾波器設計" type="homework" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.59" topic="電感模擬主動濾波器">
 
 **中文題幹：** 使用 Fig. 14.22(b) 電路設計中心頻率 $f_0 = 100\,\text{kHz}$、3-dB 頻寬 $1\,\text{kHz}$、$f_0$ 處增益為 $10\,\text{V/V}$ 的帶通濾波器。
 
@@ -136,7 +136,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-60" title="Problem 14.60｜三階橢圓低通濾波器設計" type="exercise" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.60" topic="電感模擬主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-60" title="Problem 14.60｜三階橢圓低通濾波器設計" type="homework" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.60" topic="電感模擬主動濾波器">
 
 **中文題幹：** 設計通帶與阻帶均呈等波紋的三階橢圓低通濾波器，正規化轉移函數為 $T(s) = \dfrac{0.4508(s^2 + 1.6996)}{(s + 0.7294)(s^2 + 0.2786s + 1.0504)}$，實際通帶邊緣要求 $\omega_p = 10^3\,\text{rad/s}$。 (a) 將 $s$ 代換為 $s/10^3$ 求實際轉移函數。 (b) 以 Fig. 14.8 一階 LP 與 Fig. 14.22(c)（令 $R_{52} = \infty$）二階 LPN 串接實現此濾波器（每級直流增益為 1），選擇適當元件值。
 
@@ -144,7 +144,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-61" title="Problem 14.61｜KHN 雙二階帶通濾波器設計" type="exercise" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.61" topic="雙積分器迴路主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-61" title="Problem 14.61｜KHN 雙二階帶通濾波器設計" type="homework" source="Sedra/Smith 8e p.1063 (PDF 1093), Problem 14.61" topic="雙積分器迴路主動濾波器">
 
 **中文題幹：** 設計 Fig. 14.24(a) 的 KHN 電路以實現中心頻率 $3\,\text{kHz}$、3-dB 頻寬 $50\,\text{Hz}$ 的帶通濾波器。使用 $10\text{-nF}$ 電容，繪出完整電路並列出所有元件值，以及所得中心頻率增益。
 
@@ -152,7 +152,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-62" title="Problem 14.62｜KHN 雙二階加總輸出陷波濾波器" type="exercise" source="Sedra/Smith 8e p.1063–1064 (PDF 1093–1094), Problem 14.62" topic="雙積分器迴路主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-62" title="Problem 14.62｜KHN 雙二階加總輸出陷波濾波器" type="homework" source="Sedra/Smith 8e p.1063–1064 (PDF 1093–1094), Problem 14.62" topic="雙積分器迴路主動濾波器">
 
 **中文題幹：** (a) 考慮 Fig. 14.24(a) KHN 雙二階濾波器搭配 Fig. 14.24(b) 加法器加總 $V_{BP}, V_{HP}, V_{LP}$，利用 Eqs. (14.59)、(14.62) 與 (14.63) 證明輸出 $V_o$ 的轉移函數為 $\dfrac{V_o}{V_i} = -K\dfrac{(R_F/R_H)s^2 - (R_F/R_B)\omega_0 s + (R_F/R_L)\omega_0^2}{s^2 + s(\omega_0/Q) + \omega_0^2}$。 (b) 若需陷波頻率為 $\omega_n$、直流增益為 $G$ 的陷波濾波器，求所需的 $R_H, R_B, R_L, R_F$。
 
@@ -160,7 +160,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-63" title="Problem 14.63｜Tow-Thomas 低通濾波器設計" type="exercise" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.63" topic="雙積分器迴路主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-63" title="Problem 14.63｜Tow-Thomas 低通濾波器設計" type="homework" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.63" topic="雙積分器迴路主動濾波器">
 
 **中文題幹：** 使用 Fig. 14.25(b) 的 Tow-Thomas 電路設計 $f_0 = 10\,\text{kHz}$、$Q = 20$、直流增益 $10\,\text{V/V}$、輸入電阻 $1\,\text{k}\Omega$ 的低通濾波器，列出所有元件值。
 
@@ -168,7 +168,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-64" title="Problem 14.64｜Tow-Thomas 高通陷波濾波器公式" type="exercise" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.64" topic="雙積分器迴路主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-64" title="Problem 14.64｜Tow-Thomas 高通陷波濾波器公式" type="homework" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.64" topic="雙積分器迴路主動濾波器">
 
 **中文題幹：** 使用 Fig. 14.26 的 Tow-Thomas 雙二階電路實現陷波頻率 $\omega_n$、高頻增益 $G$ 的高通陷波濾波器。選定方便的 $C$ 值後，以 $\omega_0, \omega_n, C, G$ 表示所需的 $R, R_1, C_1, R_2, R_3$。
 
@@ -176,7 +176,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-65" title="Problem 14.65｜Tow-Thomas 雙二階轉移函數推導" type="exercise" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.65" topic="雙積分器迴路主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-65" title="Problem 14.65｜Tow-Thomas 雙二階轉移函數推導" type="homework" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.65" topic="雙積分器迴路主動濾波器">
 
 **中文題幹：** 從基本原理推導 Fig. 14.26 電路的轉移函數 $V_o/V_i$，並驗證其符合 Eq. (14.70)。
 
@@ -184,7 +184,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-66" title="Problem 14.66｜Tow-Thomas 低通陷波濾波器設計" type="exercise" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.66" topic="雙積分器迴路主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-66" title="Problem 14.66｜Tow-Thomas 低通陷波濾波器設計" type="homework" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.66" topic="雙積分器迴路主動濾波器">
 
 **中文題幹：** 設計 Fig. 14.26 電路以實現 $\omega_0 = 10^5\,\text{rad/s}$、$Q = 10$、直流增益 $1$、$\omega_n = 1.3 \times 10^5\,\text{rad/s}$ 的低通陷波濾波器。取 $C = 10\,\text{nF}$ 與 $r = 20\,\text{k}\Omega$。
 
@@ -192,7 +192,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-67" title="Problem 14.67｜Tow-Thomas 實現三階橢圓濾波器" type="exercise" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.67" topic="雙積分器迴路主動濾波器">
+<PracticeCard id="elec-ch14-problem-14-67" title="Problem 14.67｜Tow-Thomas 實現三階橢圓濾波器" type="homework" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.67" topic="雙積分器迴路主動濾波器">
 
 **中文題幹：** 使用 Fig. 14.26 的 Tow-Thomas 雙二階電路實現二階級，重做 Problem 14.60。
 
@@ -200,7 +200,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-68" title="Problem 14.68｜單運算放大器帶通濾波器設計" type="exercise" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.68" topic="單運算放大器二階濾波器">
+<PracticeCard id="elec-ch14-problem-14-68" title="Problem 14.68｜單運算放大器帶通濾波器設計" type="homework" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.68" topic="單運算放大器二階濾波器">
 
 **中文題幹：** 使用 Fig. 14.27(a) 電路實現中心頻率 $10\,\text{kHz}$、3-dB 頻寬 $2.5\,\text{kHz}$ 的帶通濾波器，列出所有元件值及中心頻率增益。
 
@@ -208,7 +208,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-69" title="Problem 14.69｜單運算放大器改裝陷波濾波器" type="exercise" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.69" topic="單運算放大器二階濾波器">
+<PracticeCard id="elec-ch14-problem-14-69" title="Problem 14.69｜單運算放大器改裝陷波濾波器" type="homework" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.69" topic="單運算放大器二階濾波器">
 
 **中文題幹：** 對 Fig. 14.27(a) 帶通電路，設 $C_1 = C_2 = C$、$R_3 = R$、$R_4 = R/4Q^2$ 與 $CR = 2Q/\omega_0$。將運算放大器正輸入端自地斷開，並將 $V_i$ 經由分壓器 $R_1, R_2$ 加至正輸入端（同時仍經 $R_4$ 輸入）。分析轉移函數 $V_o/V_i$，求使其成為陷波濾波器的 $R_2/R_1$ 比值。
 
@@ -216,7 +216,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-70" title="Problem 14.70｜多重回授帶通濾波器分析" type="exercise" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.70" topic="單運算放大器二階濾波器">
+<PracticeCard id="elec-ch14-problem-14-70" title="Problem 14.70｜多重回授帶通濾波器分析" type="homework" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.70" topic="單運算放大器二階濾波器">
 
 **中文題幹：** 分析 Fig. P14.70 電路的轉移函數 $T(s) = V_o/V_i$，證明其為二階帶通濾波器並求 $\omega_0$ 與 $Q$。若 $R_1 = R_2 = R$、$C_4 = C$、$C_3 = C/m$，以 $\omega_0$ 與 $Q$ 表示 $CR$ 與 $m$，並求中心頻率增益。
 
@@ -226,7 +226,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-71" title="Problem 14.71｜單運放串接寬頻帶通濾波器" type="exercise" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.71" topic="單運算放大器二階濾波器">
+<PracticeCard id="elec-ch14-problem-14-71" title="Problem 14.71｜單運放串接寬頻帶通濾波器" type="homework" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.71" topic="單運算放大器二階濾波器">
 
 **中文題幹：** 將 Fig. 14.29 低通電路與 Fig. 14.28(a) 高通電路串接，實現 3-dB 頻率為 $1\,\text{kHz}$ 與 $100\,\text{kHz}$ 的寬頻帶通濾波器。兩級皆須為最大平坦響應（$Q = 0.707$），電容選用奈法拉（nF）級，並繪製標示增益大小的波德圖。
 
@@ -234,7 +234,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-72" title="Problem 14.72｜單運放五階巴特沃斯低通設計" type="exercise" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.72" topic="單運算放大器二階濾波器">
+<PracticeCard id="elec-ch14-problem-14-72" title="Problem 14.72｜單運放五階巴特沃斯低通設計" type="homework" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.72" topic="單運算放大器二階濾波器">
 
 **中文題幹：** 設計 3-dB 頻寬 $10\,\text{kHz}$、直流增益為 1 的五階巴特沃斯低通濾波器，使用兩級 Fig. 14.29 電路與一級一階低通電路（Fig. 14.8）串接，所有電阻皆選用 $10\,\text{k}\Omega$。
 
@@ -242,7 +242,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-73" title="Problem 14.73｜交換電容等效輸入電阻表" type="exercise" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.73" topic="交換電容濾波器">
+<PracticeCard id="elec-ch14-problem-14-73" title="Problem 14.73｜交換電容等效輸入電阻表" type="homework" source="Sedra/Smith 8e p.1064 (PDF 1094), Problem 14.73" topic="交換電容濾波器">
 
 **中文題幹：** 對時脈頻率 $100\,\text{kHz}$ 的 Fig. 14.30(b) 交換電容輸入電路，當電容 $C_1$ 分別為 $0.1\,\text{pF}, 0.5\,\text{pF}, 1\,\text{pF}, 5\,\text{pF}, 10\,\text{pF}$ 時，等效輸入電阻各為何？
 
@@ -250,7 +250,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-74" title="Problem 14.74｜交換電容積分器電荷與階梯輸出" type="exercise" source="Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.74" topic="交換電容濾波器">
+<PracticeCard id="elec-ch14-problem-14-74" title="Problem 14.74｜交換電容積分器電荷與階梯輸出" type="homework" source="Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.74" topic="交換電容濾波器">
 
 **中文題幹：** 將 $1\,\text{V}$ 直流電壓輸入 Fig. 14.30(b) 電路（$C_1 = 1\,\text{pF}$），兩相時脈每個週期轉移多少電荷？在 $200\text{-kHz}$ 時脈下從輸入源抽出的平均電流為何？若回授電容為 $10\,\text{pF}$，每個時脈週期輸出變化多少？若放大器飽和電位為 $\pm 1\,\text{V}$ 且初始電容未充電，需多少個時脈週期使放大器飽和？階梯輸出電壓的平均斜率為何？
 
@@ -258,7 +258,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-75" title="Problem 14.75｜500-kHz 交換電容濾波器" type="exercise" source="Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.75" topic="交換電容濾波器">
+<PracticeCard id="elec-ch14-problem-14-75" title="Problem 14.75｜500-kHz 交換電容濾波器" type="homework" source="Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.75" topic="交換電容濾波器">
 
 **中文題幹：** 將時脈頻率改為 $500\,\text{kHz}$，重做 Exercise 14.24。
 
@@ -266,7 +266,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-76" title="Problem 14.76｜Q = 40 交換電容濾波器" type="exercise" source="Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.76" topic="交換電容濾波器">
+<PracticeCard id="elec-ch14-problem-14-76" title="Problem 14.76｜Q = 40 交換電容濾波器" type="homework" source="Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.76" topic="交換電容濾波器">
 
 **中文題幹：** 將 $Q$ 改為 $40$，重做 Exercise 14.24。
 
@@ -274,7 +274,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch14-problem-14-77" title="Problem 14.77｜交換電容雙二階低通濾波器設計" type="exercise" source="Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.77" topic="交換電容濾波器">
+<PracticeCard id="elec-ch14-problem-14-77" title="Problem 14.77｜交換電容雙二階低通濾波器設計" type="homework" source="Sedra/Smith 8e p.1065 (PDF 1095), Problem 14.77" topic="交換電容濾波器">
 
 **中文題幹：** 設計 Fig. 14.32(b) 電路，使其在第二個（非反相）積分器輸出實現 $\omega_{3\text{dB}} = 10^4\,\text{rad/s}$、單位直流增益的最大平坦低通函數。使用時脈頻率 $f_c = 200\,\text{kHz}$ 並選取 $C_1 = C_2 = 2\,\text{pF}$，求 $C_3, C_4, C_5, C_6$。（提示：最大平坦響應滿足 $Q = 1/\sqrt{2}$ 且 $\omega_{3\text{dB}} = \omega_0$。）
 

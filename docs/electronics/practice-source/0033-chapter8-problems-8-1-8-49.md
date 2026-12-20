@@ -4,7 +4,7 @@
 
 > 本頁依 Sedra & Smith《Microelectronic Circuits》第 8 版第八章（Building Blocks of Integrated-Circuit Amplifiers）原文整理，提供繁體中文與英文雙語題幹，並內嵌教材裁切之電路圖（`Figure P8.x`）。
 
-<PracticeCard id="elec-ch8-problem-8-1" title="Problem 8.1｜基本 NMOS 電流鏡設計" type="exercise" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.1" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-1" title="Problem 8.1｜基本 NMOS 電流鏡設計" type="homework" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.1" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 使用兩顆匹配的 MOS 電晶體，參數為 $W/L = 10$、$k'_n = 400\,\mu\text{A/V}^2$、$V_{tn} = 0.5\,\text{V}$，設計 Fig. 8.1 電路以提供 $I_O = 80\,\mu\text{A}$。假設 $V_{DD} = 1.8\,\text{V}$ 且忽略通道長度調變效應。求所需的電阻值 $R$，以及 $Q_2$ 維持在飽和區時 $V_O$ 的最小值。
 
@@ -12,7 +12,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-2" title="Problem 8.2｜MOS 電流源與輸出電阻" type="exercise" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.2" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-2" title="Problem 8.2｜MOS 電流源與輸出電阻" type="homework" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.2" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 設 $V_{DD} = 1.2\,\text{V}$、$I_{\text{REF}} = 10\,\mu\text{A}$，設計 Fig. 8.1 電路以獲得標稱輸出電流 $60\,\mu\text{A}$。若 $Q_1$ 與 $Q_2$ 通道長度均為 $0.4\,\mu\text{m}$，$W_1 = 1\,\mu\text{m}$、$V_t = 0.4\,\text{V}$、$k'_n = 400\,\mu\text{A/V}^2$，求 $R$ 與 $W_2$。$V_O$ 的最低允許值為何？若此製程的 Early 電壓為 $V'_A = 6\,\text{V}/\mu\text{m}$，求電流源輸出電阻，以及 $V_O$ 改變 $+0.2\,\text{V}$ 時輸出電流的變化量。
 
@@ -20,7 +20,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-3" title="Problem 8.3｜限制變動率之電流源設計" type="exercise" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.3" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-3" title="Problem 8.3｜限制變動率之電流源設計" type="homework" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.3" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 使用 $V_{DD} = 1.8\,\text{V}$ 與一對匹配的 MOSFET，設計 Fig. 8.1 電流源電路以提供標稱值 $150\,\mu\text{A}$ 的輸出電流。假設標稱輸出電流在 $V_O \simeq V_{GS}$ 時取得。電路須能在 $V_O$ 介於 $0.3\,\text{V}$ 至 $V_{DD}$ 間工作，且此範圍內 $I_O$ 的變化須限制在標稱值的 $10\%$ 以內。求所需的 $R$ 與元件尺寸。製程參數為 $\mu_n C_{ox} = 400\,\mu\text{A/V}^2$、$V'_A = 10\,\text{V}/\mu\text{m}$、$V_t = 0.5\,\text{V}$。
 
@@ -28,7 +28,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-4" title="Problem 8.4｜PMOS 電流源設計" type="exercise" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.4" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-4" title="Problem 8.4｜PMOS 電流源設計" type="homework" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.4" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 繪出 Fig. 8.1 電流源電路的 $p$ 通道對應版本，令 $Q_1$ 與 $Q_2$ 源極接至 $V_{DD}$。設 $V_{DD} = 1.3\,\text{V}$、$|V_t| = 0.4\,\text{V}$、$Q_1$ 與 $Q_2$ 匹配，且 $\mu_p C_{ox} = 80\,\mu\text{A/V}^2$。求元件 $W/L$ 比值與設定 $I_{\text{REF}}$ 的電阻值，使標稱輸出電流為 $50\,\mu\text{A}$，且電路在 $V_O$ 高達 $1.1\,\text{V}$ 時仍正常工作。忽略通道長度調變。
 
@@ -36,7 +36,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-5" title="Problem 8.5｜0.18-μm NMOS 電流鏡模擬與計算" type="exercise" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.5" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-5" title="Problem 8.5｜0.18-μm NMOS 電流鏡模擬與計算" type="homework" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.5" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 使用基本 NMOS 電流鏡實作電流源，參數為 $I_{\text{REF}} = 25\,\mu\text{A}$、$L_1 = L_2 = 0.54\,\mu\text{m}$、$W_1 = 1.74\,\mu\text{m}$、$W_2 = 4W_1$，採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ CMOS 製程參數。求 $V_{OV}$、$I_{O\text{nominal}}$、$V_{CS\min}$ 與 $R_o$；並求 $V_O = 0.2\,\text{V}$、$0.7\,\text{V}$、$1.2\,\text{V}$、$1.7\,\text{V}$ 時的 $I_O$。
 
@@ -44,7 +44,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-6" title="Problem 8.6｜電流導向電路分析" type="exercise" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.6" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-6" title="Problem 8.6｜電流導向電路分析" type="homework" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.6" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 對 Fig. P8.6 的電流導向（current-steering）電路，以 $I_{\text{REF}}$ 與元件 $W/L$ 比值表示輸出電流 $I_O$。
 
@@ -54,7 +54,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-7" title="Problem 8.7｜CMOS 電流導向電路設計" type="exercise" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.7" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-7" title="Problem 8.7｜CMOS 電流導向電路設計" type="homework" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.7" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** Fig. P8.7 的電流導向電路採用 $\mu_n C_{ox} = 400\,\mu\text{A/V}^2$、$\mu_p C_{ox} = 100\,\mu\text{A/V}^2$、$V_{tn} = 0.5\,\text{V}$、$V_{tp} = -0.5\,\text{V}$、$V'_{An} = 6\,\text{V}/\mu\text{m}$、$|V'_{Ap}| = 6\,\text{V}/\mu\text{m}$ 的 CMOS 製程。若所有元件 $L = 0.5\,\mu\text{m}$，設計電路使 $I_{\text{REF}} = 20\,\mu\text{A}$、$I_2 = 80\,\mu\text{A}$、$I_3 = I_4 = 50\,\mu\text{A}$、$I_5 = 100\,\mu\text{A}$。使用最小可能元件寬度，使電流源 $Q_2$ 能在汲極電壓高達 $+0.8\,\text{V}$ 時運作，電流槽 $Q_5$ 能在汲極電壓低至 $-0.8\,\text{V}$ 時運作。求所有元件寬度、$R$ 值，以及 $Q_2$ 與 $Q_5$ 的輸出電阻。
 
@@ -64,7 +64,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-8" title="Problem 8.8｜三電晶體 PMOS 電流鏡組合" type="exercise" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.8" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-8" title="Problem 8.8｜三電晶體 PMOS 電流鏡組合" type="homework" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.8" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 一個 PMOS 電流鏡由三顆 PMOS 電晶體組成，一顆接成二極體形式，兩顆作為輸出。所有電晶體均有 $|V_t| = 0.6\,\text{V}$、$k'_p = 100\,\mu\text{A/V}^2$、$L = 1.0\,\mu\text{m}$，但寬度分別為 $10\,\mu\text{m}$、$20\,\mu\text{m}$ 與 $40\,\mu\text{m}$。當二極體接法的電晶體由 $100\,\mu\text{A}$ 電流源供應時，可得到幾種不同的輸出電流？若改為兩顆接成二極體形式、第三顆作為輸出，重複上述分析，並列出每種可能輸入組合的輸出電流與所得的 $V_{SG}$。
 
@@ -72,7 +72,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-9" title="Problem 8.9｜基本 BJT 電流鏡分析" type="exercise" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.9" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-9" title="Problem 8.9｜基本 BJT 電流鏡分析" type="homework" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.9" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 考慮 Fig. 8.7 標稱電流轉移比為 1 的 BJT 電流鏡，電晶體參數為 $I_S = 6\times 10^{-18}\,\text{A}$、$\beta = 100$、$V_A = 35\,\text{V}$。當 $I_{\text{REF}} = 100\,\mu\text{A}$、$V_O = 2\,\text{V}$ 時求 $I_O$；並求輸出電阻，以及 $V_O$ 改變 $1.0\,\text{V}$ 時所造成之 $I_O$ 變化量。
 
@@ -80,7 +80,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-10" title="Problem 8.10｜Early 效應對 BJT 電流鏡的影響" type="exercise" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.10" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-10" title="Problem 8.10｜Early 效應對 BJT 電流鏡的影響" type="homework" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.10" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 考慮 Fig. 8.7 中 $Q_1$ 與 $Q_2$ 匹配且 $I_{\text{REF}} = 0.2\,\text{mA}$ 的基本 BJT 電流鏡。忽略有限 $\beta$ 效應，求 $V_O$ 由 $0.5\,\text{V}$ 變至 $3\,\text{V}$ 時 $I_O$ 的絕對變化量與百分比變化。Early 電壓為 $50\,\text{V}$。
 
@@ -88,7 +88,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-11" title="Problem 8.11｜BJT 電流鏡寬電流範圍特性" type="exercise" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.11" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-11" title="Problem 8.11｜BJT 電流鏡寬電流範圍特性" type="homework" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.11" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 考慮 Fig. 8.7 基本雙極性電流鏡，$Q_1$ 與 $Q_2$ 為相同元件且 $I_S = 10^{-17}\,\text{A}$。 (a) 假設電晶體 $\beta$ 非常高且忽略 Early 效應，求 $I_{\text{REF}}$ 由 $10\,\mu\text{A}$ 增至 $10\,\text{mA}$ 時 $V_{BE}$ 與 $I_O$ 的範圍（假設 $Q_2$ 保持主動區）。 (b) 考量有限 $\beta$ 效應求 $I_O$ 範圍；假設在 $0.1\,\text{mA}$ 至 $5\,\text{mA}$ 間 $\beta = 100$，在 $I_C \simeq 10\,\text{mA}$ 與 $I_C \simeq 10\,\mu\text{A}$ 時 $\beta = 50$。列出 $I_{\text{REF}} = 10\,\mu\text{A}$、$0.1\,\text{mA}$、$1\,\text{mA}$、$10\,\text{mA}$ 對應的 $I_O$。
 
@@ -96,7 +96,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-12" title="Problem 8.12｜不同面積比之 BJT 電流鏡" type="exercise" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.12" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-12" title="Problem 8.12｜不同面積比之 BJT 電流鏡" type="homework" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.12" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 考慮 Fig. 8.7 基本 BJT 電流鏡，其中 $Q_2$ 面積為 $Q_1$ 的 $m$ 倍。證明電流轉移比由 Eq. (8.19) 給出。若規定 $\beta$ 最小值為 $50$，且要求有限 $\beta$ 造成的誤差不超過 $10\%$，則最大可能的電流轉移比 $m$ 為何？
 
@@ -104,7 +104,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-13" title="Problem 8.13｜PNP 基本電流鏡" type="exercise" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.13" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-13" title="Problem 8.13｜PNP 基本電流鏡" type="homework" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.13" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 繪出 Fig. 8.7 基本電流鏡的 $pnp$ 版本電路。若 $pnp$ 電晶體的 $\beta = 50$ 且兩顆電晶體完全相同，忽略 Early 效應，求電流增益（轉移比）$I_O / I_{\text{REF}}$。
 
@@ -112,7 +112,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-14" title="Problem 8.14｜PNP 電流源設計" type="exercise" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.14" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-14" title="Problem 8.14｜PNP 電流源設計" type="homework" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.14" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** Fig. P8.14 的電流源電路使用一對匹配的 $pnp$ 電晶體，參數為 $I_S = 10^{-15}\,\text{A}$、$\beta = 50$、$|V_A| = 50\,\text{V}$。設計該電路使其在 $V_O = 1\,\text{V}$ 時提供 $I_O = 1\,\text{mA}$。求所需的 $I_{\text{REF}}$ 與 $R$ 值。電流源正常運作時 $V_O$ 的最大允許值為何？當 $V_O$ 由最大正值變至 $-5\,\text{V}$ 時，$I_O$ 的變化量為何？（提示：將 Eq. (8.21) 改寫為題中公式。）
 
@@ -122,7 +122,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-15" title="Problem 8.15｜多組 BJT 電流鏡直流節點分析" type="exercise" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.15" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-15" title="Problem 8.15｜多組 BJT 電流鏡直流節點分析" type="homework" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.15" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 求 Fig. P8.15 電路中所有節點的電壓與所有支路的電流。假設 $|V_{BE}| = 0.7\,\text{V}$ 且 $\beta = \infty$。
 
@@ -132,7 +132,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-16" title="Problem 8.16｜互補電流鏡直流分析" type="exercise" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.16" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-16" title="Problem 8.16｜互補電流鏡直流分析" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.16" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 對 Fig. P8.16 電路，令 $|V_{BE}| = 0.7\,\text{V}$、$\beta = \infty$。分別針對 (a) $R = 10\,\text{k}\Omega$ 與 (b) $R = 100\,\text{k}\Omega$，求 $I, V_1, V_2, V_3, V_4, V_5$。
 
@@ -142,7 +142,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-17" title="Problem 8.17｜多重電流鏡電路設計" type="exercise" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.17" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-17" title="Problem 8.17｜多重電流鏡電路設計" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.17" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 利用 Fig. 8.10 的概念，以 $\pm 3\,\text{V}$ 電源設計多重電流鏡電路，產生 $0.1\,\text{mA}$、$0.2\,\text{mA}$、$0.4\,\text{mA}$ 的供應電流（source currents）與 $0.3\,\text{mA}$、$0.5\,\text{mA}$、$1\,\text{mA}$ 的吸收電流（sink currents）。假設 BJT 的 $|V_{BE}| \simeq 0.7\,\text{V}$ 且 $\beta$ 很大。電路的總耗散功率為何？
 
@@ -150,7 +150,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-18" title="Problem 8.18｜電流傳輸器分析" type="exercise" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.18" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-18" title="Problem 8.18｜電流傳輸器分析" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.18" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** Fig. P8.18 電路稱為電流傳輸器（current conveyor）。 (a) 假設 Y 端接至電壓 $V$、電流 $I$ 強迫注入 X 端，且 Z 端接至使 $Q_5$ 保持主動區的電壓，證明流過 Y 端的電流等於 $I$、X 端電壓等於 $V$、流過 Z 端的電流等於 $I$（假設 $\beta$ 很大、對應電晶體匹配且全在主動區）。 (b) 若 Y 端接地，證明 X 端呈現虛接地。此時若 X 端經由 $10\,\text{k}\Omega$ 電阻接至 $+5\,\text{V}$ 電源，流過 Z 端的電流為何？
 
@@ -160,7 +160,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-19" title="Problem 8.19｜基極電流補償電流鏡" type="exercise" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.19" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-19" title="Problem 8.19｜基極電流補償電流鏡" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.19" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 對 Fig. 8.11 基極電流補償電流鏡，設三顆電晶體匹配且在 $V_{BE} = 0.7\,\text{V}$ 時集極電流為 $1\,\text{mA}$。當 $I_{\text{REF}} = 100\,\mu\text{A}$ 且 $\beta = 100$ 時，節點 $x$ 的電壓為何？若 $I_{\text{REF}}$ 增至 $1\,\text{mA}$，$V_x$ 改變多少？兩種情況下在 $V_O = V_X$ 時得到的 $I_O$ 各為何？分別給出實際與理想值的百分比誤差，以及維持正常電流源運作的最低輸出電壓。
 
@@ -168,7 +168,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-20" title="Problem 8.20｜多輸出基極電流補償鏡" type="exercise" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.20" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-20" title="Problem 8.20｜多輸出基極電流補償鏡" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.20" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 將 Fig. 8.11 電流鏡電路延伸為 $n$ 組輸出。求輸入至各輸出的電流轉移比 $I_O / I_{\text{REF}}$。若要求與理想值 1 的偏差控制在 $0.2\%$ 以內，對於 $\beta = 100$ 的 BJT，最大輸出組數為何？
 
@@ -176,7 +176,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-21" title="Problem 8.21｜補償電流鏡之輸入電阻" type="exercise" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.21" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-21" title="Problem 8.21｜補償電流鏡之輸入電阻" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.21" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 對 Fig. 8.11 基極電流補償電流鏡，證明參考電流源所見的增量輸入電阻約為 $2V_T / I_{\text{REF}}$，並求 $I_{\text{REF}} = 100\,\mu\text{A}$ 時的 $R_{\text{in}}$。（提示：$Q_3$ 的工作電流為 $I_{E3} = 2I_C / \beta$，以 T 模型取代各電晶體並忽略 $r_o$。）
 
@@ -184,7 +184,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-22" title="Problem 8.22｜MOS 電流鏡小訊號參數" type="exercise" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.22" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-22" title="Problem 8.22｜MOS 電流鏡小訊號參數" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.22" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** Fig. 8.12(a) 電流鏡的 MOSFET 通道長度均為 $0.5\,\mu\text{m}$，$W_1 = 5\,\mu\text{m}$、$W_2 = 30\,\mu\text{m}$、$\mu_n C_{ox} = 500\,\mu\text{A/V}^2$、$V'_A = 6\,\text{V}/\mu\text{m}$。若輸入偏壓電流為 $25\,\mu\text{A}$，求 $R_{\text{in}}$、$A_{is}$ 與 $R_o$。
 
@@ -192,7 +192,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-23" title="Problem 8.23｜MOS 電流鏡小訊號規格設計" type="exercise" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.23" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-23" title="Problem 8.23｜MOS 電流鏡小訊號規格設計" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.23" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** Fig. 8.12(a) 電流鏡的 MOSFET 通道長度相等，$\mu_n C_{ox} = 400\,\mu\text{A/V}^2$、$V'_A = 20\,\text{V}/\mu\text{m}$。若輸入偏壓電流為 $200\,\mu\text{A}$，求 $W_1, W_2, L$ 使標稱短路電流增益為 $4$、輸入電阻為 $500\,\Omega$、輸出電阻為 $20\,\text{k}\Omega$。由通道長度調變造成的電流轉移比預期誤差為何？
 
@@ -200,7 +200,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-24" title="Problem 8.24｜含電流鏡負載之 CS 放大器" type="exercise" source="Sedra/Smith 8e p.564–565 (PDF 594–595), Problem 8.24" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-24" title="Problem 8.24｜含電流鏡負載之 CS 放大器" type="homework" source="Sedra/Smith 8e p.564–565 (PDF 594–595), Problem 8.24" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** Fig. P8.24 顯示一個利用電流鏡 $Q_2\text{–}Q_3$ 的放大器。$Q_1$ 為共源極放大器，輸入為 $v_I = V_{GS} + v_i$。求輸出電壓 $v_O$ 的小訊號成分及小訊號電壓增益 $v_o / v_i$；另以 $g_{m2}$ 表示二極體接法電晶體 $Q_2$ 的小訊號電阻，求 $Q_1$ 汲極對地的總電阻與 CS 放大器 $Q_1$ 的電壓增益。忽略所有 $r_o$。
 
@@ -210,7 +210,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-25" title="Problem 8.25｜BJT 電流鏡小訊號模型分析" type="exercise" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.25" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-25" title="Problem 8.25｜BJT 電流鏡小訊號模型分析" type="homework" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.25" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 仿照 Section 8.2.5 分析 MOS 電流鏡的方式，分析 Fig. P8.25 的 BJT 電流鏡以求小訊號輸入電阻 $R_{\text{in}}$、短路電流增益 $A_{is} \equiv i_o / i_i$ 與輸出電阻 $R_o$。假設 $Q_1, Q_2$ 的 $\beta$ 相同，且 $Q_2$ 的 EBJ 面積為 $Q_1$ 的 $m$ 倍，$r_{o1} \gg 1/g_{m1}$。證明題中所列三式，並針對 $I = 0.1\,\text{mA}$、$m = 5$、$\beta = 100$、$V_A = 30\,\text{V}$ 計算數值。
 
@@ -220,7 +220,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-26" title="Problem 8.26｜二極體接法電晶體的小訊號電阻" type="exercise" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.26" topic="IC 偏壓與電流鏡">
+<PracticeCard id="elec-ch8-problem-8-26" title="Problem 8.26｜二極體接法電晶體的小訊號電阻" type="homework" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.26" topic="IC 偏壓與電流鏡">
 
 **中文題幹：** 求 Fig. P8.26 中每顆二極體接法電晶體的增量（小訊號）電阻。假設直流偏壓電流 $I = 0.2\,\text{mA}$。對 MOSFET 設 $k'_n = 400\,\mu\text{A/V}^2$、$W/L = 10$；忽略兩元件之 $r_o$。
 
@@ -230,7 +230,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-27" title="Problem 8.27｜CE 放大器小訊號參數表" type="exercise" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.27" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-27" title="Problem 8.27｜CE 放大器小訊號參數表" type="homework" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.27" topic="基本增益單元">
 
 **中文題幹：** 對 Fig. 8.13(b) 的 CE 放大器，當 $I = 20\,\mu\text{A}$、$200\,\mu\text{A}$ 與 $2\,\text{mA}$ 時求 $g_m, r_\pi, r_o, A_0$。假設 $\beta = 100$（隨 $I$ 不變）且 $V_A = 16\,\text{V}$，結果以表格呈現。
 
@@ -238,7 +238,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-28" title="Problem 8.28｜CE 放大器輸入電阻與整體增益" type="exercise" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.28" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-28" title="Problem 8.28｜CE 放大器輸入電阻與整體增益" type="homework" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.28" topic="基本增益單元">
 
 **中文題幹：** 考慮 Fig. 8.13(b) 的 CE 放大器，$I = 0.5\,\text{mA}$、$\beta = 200$、$V_A = 30\,\text{V}$。求 $R_{\text{in}}, A_{vo}, R_o$。若欲透過改變 $I$ 將 $R_{\text{in}}$ 提高為 5 倍（假設 $\beta$ 不變），需要多大的 $I$？新的 $A_{vo}$ 與 $R_o$ 為何？若放大器由 $R_{\text{sig}} = 10\,\text{k}\Omega$ 的訊號源驅動並接上 $200\,\text{k}\Omega$ 負載，求整體電壓增益 $v_o / v_{\text{sig}}$。
 
@@ -246,7 +246,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-29" title="Problem 8.29｜NMOS 本質增益與尺寸計算" type="exercise" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.29" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-29" title="Problem 8.29｜NMOS 本質增益與尺寸計算" type="homework" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.29" topic="基本增益單元">
 
 **中文題幹：** 某製程的 NMOS 電晶體參數為 $k'_n = 400\,\mu\text{A/V}^2$、$V'_A = 10\,\text{V}/\mu\text{m}$、$L = 0.4\,\mu\text{m}$，工作在 $V_{OV} = 0.2\,\text{V}$。求其本質增益。若需要 $1\,\text{mA/V}$ 的轉導，$I_D$ 與 $W$ 應為多少？
 
@@ -254,7 +254,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-30" title="Problem 8.30｜汲極電流對本質增益的影響" type="exercise" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.30" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-30" title="Problem 8.30｜汲極電流對本質增益的影響" type="homework" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.30" topic="基本增益單元">
 
 **中文題幹：** 某 NMOS 電晶體在 $I_D = 100\,\mu\text{A}$ 時本質增益為 $40\,\text{V/V}$。求 $I_D = 25\,\mu\text{A}$ 與 $I_D = 400\,\mu\text{A}$ 時的本質增益，以及各電流下 $g_m$ 相較於 $100\,\mu\text{A}$ 時的倍率變化。
 
@@ -262,7 +262,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-31" title="Problem 8.31｜指定本質增益與轉導的 NMOS 設計" type="exercise" source="Sedra/Smith 8e p.565–566 (PDF 595–596), Problem 8.31" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-31" title="Problem 8.31｜指定本質增益與轉導的 NMOS 設計" type="homework" source="Sedra/Smith 8e p.565–566 (PDF 595–596), Problem 8.31" topic="基本增益單元">
 
 **中文題幹：** 某 $0.18\,\mu\text{m}$ 製程 NMOS 的 $k'_n = 400\,\mu\text{A/V}^2$、$V'_A = 5\,\text{V}/\mu\text{m}$。要求本質增益為 $25\,\text{V/V}$ 且 $g_m = 1\,\text{mA/V}$。若採用 $V_{OV} = 0.2\,\text{V}$，求所需的 $L, W/L$ 與偏壓電流 $I$。
 
@@ -270,7 +270,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-32" title="Problem 8.32｜PMOS 電流源負載 CS 放大器" type="exercise" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.32" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-32" title="Problem 8.32｜PMOS 電流源負載 CS 放大器" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.32" topic="基本增益單元">
 
 **中文題幹：** 繪出使用 PMOS 作為放大元件之電流源負載 CS 放大器電路（假設只有單一 $+1.8\,\text{V}$ 直流電源）。若電晶體工作在 $|V_{OV}| = 0.3\,\text{V}$，汲極允許的最高瞬時電壓為何？
 
@@ -278,7 +278,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-33" title="Problem 8.33｜NMOS 與 NPN 轉導比較" type="exercise" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.33" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-33" title="Problem 8.33｜NMOS 與 NPN 轉導比較" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.33" topic="基本增益單元">
 
 **中文題幹：** 一個過驅動電壓為 $0.25\,\text{V}$ 的 NMOS 電晶體，要求其 $g_m$ 等於工作在 $I_C = 50\,\mu\text{A}$ 的 $npn$ 電晶體。$I_D$ 應為多少？所實現的 $g_m$ 為何？
 
@@ -286,7 +286,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-34" title="Problem 8.34｜0.13-μm NMOS 參數計算" type="exercise" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.34" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-34" title="Problem 8.34｜0.13-μm NMOS 參數計算" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.34" topic="基本增益單元">
 
 **中文題幹：** 某 $L = 0.5\,\mu\text{m}$ 的 NMOS 採用 Appendix K Table K.1 之 $0.13\,\mu\text{m}$ 製程，工作在 $V_{OV} = 0.15\,\text{V}$、$I_D = 50\,\mu\text{A}$。求 $g_m, r_o, A_0$ 以及所需寬度 $W$。
 
@@ -294,7 +294,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-35" title="Problem 8.35｜0.18-μm NMOS 參數計算" type="exercise" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.35" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-35" title="Problem 8.35｜0.18-μm NMOS 參數計算" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.35" topic="基本增益單元">
 
 **中文題幹：** 某 $L = 0.54\,\mu\text{m}$ 的 NMOS 採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ 製程，工作在 $I_D = 200\,\mu\text{A}$、$V_{OV} = 0.2\,\text{V}$。求 $g_m, r_o, A_0$ 以及寬度 $W$。
 
@@ -302,7 +302,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-36" title="Problem 8.36｜BJT 與 MOSFET 基本增益單元比較表" type="exercise" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.36" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-36" title="Problem 8.36｜BJT 與 MOSFET 基本增益單元比較表" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.36" topic="基本增益單元">
 
 **中文題幹：** 填入下表。BJT 設 $\beta = 100, V_A = 40\,\text{V}$；MOSFET 設 $\mu_n C_{ox} = 400\,\mu\text{A/V}^2, W/L = 40, V_A = 10\,\text{V}$。比較 $I_C$ 或 $I_D$ 為 $1\,\text{mA}$ 與 $0.5\,\text{mA}$ 時的 $g_m (\text{mA/V})$、$r_o (\text{k}\Omega)$、$A_0 (\text{V/V})$ 與 $R_{\text{in}} (\text{k}\Omega)$。
 
@@ -317,7 +317,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-37" title="Problem 8.37｜指定本質增益求偏壓電流" type="exercise" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.37" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-37" title="Problem 8.37｜指定本質增益求偏壓電流" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.37" topic="基本增益單元">
 
 **中文題幹：** 某 CS 放大器使用 $L = 0.54\,\mu\text{m}$、$W/L = 10$ 的 NMOS，採用 $\mu_n C_{ox} = 400\,\mu\text{A/V}^2$、$V'_A = 5\,\text{V}/\mu\text{m}$ 的 $0.18\,\mu\text{m}$ CMOS 製程。欲使 $A_0 = 20\,\text{V/V}$，電晶體偏壓電流為何？
 
@@ -325,7 +325,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-38" title="Problem 8.38｜不同汲極電流下之轉導與本質增益" type="exercise" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.38" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-38" title="Problem 8.38｜不同汲極電流下之轉導與本質增益" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.38" topic="基本增益單元">
 
 **中文題幹：** 某 CS 放大器使用 $L = 0.36\,\mu\text{m}$、$W/L = 10$ 的 NMOS，採用 $\mu_n C_{ox} = 400\,\mu\text{A/V}^2$、$V'_A = 5\,\text{V}/\mu\text{m}$ 的 $0.18\,\mu\text{m}$ CMOS 製程。求 $I_D = 20\,\mu\text{A}$、$200\,\mu\text{A}$ 與 $2\,\text{mA}$ 時的 $g_m$ 與 $A_0$。
 
@@ -333,7 +333,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-39" title="Problem 8.39｜0.18-μm NMOS 設計與操作點權衡" type="exercise" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.39" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-39" title="Problem 8.39｜0.18-μm NMOS 設計與操作點權衡" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.39" topic="基本增益單元">
 
 **中文題幹：** 某 NMOS 採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ 製程，通道長度為最小值的兩倍，工作於 $V_{OV} = 0.25\,\text{V}$ 與 $I_D = 10\,\mu\text{A}$。 (a) 求 $g_m, r_o, A_0$。 (b) 若 $I_D$ 增至 $100\,\mu\text{A}$，求 $V_{OV}, g_m, r_o, A_0$。 (c) 若重新設計 $W$ 使在 $I_D = 100\,\mu\text{A}$ 時仍為 $V_{OV} = 0.25\,\text{V}$，求 $g_m, r_o, A_0$。 (d) 若將 (c) 的元件操作在 $10\,\mu\text{A}$，求 $V_{OV}, g_m, r_o, A_0$。 (e) 哪種設計與操作條件分別得到最低與最高的 $A_0$？若這兩種情況維持 $W/L$ 不變而將 $L$ 放大 10 倍，增益各為何？
 
@@ -341,7 +341,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-40" title="Problem 8.40｜NMOS 寬度與本質增益計算" type="exercise" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.40" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-40" title="Problem 8.40｜NMOS 寬度與本質增益計算" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.40" topic="基本增益單元">
 
 **中文題幹：** 某 CMOS 製程的 $k'_n = 400\,\mu\text{A/V}^2$、$V'_A = 6\,\text{V}/\mu\text{m}$。NMOS 通道長度為 $0.5\,\mu\text{m}$，過驅動電壓為 $0.15\,\text{V}$。求 $A_0$；若欲在 $I_D = 50\,\mu\text{A}$ 下工作，所需寬度 $W$ 與 $g_m, r_o$ 各為何？
 
@@ -349,7 +349,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-41" title="Problem 8.41｜0.13-μm CMOS 放大器設計" type="exercise" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.41" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-41" title="Problem 8.41｜0.13-μm CMOS 放大器設計" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.41" topic="基本增益單元">
 
 **中文題幹：** Fig. 8.15(a) 電路採用 Appendix K Table K.1 之 $0.13\,\mu\text{m}$ CMOS 製程，$V_{DD} = 1.3\,\text{V}$。兩顆電晶體的 $L = 0.4\,\mu\text{m}$，工作於 $I_D = 100\,\mu\text{A}$ 與 $|V_{OV}| = 0.15\,\text{V}$。求所需的 $V_G, (W/L)_1, (W/L)_2$ 與 $A_v$。
 
@@ -357,7 +357,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-42" title="Problem 8.42｜指定增益的 0.18-μm CMOS 放大器設計" type="exercise" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.42" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-42" title="Problem 8.42｜指定增益的 0.18-μm CMOS 放大器設計" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.42" topic="基本增益單元">
 
 **中文題幹：** Fig. 8.15(a) 電路採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ CMOS 製程，$V_{DD} = 1.8\,\text{V}$。設計電路以獲得電壓增益 $A_v = -20\,\text{V/V}$；兩元件使用相同通道長度 $L$，工作於 $I = 100\,\mu\text{A}$ 與 $|V_{OV}| = 0.2\,\text{V}$。求 $V_G, L, (W/L)_1, (W/L)_2$。
 
@@ -365,7 +365,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-43" title="Problem 8.43｜兩級串接 CS 放大器" type="exercise" source="Sedra/Smith 8e p.566–567 (PDF 596–597), Problem 8.43" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-43" title="Problem 8.43｜兩級串接 CS 放大器" type="homework" source="Sedra/Smith 8e p.566–567 (PDF 596–597), Problem 8.43" topic="基本增益單元">
 
 **中文題幹：** Fig. P8.43 顯示一個由兩級共源極串接而成的 IC MOS 放大器。假設 $V_{An} = |V_{Ap}|$，且偏壓電流源輸出電阻等於 $Q_1, Q_2$ 的輸出電阻，以 $Q_1, Q_2$ 的 $g_m$ 與 $r_o$ 推導整體電壓增益表示式。若 $Q_1, Q_2$ 工作於相等的 $|V_{OV}|$，且 $|V_A| = 4\,\text{V}$、目標增益為 $300\,\text{V/V}$，求所需的 $|V_{OV}|$。
 
@@ -375,7 +375,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-44" title="Problem 8.44｜回授偏壓 CS 放大器分析" type="exercise" source="Sedra/Smith 8e p.567 (PDF 597), Problem 8.44" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-44" title="Problem 8.44｜回授偏壓 CS 放大器分析" type="homework" source="Sedra/Smith 8e p.567 (PDF 597), Problem 8.44" topic="基本增益單元">
 
 **中文題幹：** Fig. P8.44 中的 NMOS 參數為 $V_t = 0.5\,\text{V}$、$k'_n W/L = 2\,\text{mA/V}^2$、$V_A = 20\,\text{V}$。 (a) 忽略回授網路直流電流與通道長度調變求 $V_{GS}$，再求回授網路直流電流與 $V_{DS}$，並驗證忽略該電流的合理性。 (b) 求小訊號電壓增益 $v_o / v_i$、電晶體維持飽和時最大輸出正弦波峰值及對應輸入訊號。 (c) 求小訊號輸入電阻 $R_{\text{in}}$。
 
@@ -385,7 +385,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-45" title="Problem 8.45｜CMOS 主動負載放大器與電阻負載比較" type="exercise" source="Sedra/Smith 8e p.567 (PDF 597), Problem 8.45" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-45" title="Problem 8.45｜CMOS 主動負載放大器與電阻負載比較" type="homework" source="Sedra/Smith 8e p.567 (PDF 597), Problem 8.45" topic="基本增益單元">
 
 **中文題幹：** Fig. 8.16(a) 的 CMOS 放大器採用 Appendix K Table K.1 之 $0.13\,\mu\text{m}$ 製程，所有電晶體 $L = 0.4\,\mu\text{m}$、$V_{OV} = 0.15\,\text{V}$、$I_{\text{REF}} = 100\,\mu\text{A}$、$V_{DD} = 1.3\,\text{V}$。 (a) 求 $v_I$ 直流分量與各電晶體 $W/L$ 比值。 (b) 求小訊號電壓增益。 (c) 求近似線性操作下允許的輸出訊號擺幅範圍。 (d) 若將電流源負載改為 Fig. 8.16(b) 中接至 $V'_{DD}$ 的電阻 $R_D$，求使 $I_D$、電壓增益與輸出擺幅維持不變的 $R_D$ 與 $V'_{DD}$。
 
@@ -393,7 +393,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-46" title="Problem 8.46｜指定增益與輸出電阻之 CMOS 放大器設計" type="exercise" source="Sedra/Smith 8e p.567 (PDF 597), Problem 8.46" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-46" title="Problem 8.46｜指定增益與輸出電阻之 CMOS 放大器設計" type="homework" source="Sedra/Smith 8e p.567 (PDF 597), Problem 8.46" topic="基本增益單元">
 
 **中文題幹：** 考慮 Fig. 8.16(a) 的 CMOS 放大器，製程參數為 $k'_n = 4k'_p = 400\,\mu\text{A/V}^2$、$|V_t| = 0.5\,\text{V}$、$|V_A| = 5\,\text{V}$。求 $I_{\text{REF}}$ 與 $(W/L)_1$ 使電壓增益為 $-20\,\text{V/V}$、輸出電阻為 $50\,\text{k}\Omega$。若 $Q_2$ 與 $Q_3$ 匹配且與 $Q_1$ 工作於相同過驅動電壓，其 $W/L$ 比值為何？
 
@@ -401,7 +401,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-47" title="Problem 8.47｜0.13-μm CMOS 放大器擺幅與增益設計" type="exercise" source="Sedra/Smith 8e p.567 (PDF 597), Problem 8.47" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-47" title="Problem 8.47｜0.13-μm CMOS 放大器擺幅與增益設計" type="homework" source="Sedra/Smith 8e p.567 (PDF 597), Problem 8.47" topic="基本增益單元">
 
 **中文題幹：** 利用 Appendix K Table K.1 之 $0.13\,\mu\text{m}$ 製程設計 Fig. 8.16(a) CMOS 放大器（$V_{DD} = 1.3\,\text{V}$）。輸出電壓須能擺幅至距電源軌約 $0.2\,\text{V}$（即 $0.2\,\text{V}$ 至 $1.1\,\text{V}$），電壓增益約 $10\,\text{V/V}$，直流偏壓電流 $50\,\mu\text{A}$，所有元件通道長度相同且為 $0.13\,\mu\text{m}$ 的整數倍。求所需 $L$、$W/L$ 比值及實際增益；若增益須提高為 2 倍，新的 $L$ 與總閘極面積增幅為何？
 
@@ -409,7 +409,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-48" title="Problem 8.48｜CMOS 反相放大器分析" type="exercise" source="Sedra/Smith 8e p.567–568 (PDF 597–598), Problem 8.48" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-48" title="Problem 8.48｜CMOS 反相放大器分析" type="homework" source="Sedra/Smith 8e p.567–568 (PDF 597–598), Problem 8.48" topic="基本增益單元">
 
 **中文題幹：** Fig. P8.48 中的 MOSFET 匹配，$k'_n(W/L)_1 = k'_p(W/L)_2 = 1\,\text{mA/V}^2$、$|V_t| = 0.5\,\text{V}$、$R = 1\,\text{M}\Omega$。 (a) 當 G 與 D 開路時求 $I_{D1}, I_{D2}$。 (b) 設 $r_o = \infty$，求 G 至 D 的電壓增益。 (c) 考慮有限 $r_o$（$|V_A| = 20\,\text{V}$），求 G 至 D 的電壓增益與 G 端輸入電阻。 (d) 若 G 端經大耦合電容由內阻 $20\,\text{k}\Omega$ 的訊號源 $v_{\text{sig}}$ 驅動，求 $v_d / v_{\text{sig}}$。 (e) $Q_1, Q_2$ 維持飽和區時輸出訊號範圍為何？
 
@@ -419,7 +419,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-49" title="Problem 8.49｜主動負載 CE 放大器分析" type="exercise" source="Sedra/Smith 8e p.568 (PDF 598), Problem 8.49" topic="基本增益單元">
+<PracticeCard id="elec-ch8-problem-8-49" title="Problem 8.49｜主動負載 CE 放大器分析" type="homework" source="Sedra/Smith 8e p.568 (PDF 598), Problem 8.49" topic="基本增益單元">
 
 **中文題幹：** Fig. P8.49 中 $Q_1$ 操作為 CE 放大器，由電流鏡 $Q_2\text{–}Q_3$ 的輸出電晶體 $Q_2$ 提供主動負載（$Q_1$ 偏壓電路未繪出）。 (a) 忽略 $Q_2, Q_3$ 基極電流，假設 $V_{BE} \simeq 0.7\,\text{V}$ 且 $Q_2$ 面積為 $Q_3$ 的 5 倍，求 $I$。 (b) 若 $Q_1, Q_2$ 的 $|V_A| = 20\,\text{V}$，求 $r_{o1}, r_{o2}$ 與 $Q_1$ 集極總電阻。 (c) 假設 $\beta_1 = 50$，求 $r_{\pi 1}, g_{m1}$。 (d) 求 $R_{\text{in}}, A_v, R_o$。
 

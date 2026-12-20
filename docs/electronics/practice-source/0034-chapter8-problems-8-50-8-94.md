@@ -4,7 +4,7 @@
 
 > 本頁依 Sedra & Smith《Microelectronic Circuits》第 8 版第八章（Building Blocks of Integrated-Circuit Amplifiers）原文整理，提供繁體中文與英文雙語題幹，並內嵌教材裁切之電路圖（`Figure P8.x`）。
 
-<PracticeCard id="elec-ch8-problem-8-50" title="Problem 8.50｜共閘極放大器電流緩衝特性" type="exercise" source="Sedra/Smith 8e p.568 (PDF 598), Problem 8.50" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-50" title="Problem 8.50｜共閘極放大器電流緩衝特性" type="homework" source="Sedra/Smith 8e p.568 (PDF 598), Problem 8.50" topic="CG 與 CB 放大器">
 
 **中文題幹：** 對 Fig. 8.18 的 CG 放大器，設 $g_m = 2\,\text{mA/V}$、$r_o = 20\,\text{k}\Omega$、$R_s = 20\,\text{k}\Omega$、$R_L = 840\,\text{k}\Omega$。求 $R_{\text{in}}, A_{is}, R_{\text{out}}$。若將訊號源轉為戴維寧等效形式（$v_o = i_o R_L$、$v_{\text{sig}} = i_{\text{sig}} R_s$），求電壓增益 $v_o / v_{\text{sig}}$。
 
@@ -12,7 +12,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-51" title="Problem 8.51｜CG 放大器負載靈敏度分析" type="exercise" source="Sedra/Smith 8e p.568 (PDF 598), Problem 8.51" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-51" title="Problem 8.51｜CG 放大器負載靈敏度分析" type="homework" source="Sedra/Smith 8e p.568 (PDF 598), Problem 8.51" topic="CG 與 CB 放大器">
 
 **中文題幹：** (a) 對 Fig. 8.18(a) 的 CG 放大器，證明電流增益 $i_o / i_{\text{sig}} = R_s / (R_s + R_{\text{in}})$。 (b) 當 $g_m = 2\,\text{mA/V}$、$r_o = 20\,\text{k}\Omega$、$R_s = 20\,\text{k}\Omega$、$R_L = 20\,\text{k}\Omega$ 時求電流增益。 (c) 若 $R_L$ 加倍（增加 $100\%$），求電流增益的百分比變化。 (d) 若 $R_L$ 由 $20\,\text{k}\Omega$ 增至 $200\,\text{k}\Omega$（增加 $900\%$），求電流增益變化。 (e) 依據 (c) 與 (d) 的結果評論 CG 電路作為電流緩衝器的表現。
 
@@ -20,7 +20,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-52" title="Problem 8.52｜CG 緩衝級通道長度設計" type="exercise" source="Sedra/Smith 8e p.568 (PDF 598), Problem 8.52" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-52" title="Problem 8.52｜CG 緩衝級通道長度設計" type="homework" source="Sedra/Smith 8e p.568 (PDF 598), Problem 8.52" topic="CG 與 CB 放大器">
 
 **中文題幹：** 一個 CG 級需要將 $25\,\text{k}\Omega$ 訊號源連接至 $1\,\text{M}\Omega$ 負載，且 CG 電晶體須提供等於負載電阻的輸出電阻。電晶體的本質增益約需多大？若製程提供 $V'_A = 5\,\text{V}/\mu\text{m}$ 且電晶體操作於 $V_{OV} = 0.15\,\text{V}$，求所需通道長度。
 
@@ -28,7 +28,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-53" title="Problem 8.53｜源極退化 NMOS 電流源設計" type="exercise" source="Sedra/Smith 8e p.568 (PDF 598), Problem 8.53" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-53" title="Problem 8.53｜源極退化 NMOS 電流源設計" type="homework" source="Sedra/Smith 8e p.568 (PDF 598), Problem 8.53" topic="CG 與 CB 放大器">
 
 **中文題幹：** 設計 Fig. P8.53 的電流源，使其提供 $0.2\,\text{mA}$ 電流且輸出電阻為 $500\,\text{k}\Omega$。電晶體參數為 $V_A = 20\,\text{V}$、$V_t = 0.5\,\text{V}$。設 $V_{OV} = 0.2\,\text{V}$，求 $R_S$ 與 $V_{\text{BIAS}}$。
 
@@ -38,7 +38,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-54" title="Problem 8.54｜含源極電阻之電流鏡輸出電阻" type="exercise" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.54" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-54" title="Problem 8.54｜含源極電阻之電流鏡輸出電阻" type="homework" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.54" topic="CG 與 CB 放大器">
 
 **中文題幹：** Fig. P8.54 顯示在匹配電流鏡兩電晶體的源極加入相等電阻 $R_s$ 以提高輸出電阻。若 $Q_2$ 操作於 $g_m = 2\,\text{mA/V}$、$V_A = 5\,\text{V}$，且 $R_s$ 上的最大允許直流壓降為 $0.2\,\text{V}$，求電流源可達到的最大輸出電阻（假設共閘極節點電壓近似恆定）。
 
@@ -48,7 +48,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-55" title="Problem 8.55｜主動負載共閘極放大器完整分析" type="exercise" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.55" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-55" title="Problem 8.55｜主動負載共閘極放大器完整分析" type="homework" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.55" topic="CG 與 CB 放大器">
 
 **中文題幹：** 在 Fig. P8.55 的共閘極放大器電路中，$Q_2$ 與 $Q_3$ 匹配，$k'_n(W/L)_n = k'_p(W/L)_p = 8\,\text{mA/V}^2$，所有電晶體均有 $|V_t| = 0.5\,\text{V}$、$|V_A| = 5\,\text{V}$，$v_{\text{sig}}$ 為無直流成分的小正弦波。 (a) 忽略 $V_A$，求 $Q_1$ 直流汲極電流與所需 $V_{\text{BIAS}}$。 (b) 求 $g_{m1}$ 與所有電晶體的 $r_o$。 (c) 求 $R_{\text{in}}$。 (d) 求 $R_{\text{out}}$。 (e) 計算 $v_o / v_i$ 與 $v_o / v_{\text{sig}}$。 (f) $Q_1, Q_2$ 維持飽和區時 $v_{\text{sig}}$ 最大峰對峰值為何？
 
@@ -58,7 +58,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-56" title="Problem 8.56｜共基極放大器電流緩衝特性" type="exercise" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.56" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-56" title="Problem 8.56｜共基極放大器電流緩衝特性" type="homework" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.56" topic="CG 與 CB 放大器">
 
 **中文題幹：** 對 Fig. 8.25 的 CB 放大器，設電晶體偏壓於 $I_C = 0.1\,\text{mA}$、$\beta = 100$、$V_A = 20\,\text{V}$，訊號源電阻 $R_e = 25\,\text{k}\Omega$，負載電阻 $R_L = 1\,\text{M}\Omega$（由電流源實作）。求 $R_{\text{in}}, A_{is}, R_{\text{out}}$。若將訊號源轉為戴維寧等效形式（$v_o = i_o R_L$、$v_{\text{sig}} = i_{\text{sig}} R_e$），求電壓增益 $v_o / v_{\text{sig}}$。
 
@@ -66,7 +66,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-57" title="Problem 8.57｜CB 放大器負載靈敏度分析" type="exercise" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.57" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-57" title="Problem 8.57｜CB 放大器負載靈敏度分析" type="homework" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.57" topic="CG 與 CB 放大器">
 
 **中文題幹：** (a) 對 Fig. 8.25 的 CB 放大器，利用 Fig. 8.25(b) 等效電路推導電流增益 $i_o / i_{\text{sig}}$ 表示式。 (b) 對 $g_m = 5\,\text{mA/V}$、$r_o = 200\,\text{k}\Omega$、$\beta = 100$、$R_e = 20\,\text{k}\Omega$、$R_L = 200\,\text{k}\Omega$ 求電流增益。 (c) 若 $R_L$ 加倍（增加 $100\%$），求電流增益的百分比變化。 (d) 若 $R_L$ 由 $200\,\text{k}\Omega$ 增至 $2\,\text{M}\Omega$（增加 $900\%$），求電流增益變化。 (e) 評論 CB 電路作為電流緩衝器的效能。
 
@@ -74,7 +74,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-58" title="Problem 8.58｜CB 放大器輸入電阻加倍條件" type="exercise" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.58" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-58" title="Problem 8.58｜CB 放大器輸入電阻加倍條件" type="homework" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.58" topic="CG 與 CB 放大器">
 
 **中文題幹：** 負載電阻 $R_L$ 為多少時，會使 CB 放大器的輸入電阻大約等於 $r_e$ 的兩倍？
 
@@ -82,7 +82,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-59" title="Problem 8.59｜BJT 射極退化電流源" type="exercise" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.59" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-59" title="Problem 8.59｜BJT 射極退化電流源" type="homework" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.59" topic="CG 與 CB 放大器">
 
 **中文題幹：** 對 Fig. P8.59 的定電流源電路，求集極電流 $I$ 與輸出電阻。BJT 參數為 $\beta = 100$、$V_{BE} = 0.7\,\text{V}$、$V_A = 25\,\text{V}$。若集極電壓在主動區內改變 $2\,\text{V}$，對應的集極電流變化量為何？
 
@@ -92,7 +92,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-60" title="Problem 8.60｜射極電阻電流源輸出電阻與電流關係" type="exercise" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.60" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-60" title="Problem 8.60｜射極電阻電流源輸出電阻與電流關係" type="homework" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.60" topic="CG 與 CB 放大器">
 
 **中文題幹：** 考慮 Fig. P8.59 具一般射極電阻 $R_e$ 的定電流源，設 $\beta = 100$、$V_A = 25\,\text{V}$、$V_{BE} = 0.7\,\text{V}$。利用近似式 $R_o \simeq (g_m r_o)(R_e \parallel r_\pi)$ 建立 $R_o$ 與 $I$ 的關係，並求 $I = 0.1\,\text{mA}$、$0.2\,\text{mA}$、$0.5\,\text{mA}$、$1\,\text{mA}$ 時的輸出電阻與所需 $R_e$。
 
@@ -100,7 +100,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-61" title="Problem 8.61｜CE 放大器射極退化輸出電阻倍率" type="exercise" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.61" topic="CG 與 CB 放大器">
+<PracticeCard id="elec-ch8-problem-8-61" title="Problem 8.61｜CE 放大器射極退化輸出電阻倍率" type="homework" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.61" topic="CG 與 CB 放大器">
 
 **中文題幹：** 在 CE BJT 放大器的射極接上電阻 $R_e$，求使輸出電阻分別提升 (a) 5 倍、(b) 10 倍、(c) 50 倍所需的 $R_e$ 值。輸出電阻最多能提升幾倍？在什麼 $R_e$ 下達成？假設 BJT 的 $\beta = 100$ 且偏壓於 $I_C = 0.2\,\text{mA}$。
 
@@ -108,7 +108,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-62" title="Problem 8.62｜MOS 疊接放大器輸出電阻倍增" type="exercise" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.62" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-62" title="Problem 8.62｜MOS 疊接放大器輸出電阻倍增" type="homework" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.62" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 在 MOS 疊接（cascode）放大器中，疊接電晶體須將輸出電阻提高為 20 倍。若其操作於 $V_{OV} = 0.2\,\text{V}$，$V_A$ 必須為多少？若製程規定 $V'_A = 4\,\text{V}/\mu\text{m}$，通道長度應為多少？
 
@@ -116,7 +116,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-63" title="Problem 8.63｜理想負載 MOS 疊接放大器開路增益" type="exercise" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.63" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-63" title="Problem 8.63｜理想負載 MOS 疊接放大器開路增益" type="homework" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.63" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** Fig. 8.28(a) 的疊接放大器使用兩顆相同電晶體，$V_A = 3\,\text{V}$、$V_{OV} = 0.15\,\text{V}$。求實現的開路電壓增益。
 
@@ -124,7 +124,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-64" title="Problem 8.64｜PMOS 疊接電流源品質因數" type="exercise" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.64" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-64" title="Problem 8.64｜PMOS 疊接電流源品質因數" type="homework" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.64" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 對 Fig. 8.30 的疊接電流源，證明若兩顆電晶體相同，則 $I R_o = 2 |V_A|^2 / |V_{OV}|$。若電晶體的 $|V_A| = 3\,\text{V}$、$|V_{OV}| = 0.15\,\text{V}$、$\mu_p C_{ox} = 100\,\mu\text{A/V}^2$，分別求 (a) $I = 50\,\mu\text{A}$ 與 (b) $I = 200\,\mu\text{A}$ 所需的 $W/L$ 與實現的輸出電阻（假設 $V_{SD}$ 為最小需求值 $|V_{OV}|$）。
 
@@ -132,7 +132,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-65" title="Problem 8.65｜疊接電流源尺寸與增益權衡表" type="exercise" source="Sedra/Smith 8e p.570–571 (PDF 600–601), Problem 8.65" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-65" title="Problem 8.65｜疊接電流源尺寸與增益權衡表" type="homework" source="Sedra/Smith 8e p.570–571 (PDF 600–601), Problem 8.65" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 對 Fig. 8.30 的疊接電流源，證明 $IR_o = \dfrac{2|V'_A|^2}{|V_{OV}|} L^2$。考慮 $|V'_A| = 5\,\text{V}/\mu\text{m}$、$|V_{OV}| = 0.2\,\text{V}$ 的 $0.18\,\mu\text{m}$ 製程，計算 $L = L_{\min}, 2L_{\min}, 3L_{\min}$ 三種情況的 $IR_o$，並完成比較表（$I = 0.01, 0.1, 1.0\,\text{mA}$）。 (a) 各電流下增加 $L$ 提升 $R_o, A_v$ 的代價為何？ (b) 各 $L$ 下增加 $I$ 的好處與代價為何？ (c) 比較最大面積與最小面積電路的效能。
 
@@ -140,7 +140,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-66" title="Problem 8.66｜0.13-μm 疊接放大器設計" type="exercise" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.66" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-66" title="Problem 8.66｜0.13-μm 疊接放大器設計" type="homework" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.66" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 設計 Fig. 8.28(a) 疊接放大器，以獲得 $g_{m1} = 3\,\text{mA/V}$ 與 $R_o = 150\,\text{k}\Omega$（採用 Appendix K Table K.1 之 $0.13\,\mu\text{m}$ 製程）。求 $L, W/L, V_{G2}, I$（兩電晶體相同且 $V_{OV} = 0.15\,\text{V}$），並為最大負向輸出擺幅進行設計；求最低允許輸出電壓。
 
@@ -148,7 +148,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-67" title="Problem 8.67｜寬擺幅 PMOS 疊接電流源設計" type="exercise" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.67" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-67" title="Problem 8.67｜寬擺幅 PMOS 疊接電流源設計" type="homework" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.67" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 設計 Fig. 8.30 電路以提供 $100\,\mu\text{A}$ 輸出電流（$V_{DD} = 1.3\,\text{V}$）。PMOS 電晶體相同，參數為 $\mu_p C_{ox} = 128\,\mu\text{A/V}^2$、$V_{tp} = -0.4\,\text{V}$、$|V_A| = 3\,\text{V}$。要求輸出具最大可能擺幅且 $|V_{OV}| = 0.15\,\text{V}$；求各電晶體 $W/L$ 比值、$V_{G3}, V_{G4}$、最高允許輸出電壓與 $R_o$。
 
@@ -156,7 +156,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-68" title="Problem 8.68｜CMOS 疊接放大器完整參數計算" type="exercise" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.68" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-68" title="Problem 8.68｜CMOS 疊接放大器完整參數計算" type="homework" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.68" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** Fig. 8.31 疊接放大器操作於 $0.2\,\text{mA}$，所有元件 $|V_{OV}| = 0.25\,\text{V}$ 且 $|V_A| = 4\,\text{V}$。求 $g_{m1}$、放大器輸出電阻 $R_{on}$、電流源輸出電阻 $R_{op}$、總輸出電阻 $R_o$ 與電壓增益 $A_v$。
 
@@ -164,7 +164,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-69" title="Problem 8.69｜0.18-μm CMOS 疊接放大器設計" type="exercise" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.69" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-69" title="Problem 8.69｜0.18-μm CMOS 疊接放大器設計" type="homework" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.69" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 設計 Fig. 8.31 CMOS 疊接放大器，規格為 $g_{m1} = 1\,\text{mA/V}$、$A_v = -280\,\text{V/V}$。採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ 製程，所有元件通道長度 $L$ 相同且 $|V_{OV}| = 0.2\,\text{V}$。求所需的 $L, I$ 及四顆電晶體的 $W/L$ 比值（決定 $W/L$ 時忽略 Early 效應）。
 
@@ -172,7 +172,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-70" title="Problem 8.70｜疊接電晶體的屏蔽效應" type="exercise" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.70" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-70" title="Problem 8.70｜疊接電晶體的屏蔽效應" type="homework" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.70" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 疊接電晶體可視為保護輸入電晶體免於輸出電壓變動的「屏蔽層」。考慮 Fig. P8.70：將輸入接地（$v_i = 0$），在輸出施加小變動 $v_x$，並以 $v_y$ 表示 $Q_1$ 汲極的電壓變動。求 $v_y$ 比 $v_x$ 小了幾倍？
 
@@ -182,7 +182,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-71" title="Problem 8.71｜CMOS 疊接放大器過驅動電壓與擺幅" type="exercise" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.71" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-71" title="Problem 8.71｜CMOS 疊接放大器過驅動電壓與擺幅" type="homework" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.71" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 考慮 Fig. 8.31 疊接放大器，$V_I = 0.6\,\text{V}$、$V_{G2} = 0.9\,\text{V}$、$V_{G3} = 0.4\,\text{V}$、$V_{G4} = 0.7\,\text{V}$、$V_{DD} = 1.3\,\text{V}$。若所有元件匹配（$k_{n1} = k_{n2} = k_{p3} = k_{p4}$）且 $|V_t| = 0.4\,\text{V}$，求四顆電晶體操作的過驅動電壓與輸出允許的電壓範圍。
 
@@ -190,7 +190,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-72" title="Problem 8.72｜帶負載 CMOS 疊接放大器增益" type="exercise" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.72" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-72" title="Problem 8.72｜帶負載 CMOS 疊接放大器增益" type="homework" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.72" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** Fig. 8.32(a) 的 CMOS 疊接放大器具有相同的 CS 與 CG 電晶體，$W/L = 5.4\,\mu\text{m}/0.36\,\mu\text{m}$，偏壓於 $I = 0.2\,\text{mA}$，採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ 製程。負載電阻 $R_L$ 為多少時增益變成 $-100\,\text{V/V}$？共源極級的電壓增益為何？
 
@@ -198,7 +198,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-73" title="Problem 8.73｜CMOS 疊接放大器各節點訊號分布" type="exercise" source="Sedra/Smith 8e p.571–572 (PDF 601–602), Problem 8.73" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-73" title="Problem 8.73｜CMOS 疊接放大器各節點訊號分布" type="homework" source="Sedra/Smith 8e p.571–572 (PDF 601–602), Problem 8.73" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** Fig. P8.73 顯示所有直流電源換成交流接地的 CMOS 疊接放大器，四顆電晶體的 $g_m$ 與 $r_o$ 均相同，輸入訊號為 $v_i$。 (a) 求 $R_1, R_2, R_3$（假設 $g_m r_o \gg 1$）。 (b) 以 $v_i$ 表示 $i_1$ 至 $i_7$。 (c) 以 $v_i$ 表示 $v_1, v_2, v_3$。 (d) 若 $v_i$ 為峰值 $5\,\text{mV}$ 正弦波且 $g_m r_o = 20$，繪出並標示 $v_1, v_2, v_3$ 波形。
 
@@ -208,7 +208,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-74" title="Problem 8.74｜雙重疊接放大器分析" type="exercise" source="Sedra/Smith 8e p.572 (PDF 602), Problem 8.74" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-74" title="Problem 8.74｜雙重疊接放大器分析" type="homework" source="Sedra/Smith 8e p.572 (PDF 602), Problem 8.74" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** Fig. P8.74 為「雙重疊接」（double cascode）放大器，額外加入 CG 電晶體 $Q_3$ 使輸出電阻再乘上 $(g_{m3} r_{o3})$。求輸出電阻 $R_o$ 與電壓增益 $A_{vo} \equiv v_o / v_i$（假設電流源負載理想）。對相同電晶體 $g_m = 2\,\text{mA/V}$、$r_o = 15\,\text{k}\Omega$，求 $R_o$ 與 $A_{vo}$。
 
@@ -218,7 +218,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-75" title="Problem 8.75｜PNP 疊接電流源輸出電阻" type="exercise" source="Sedra/Smith 8e p.572 (PDF 602), Problem 8.75" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-75" title="Problem 8.75｜PNP 疊接電流源輸出電阻" type="homework" source="Sedra/Smith 8e p.572 (PDF 602), Problem 8.75" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 由兩顆 $\beta = 50$、$V_A = 6\,\text{V}$ 的 $pnp$ 電晶體組成之疊接電流源，供應 $0.2\,\text{mA}$ 電流。其輸出電阻為何？
 
@@ -226,7 +226,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-76" title="Problem 8.76｜BJT 疊接電流源品質因數" type="exercise" source="Sedra/Smith 8e p.572 (PDF 602), Problem 8.76" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-76" title="Problem 8.76｜BJT 疊接電流源品質因數" type="homework" source="Sedra/Smith 8e p.572 (PDF 602), Problem 8.76" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 利用 Eq. (8.86) 證明由相同 $pnp$ 電晶體構成的 BJT 疊接電流源滿足 $IR_o = \dfrac{|V_A|}{(V_T/|V_A|) + (1/\beta)}$。對 $|V_A| = 5\,\text{V}$、$\beta = 50$ 計算 $IR_o$，並求 $I = 0.1, 0.5, 1.0\,\text{mA}$ 時的 $R_o$。
 
@@ -234,7 +234,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-77" title="Problem 8.77｜BJT 疊接放大器電壓增益" type="exercise" source="Sedra/Smith 8e p.572 (PDF 602), Problem 8.77" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-77" title="Problem 8.77｜BJT 疊接放大器電壓增益" type="homework" source="Sedra/Smith 8e p.572 (PDF 602), Problem 8.77" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 考慮 Fig. 8.34 的 BJT 疊接放大器，假設所有電晶體具相同 $\beta$ 與 $r_o$。證明電壓增益可寫成 $A_v = -\dfrac{1}{2}\dfrac{|V_A|/V_T}{(V_T/|V_A|) + (1/\beta)}$，並計算 $|V_A| = 5\,\text{V}$、$\beta = 50$ 時的 $A_v$。
 
@@ -242,7 +242,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-78" title="Problem 8.78｜雙極性疊接放大器增益計算" type="exercise" source="Sedra/Smith 8e p.572 (PDF 602), Problem 8.78" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-78" title="Problem 8.78｜雙極性疊接放大器增益計算" type="homework" source="Sedra/Smith 8e p.572 (PDF 602), Problem 8.78" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 一個雙極性疊接放大器的電流源負載輸出電阻為 $\beta r_o$。設 $\beta = 50$、$|V_A| = 32\,\text{V}$、$I = 0.25\,\text{mA}$，求電壓增益 $A_v$。
 
@@ -250,7 +250,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-79" title="Problem 8.79｜BJT 與 MOSFET 疊接元件比較" type="exercise" source="Sedra/Smith 8e p.572–573 (PDF 602–603), Problem 8.79" topic="疊接放大器 (Cascode)">
+<PracticeCard id="elec-ch8-problem-8-79" title="Problem 8.79｜BJT 與 MOSFET 疊接元件比較" type="homework" source="Sedra/Smith 8e p.572–573 (PDF 602–603), Problem 8.79" topic="疊接放大器 (Cascode)">
 
 **中文題幹：** 本題比較使用 BJT 與 MOSFET 作為疊接元件的差異。參考 Fig. P8.79，已知 $I = 100\,\mu\text{A}$、$\beta = 125$、$\mu_n C_{ox} = 400\,\mu\text{A/V}^2$、$W/L = 25$、$V_A = 1.8\,\text{V}$，分別計算電路 (a) 與 (b) 的 $g_{m1}, R_o, A_{vo}$。
 
@@ -260,7 +260,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-80" title="Problem 8.80｜IC 源極跟隨器完整分析" type="exercise" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.80" topic="源極跟隨器">
+<PracticeCard id="elec-ch8-problem-8-80" title="Problem 8.80｜IC 源極跟隨器完整分析" type="homework" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.80" topic="源極跟隨器">
 
 **中文題幹：** 一個源極跟隨器的參數為 $k'_n = 400\,\mu\text{A/V}^2$、$V'_A = 9\,\text{V}/\mu\text{m}$、$\chi = 0.2$、$L = 0.6\,\mu\text{m}$、$W = 12\,\mu\text{m}$、$V_t = 0.5\,\text{V}$，須在輸入與輸出間提供 $0.8\,\text{V}$ 直流位準偏移。求所需偏壓電流 $I$、$g_m, g_{mb}, r_o, A_{vo}, R_o$（假設偏壓電流源輸出電阻等於 $r_o$），以及接上 $3\,\text{k}\Omega$ 負載電阻時的電壓增益。
 
@@ -268,7 +268,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-81" title="Problem 8.81｜0.13-μm 疊接 NMOS 電流鏡" type="exercise" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.81" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-81" title="Problem 8.81｜0.13-μm 疊接 NMOS 電流鏡" type="homework" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.81" topic="改良型電流鏡">
 
 **中文題幹：** 考慮採用 Appendix K Table K.1 之 $0.13\,\mu\text{m}$ CMOS 製程的疊接 NMOS 電流鏡，所有電晶體 $W/L = 3.9\,\mu\text{m}/0.39\,\mu\text{m}$，$I_{\text{REF}} = 50\,\mu\text{A}$。求輸出所需最低電壓與輸出電阻。
 
@@ -276,7 +276,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-82" title="Problem 8.82｜0.18-μm 疊接 NMOS 電流鏡模擬與分析" type="exercise" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.82" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-82" title="Problem 8.82｜0.18-μm 疊接 NMOS 電流鏡模擬與分析" type="homework" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.82" topic="改良型電流鏡">
 
 **中文題幹：** Fig. 8.36 的疊接 NMOS 電流鏡採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ CMOS 製程，所有元件 $L = 0.54\,\mu\text{m}$，$W_1 = W_4 = 2.7\,\mu\text{m}$，$W_2 = W_3 = 27\,\mu\text{m}$，$I_{\text{REF}} = 20\,\mu\text{A}$。求輸出電流、$Q_2$ 與 $Q_3$ 閘極電壓、維持正常電流源工作的最低輸出電壓、$Q_2$ 與 $Q_3$ 的 $g_m$ 與 $r_o$，以及電流鏡的輸出電阻。
 
@@ -284,7 +284,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-83" title="Problem 8.83｜雙重疊接電流鏡輸出電阻" type="exercise" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.83" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-83" title="Problem 8.83｜雙重疊接電流鏡輸出電阻" type="homework" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.83" topic="改良型電流鏡">
 
 **中文題幹：** 為了進一步提高輸出電阻，可如 Fig. P8.83 再增加一層疊接結構。求此雙重疊接電流鏡的輸出電阻。
 
@@ -294,7 +294,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-84" title="Problem 8.84｜Wilson BJT 電流鏡分析" type="exercise" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.84" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-84" title="Problem 8.84｜Wilson BJT 電流鏡分析" type="homework" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.84" topic="改良型電流鏡">
 
 **中文題幹：** 考慮 Fig. 8.37(a) 的 Wilson 電流鏡，參考電流 $I_{\text{REF}} = 0.2\,\text{mA}$，$\beta = 100$、$V_A = 20\,\text{V}$。求輸出電阻 $R_o$，以及 $Q_3$ 集極電壓改變 $+1\,\text{V}$ 時 $I_O$ 的絕對變化量與百分比變化。
 
@@ -302,7 +302,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-85" title="Problem 8.85｜改良型雙輸出 Wilson 電流鏡" type="exercise" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.85" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-85" title="Problem 8.85｜改良型雙輸出 Wilson 電流鏡" type="homework" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.85" topic="改良型電流鏡">
 
 **中文題幹：** (a) Fig. P8.85 為改良型 Wilson 電流鏡，輸出電晶體拆分成兩顆匹配電晶體 $Q_3, Q_4$。以 $I_{\text{REF}}$ 與 $\beta$ 表示 $I_{O1}$ 與 $I_{O2}$。 (b) 利用此概念搭配 $0.7\,\text{mA}$ 參考電流源設計產生 $0.1\,\text{mA}$、$0.2\,\text{mA}$、$0.4\,\text{mA}$ 的電路；若 $\beta = 50$，實際產生的電流各為多少？
 
@@ -312,7 +312,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-86" title="Problem 8.86｜PNP Wilson 電流源設計" type="exercise" source="Sedra/Smith 8e p.573–574 (PDF 603–604), Problem 8.86" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-86" title="Problem 8.86｜PNP Wilson 電流源設計" type="homework" source="Sedra/Smith 8e p.573–574 (PDF 603–604), Problem 8.86" topic="改良型電流鏡">
 
 **中文題幹：** 使用 $pnp$ 版本的 Wilson 電流鏡設計 $0.1\,\text{mA}$ 電流源，要求輸出端電壓低至 $-1.5\,\text{V}$ 時仍能運作。若電源為 $\pm 1.5\,\text{V}$，輸出端最高可能電壓為何？
 
@@ -320,7 +320,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-87" title="Problem 8.87｜Wilson 電流鏡增量輸入電阻" type="exercise" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.87" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-87" title="Problem 8.87｜Wilson 電流鏡增量輸入電阻" type="homework" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.87" topic="改良型電流鏡">
 
 **中文題幹：** 對 Fig. 8.37(a) 的 Wilson 電流鏡，證明參考電流源 $I_{\text{REF}}$ 所見的增量輸入電阻約為 $2V_T / I_{\text{REF}}$（忽略 Early 效應並假設輸出交流接地），並求 $I_{\text{REF}} = 0.2\,\text{mA}$ 時的 $R_{\text{in}}$。
 
@@ -328,7 +328,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-88" title="Problem 8.88｜0.13-μm Wilson MOS 電流鏡" type="exercise" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.88" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-88" title="Problem 8.88｜0.13-μm Wilson MOS 電流鏡" type="homework" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.88" topic="改良型電流鏡">
 
 **中文題幹：** Fig. 8.38(a) 的 Wilson MOS 電流鏡採用 Appendix K Table K.1 之 $0.13\,\mu\text{m}$ CMOS 製程，三顆電晶體相同，$L = 4L_{\min}$、$W/L = 16$、$I_{\text{REF}} = 100\,\mu\text{A}$。求 $Q_1, Q_2$ 閘極電壓、$Q_3$ 閘極電壓、$Q_3$ 汲極最低電壓與輸出電阻 $R_o$。
 
@@ -336,7 +336,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-89" title="Problem 8.89｜Wilson MOS 電流鏡增量輸入電阻" type="exercise" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.89" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-89" title="Problem 8.89｜Wilson MOS 電流鏡增量輸入電阻" type="homework" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.89" topic="改良型電流鏡">
 
 **中文題幹：** 證明 Fig. 8.38(a) Wilson MOS 電流鏡的增量輸入電阻為 $2/g_m$（三顆電晶體相同、忽略 Early 效應並假設輸出交流接地）。
 
@@ -344,7 +344,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-90" title="Problem 8.90｜Wilson MOS 電流鏡系統誤差與改良" type="exercise" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.90" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-90" title="Problem 8.90｜Wilson MOS 電流鏡系統誤差與改良" type="homework" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.90" topic="改良型電流鏡">
 
 **中文題幹：** 考慮三顆相同電晶體組成的 Wilson MOS 電流鏡（Fig. 8.38(a)），$W/L = 10$、$\mu_n C_{ox} = 400\,\mu\text{A/V}^2$、$V_{tn} = 0.5\,\text{V}$、$V_A = 18\,\text{V}$、$I_{\text{REF}} = 180\,\mu\text{A}$。 (a) 忽略 Early 效應估計 $V_{OV}$ 與 $V_{GS}$。 (b) 因 $Q_1, Q_2$ 的 $V_{DS}$ 不同，估計電流差並求 $I_O$。 (c) 如 Fig. 8.38(c) 加入二極體接法 $Q_4$ 消除系統誤差後，估計 $I_O$。 (d) 輸出節點最低允許電壓為何？ (e) 說明 $Q_4$ 不影響輸出電阻，並求 $R_o$。 (f) $\Delta V_O = 1\,\text{V}$ 時 $I_O$ 的絕對與百分比變化為何？
 
@@ -352,7 +352,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-91" title="Problem 8.91｜改良型 Wilson BJT 電流鏡" type="exercise" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.91" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-91" title="Problem 8.91｜改良型 Wilson BJT 電流鏡" type="homework" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.91" topic="改良型電流鏡">
 
 **中文題幹：** 運用 Fig. 8.38(c) 改良型 Wilson MOS 電流鏡的概念，修改 Fig. 8.37(a) 的 Wilson BJT 電流鏡，以消除因 $Q_1$ 與 $Q_2$ 之 $V_{CE}$ 差異所造成的系統誤差。
 
@@ -360,7 +360,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-92" title="Problem 8.92｜Widlar 電流源設計" type="exercise" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.92" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-92" title="Problem 8.92｜Widlar 電流源設計" type="homework" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.92" topic="改良型電流鏡">
 
 **中文題幹：** (a) 利用 $200\,\mu\text{A}$ 參考電流設計一個提供 $20\,\mu\text{A}$ 輸出電流的 Widlar 電流源（假設 $\beta$ 很高）。 (b) 若 $\beta = 200$、$V_A = 50\,\text{V}$，求輸出電阻以及輸出電壓改變 $5\,\text{V}$ 時的輸出電流變化量。
 
@@ -368,7 +368,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-93" title="Problem 8.93｜Widlar 改良電流源電路" type="exercise" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.93" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-93" title="Problem 8.93｜Widlar 改良電流源電路" type="homework" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.93" topic="改良型電流鏡">
 
 **中文題幹：** (a) 對 Fig. P8.93 電路，假設 BJT 的 $\beta$ 很高且在 $1\,\text{mA}$ 時 $v_{BE} = 0.7\,\text{V}$。求使 $I_O = 10\,\mu\text{A}$ 的電阻 $R$ 值。 (b) 對 (a) 的設計，若 $\beta = 100$、$V_A = 50\,\text{V}$，求 $R_o$。
 
@@ -378,7 +378,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch8-problem-8-94" title="Problem 8.94｜與電源無關的偏壓電流源" type="exercise" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.94" topic="改良型電流鏡">
+<PracticeCard id="elec-ch8-problem-8-94" title="Problem 8.94｜與電源無關的偏壓電流源" type="homework" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.94" topic="改良型電流鏡">
 
 **中文題幹：** 若 Fig. P8.94 中的 $pnp$ 電晶體以尺度電流 $I_S$ 的指數關係描述，證明直流電流 $I$ 滿足 $IR = V_T \ln(I/I_S)$（假設 $Q_1, Q_2$ 匹配且 $Q_3, Q_4, Q_5$ 匹配）。求產生 $I = 100\,\mu\text{A}$ 的電阻 $R$ 值（已知 BJT 在 $I_E = 1\,\text{mA}$ 時 $V_{EB} = 0.7\,\text{V}$）。
 

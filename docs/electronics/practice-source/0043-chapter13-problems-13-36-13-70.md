@@ -4,7 +4,7 @@
 
 > 本頁依 Sedra & Smith《Microelectronic Circuits》第 8 版第十三章（Operational-Amplifier Circuits）原文整理，提供繁體中文與英文雙語題幹，並內嵌教材裁切之電路圖（`Figure P13.x`）。
 
-<PracticeCard id="elec-ch13-problem-13-36" title="Problem 13.36｜軌對軌輸入互補差動對操作範圍" type="exercise" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.36" topic="摺疊疊接 CMOS 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-36" title="Problem 13.36｜軌對軌輸入互補差動對操作範圍" type="homework" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.36" topic="摺疊疊接 CMOS 運算放大器">
 
 **中文題幹：** 對 Fig. 13.12 的電路，假設所有電晶體均操作在 $0.15\,\text{V}$ 的相等過驅動電壓、$|V_t| = 0.45\,\text{V}$ 且 $V_{DD} = V_{SS} = 1\,\text{V}$。求：(a) NMOS 輸入級工作的範圍；(b) PMOS 輸入級工作的範圍；(c) 兩者同時工作的範圍（重疊範圍）；(d) 輸入共模範圍。假設所有電流源至少需要 $|V_{OV}|$ 的電壓方能正常運作。
 
@@ -12,7 +12,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-37" title="Problem 13.37｜寬擺幅電流鏡的偏壓、最小輸出電壓與輸出電阻" type="exercise" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.37" topic="摺疊疊接 CMOS 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-37" title="Problem 13.37｜寬擺幅電流鏡的偏壓、最小輸出電壓與輸出電阻" type="homework" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.37" topic="摺疊疊接 CMOS 運算放大器">
 
 **中文題幹：** Fig. 13.13(b) 寬擺幅電流鏡的某設計採用 Appendix K 的 $65\text{-nm}$ CMOS 製程元件，具有 $W/L = 12$、$k'_n = 540\,\mu\text{A/V}^2$ 與 $V_t = 0.35\,\text{V}$。當 $I_{\text{REF}} = 90\,\mu\text{A}$ 時，需要多大的 $V_{\text{BIAS}}$？並給出所有節點的預期電壓及輸出端允許的最小電壓。若 $V_A = 1\,\text{V}$，此電流鏡的輸出電阻為何？
 
@@ -20,7 +20,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-38" title="Problem 13.38｜摺疊節點寄生電容產生的非主極點與相位邊限" type="exercise" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.38" topic="摺疊疊接 CMOS 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-38" title="Problem 13.38｜摺疊節點寄生電容產生的非主極點與相位邊限" type="homework" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.38" topic="摺疊疊接 CMOS 運算放大器">
 
 **中文題幹：** 對 Fig. 13.9 的摺疊疊接電路，令 $Q_3$ 與 $Q_4$ 各自源極節點至地的總電容記為 $C_P$。假設 $Q_3$ 汲極至地的增量電阻很小，證明第一級與第二級介面處產生的極點頻率為 $f_P \simeq \dfrac{g_{m3}}{2\pi C_P}$。若此為唯一的非主極點，則在達到 $80^\circ$ 相位邊限的前提下，$C_P$ 最大可為 $C_L$ 的幾分之幾？假設所有電晶體均操作在相同的偏壓電流與過驅動電壓。
 
@@ -28,7 +28,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-39" title="Problem 13.39｜Widlar 電流源 10 μA 設計" type="exercise" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.39" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-39" title="Problem 13.39｜Widlar 電流源 10 μA 設計" type="homework" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.39" topic="BJT 運算放大器技術">
 
 **中文題幹：** （本節除另有指定外，假設 $\beta_N = 40$、$\beta_P = 10$、$V_{An} = 30\,\text{V}$、$|V_{Ap}| = 20\,\text{V}$、$|V_{BE}| = 0.7\,\text{V}$ 與 $|V_{CE\text{sat}}| = 0.1\,\text{V}$。）設計 Fig. 13.14 的 Widlar 電流源，使所有集極電流皆為 $10\,\mu\text{A}$。假設 $V_{CC} = 3\,\text{V}$、$I_{S2} = 10^{-16}\,\text{A}$、其餘所有電晶體均為 $I_S = 2 \times 10^{-17}\,\text{A}$，且皆具高 $\beta$。求 $V_{\text{BIAS1}}$、$V_{\text{BIAS2}}$ 與所有電阻值；$R_3$ 與 $R_4$ 上的壓降應為 $0.1\,\text{V}$。
 
@@ -36,7 +36,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-40" title="Problem 13.40｜產生 5 μA 電流之 Widlar 電流源電阻計算" type="exercise" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.40" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-40" title="Problem 13.40｜產生 5 μA 電流之 Widlar 電流源電阻計算" type="homework" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.40" topic="BJT 運算放大器技術">
 
 **中文題幹：** 設計 Fig. 13.14 的電路以產生電流 $I = 5\,\mu\text{A}$。使用面積比為 $1:4$ 的電晶體 $Q_1$ 與 $Q_2$。假設 $Q_3$ 與 $Q_4$ 匹配，並設計使 $R_3$ 與 $R_4$ 各具 $0.2\text{-V}$ 壓降。指定 $R_2$、$R_3$ 與 $R_4$ 的數值。忽略基極電流。
 
@@ -44,7 +44,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-41" title="Problem 13.41｜Widlar 多輸出電流源面積與輸出電阻" type="exercise" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.41" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-41" title="Problem 13.41｜Widlar 多輸出電流源面積與輸出電阻" type="homework" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.41" topic="BJT 運算放大器技術">
 
 **中文題幹：** 考慮 Exercise 13.14 所設計的 Fig. 13.14 電路，即 $I = 10\,\mu\text{A}$、$I_{S2}/I_{S1} = 2$、$R_2 = 1.73\,\text{k}\Omega$、$R_3 = R_4 = 20\,\text{k}\Omega$。我們須在 $Q_5$ 與 $Q_6$ 分別產生 $10\,\mu\text{A}$ 與 $40\,\mu\text{A}$ 的定電流。當 $R_5 = R_6 = 0$ 時，$Q_5$ 與 $Q_6$ 的射極面積相對於 $Q_1$ 應為多少？在 $Q_6$ 射極接上多大的電阻 $R_6$ 可將 $Q_6$ 電流降至 $10\,\mu\text{A}$？假設 $V_{\text{BIAS1}}$ 線路對地具低增量電阻，求電流源 $Q_5$ 以及接上 $R_6$ 後之電流源 $Q_6$ 的輸出電阻。忽略基極電流。
 
@@ -52,7 +52,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-42" title="Problem 13.42｜Widlar 偏壓差動對之增益溫度穩定性" type="exercise" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.42" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-42" title="Problem 13.42｜Widlar 偏壓差動對之增益溫度穩定性" type="homework" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.42" topic="BJT 運算放大器技術">
 
 **中文題幹：** 須使用 Fig. 13.14 的電流 $I_5$ 來偏壓一個 npn 差動對。電晶體 $Q_5$ 與 $Q_2$ 相同，且 $R_5 = R_2$。差動對有兩個相同的集極電阻 $R_C$ 接至 $V_{CC}$，輸出電壓 $v_O$ 取自兩個集極之間。 (a) 求出差動增益 $A_d$ 以 $(R_C/R_5)$ 與 $(I_{S5}/I_{S1})$ 表示的式子，並評論預期的溫度相依性（忽略有限 $\beta_N$ 的影響）。 (b) 指定當 $I = 20\,\mu\text{A}$ 且 $A_d = 6\,\text{V/V}$ 時所需的 $R_5$ 與 $R_C$ 值（設 $Q_1$ 與 $Q_5$ 射極面積比為 $1:4$）。
 
@@ -60,7 +60,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-43" title="Problem 13.43｜射極退化電阻加倍主動負載輸出電阻" type="exercise" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.43" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-43" title="Problem 13.43｜射極退化電阻加倍主動負載輸出電阻" type="homework" source="Sedra/Smith 8e p.999 (PDF 1029), Problem 13.43" topic="BJT 運算放大器技術">
 
 **中文題幹：** 考慮 Fig. 13.15 兩級運算放大器中具有 $R_1 = 400\,\Omega$ 的電流鏡主動負載 $Q_{3,4}$。若要將其輸出電阻提高為 2 倍，必須將 $R_1$ 增至多少？假設 $I_1 = 50\,\mu\text{A}$ 且所有電晶體皆具有 $\beta = 200$ 與 $V_A = 125\,\text{V}$。
 
@@ -68,7 +68,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-44" title="Problem 13.44｜射極電阻失配造成的輸入偏移電壓推導" type="exercise" source="Sedra/Smith 8e p.999–1000 (PDF 1029–1030), Problem 13.44" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-44" title="Problem 13.44｜射極電阻失配造成的輸入偏移電壓推導" type="homework" source="Sedra/Smith 8e p.999–1000 (PDF 1029–1030), Problem 13.44" topic="BJT 運算放大器技術">
 
 **中文題幹：** Fig. 13.15 中的電阻 $R_1$ 發生失配，其中一個為 $R_1 + \Delta R_1$。假設基極電流可忽略。 (a) 證明這會導致 $Q_1$ 與 $Q_2$ 的射極電流失配：$\dfrac{\Delta I_E}{I_E} = \dfrac{\Delta R_1}{R_1 + \Delta R_1 + r_e}$。 (b) 證明這進而導致輸入偏移電壓 $V_{OS} = \dfrac{\Delta R_1 V_T}{R_1} \left(\dfrac{1}{1 + \Delta R_1/R_1}\right)$。 (c) 若觀測到輸入偏移電壓為 $V_{OS}$，證明可藉由在電阻 $R_1$ 中建立相對失配 $\dfrac{\Delta R_1}{R_1} = \dfrac{V_{OS}/V_T}{1 - V_{OS}/V_T}$ 來補償（即歸零）。
 
@@ -76,7 +76,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-45" title="Problem 13.45｜為 BJT 兩級運放設計 Widlar 參考電流源" type="exercise" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.45" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-45" title="Problem 13.45｜為 BJT 兩級運放設計 Widlar 參考電流源" type="homework" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.45" topic="BJT 運算放大器技術">
 
 **中文題幹：** 設計一個 Widlar 參考電流源以產生 Fig. 13.15 運算放大器的偏壓電流 $I_1$ 與 $I_2$。使用 Fig. 13.14 的電路（不含電晶體 $Q_5$ 與 $Q_6$），設 $I = 15\,\mu\text{A}$、$I_1 = 45\,\mu\text{A}$ 與 $I_2 = 150\,\mu\text{A}$。假設 $I_{S1,3,4} = 10^{-15}\,\text{A}$ 且 $I_{S2} = 4 \times 10^{-15}\,\text{A}$。指定 $Q_1$ 與 $Q_2$ 相對於 $Q_3$ 的面積以及所有電阻值，並設計使 $R_3$ 與 $R_4$ 各具 $0.1\,\text{V}$ 壓降。
 
@@ -84,7 +84,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-46" title="Problem 13.46｜BJT 兩級運放輸出擺幅上下限" type="exercise" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.46" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-46" title="Problem 13.46｜BJT 兩級運放輸出擺幅上下限" type="homework" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.46" topic="BJT 運算放大器技術">
 
 **中文題幹：** 對 Fig. 13.15 的運算放大器電路，假設 $V_{CC} = 5\,\text{V}$、所有電晶體 $|V_{BE}| = 0.6\,\text{V}$ 且 $R_2 = 300\,\Omega$。亦假設電流源 $I_2 = 200\,\mu\text{A}$ 至少需要 $0.3\,\text{V}$ 壓降方能正常工作。求輸出擺幅的上下限。
 
@@ -92,7 +92,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-47" title="Problem 13.47｜BJT 輸入級與其互補版本的共模範圍" type="exercise" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.47" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-47" title="Problem 13.47｜BJT 輸入級與其互補版本的共模範圍" type="homework" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.47" topic="BJT 運算放大器技術">
 
 **中文題幹：** (a) 假設 $R_1 = 0$ 且電流源 $I_1$ 僅為工作於主動區的 pnp 電晶體、$V_{CC} = 3\,\text{V}$，求 Fig. 13.15 電路的輸入共模範圍。 (b) 繪出 Fig. 13.15 輸入級的互補版本（即差動對為 npn）。在與 (a) 相同的條件下，輸入共模範圍為何？
 
@@ -100,7 +100,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-48" title="Problem 13.48｜電阻負載 BJT 差動對的共模範圍與增益" type="exercise" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.48" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-48" title="Problem 13.48｜電阻負載 BJT 差動對的共模範圍與增益" type="homework" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.48" topic="BJT 運算放大器技術">
 
 **中文題幹：** 對 Fig. 13.16 的電路，設 $V_{CC} = 3\,\text{V}$、$V_{\text{BIAS}} = 2.3\,\text{V}$、$I = 20\,\mu\text{A}$ 與 $R_C = 35\,\text{k}\Omega$。求輸入共模範圍與差動電壓增益 $v_o/v_{id}$。忽略基極電流。
 
@@ -108,7 +108,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-49" title="Problem 13.49｜互補差動輸入級增益與輸入電阻設計" type="exercise" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.49" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-49" title="Problem 13.49｜互補差動輸入級增益與輸入電阻設計" type="homework" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.49" topic="BJT 運算放大器技術">
 
 **中文題幹：** 對 Fig. 13.17 的電路，設 $V_{CC} = 3\,\text{V}$、$V_{\text{BIAS}} = 0.7\,\text{V}$ 與 $I_{C6} = 40\,\mu\text{A}$。求使差動增益為 $14\,\text{V/V}$ 的 $R_C$。輸入共模範圍與輸入差動電阻為何？除計算 $R_{id}$ 外忽略基極電流。若要在保持增益與 $V_{ICM}$ 不變的前提下將 $R_{id}$ 提高 4 倍，$I$ 與 $R_C$ 必須改為多少？
 
@@ -116,7 +116,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-50" title="Problem 13.50｜軌對軌摺疊疊接 BJT 輸入級分析" type="exercise" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.50" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-50" title="Problem 13.50｜軌對軌摺疊疊接 BJT 輸入級分析" type="homework" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.50" topic="BJT 運算放大器技術">
 
 **中文題幹：** 須求 Fig. 13.18 所示輸入級的輸入電阻與電壓增益。設 $V_{ICM} = 0.8\,\text{V}$ 使 $Q_3$–$Q_4$ 對關閉。假設 $Q_5$ 提供 $8\,\mu\text{A}$，$Q_7$ 至 $Q_{10}$ 各偏壓於 $8\,\mu\text{A}$，且所有四顆疊接電晶體皆工作於主動區。運算放大器第二級的輸入電阻為 $1.5\,\text{M}\Omega$，射極退化電阻為 $R_7 = R_8 = 22\,\text{k}\Omega$ 與 $R_9 = R_{10} = 33\,\text{k}\Omega$。（提示：參考 Fig. 13.19。）
 
@@ -124,7 +124,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-51" title="Problem 13.51｜摺疊疊接半電路輸出電阻與增益設計" type="exercise" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.51" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-51" title="Problem 13.51｜摺疊疊接半電路輸出電阻與增益設計" type="homework" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.51" topic="BJT 運算放大器技術">
 
 **中文題幹：** 考慮 Fig. 13.19 的等效半電路。假設在原電路中 $Q_1$ 偏壓於電流 $I$，$Q_7$ 與 $Q_9$ 偏壓於 $2I$，$R_7$ 上的直流壓降為 $0.2\,\text{V}$，且 $R_9$ 上的直流壓降為 $0.3\,\text{V}$。以 $I$ 表示輸出電阻，並從而求開路電壓增益（即 $R_L = \infty$）。接著在接上 $R_L$ 時，以 $(IR_L)$ 表示電壓增益。當 $R_L = 1\,\text{M}\Omega$ 時，求可產生 $150\,\text{V/V}$ 與 $300\,\text{V/V}$ 電壓增益的 $I$ 值。
 
@@ -132,7 +132,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-52" title="Problem 13.52｜共模回授（CMF）迴路增益與偏移抑制" type="exercise" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.52" topic="BJT 運算放大器技術">
+<PracticeCard id="elec-ch13-problem-13-52" title="Problem 13.52｜共模回授（CMF）迴路增益與偏移抑制" type="homework" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.52" topic="BJT 運算放大器技術">
 
 **中文題幹：** (a) 對 Fig. 13.20 的電路，證明共模回授迴路的迴路增益為 $A\beta = g_{m7} R_{o7}$。回顧 CMF 電路僅對其兩輸入電壓的平均值 $V_{CM}$ 響應並實現轉換特性 $V_B = V_{CM} + 0.4$。忽略 CMF 電路對疊接電晶體集極的負載效應。 (b) 使用 Example 13.4 的數值，計算迴路增益 $A\beta$。 (c) 在 Example 13.4 中，我們發現沒有 CMF 時，電流失配 $\Delta I = 0.3\,\mu\text{A}$ 會產生 $\Delta V_{CM} = 2.5\,\text{V}$。現在有 CMF 時，利用 (b) 求得的迴路增益計算預期的 $\Delta V_{CM}$，並與 Example 13.4 中以不同方法所得的值比較。（提示：回顧負回授將變化量縮減 $(1 + A\beta)$ 倍。）
 
@@ -140,7 +140,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-53" title="Problem 13.53｜741 輸入級射-基崩潰保護電壓" type="exercise" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.53" topic="741 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-53" title="Problem 13.53｜741 輸入級射-基崩潰保護電壓" type="homework" source="Sedra/Smith 8e p.1000 (PDF 1030), Problem 13.53" topic="741 運算放大器">
 
 **中文題幹：** 在 Fig. 13.22 電路中，$Q_1$ 與 $Q_2$ 在 $7\,\text{V}$ 發生射-基極崩潰，而 $Q_3$ 與 $Q_4$ 的崩潰電壓約為 $50\,\text{V}$。多大的差動輸入電壓會導致輸入級電晶體崩潰？
 
@@ -148,7 +148,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-54" title="Problem 13.54｜741 輸入級偏壓回授對 βp 變化的穩定效果" type="exercise" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.54" topic="741 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-54" title="Problem 13.54｜741 輸入級偏壓回授對 βp 變化的穩定效果" type="homework" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.54" topic="741 運算放大器">
 
 **中文題幹：** 考慮 Fig. 13.23 所示 741 輸入級的直流分析。 (a) 推導計入 $\beta_P$ 的 $I$ 表示式。若 $\beta_P$ 從 $50$ 降至 $20$，$I$ 的百分比變化為何？ (b) 現在考慮移除回授迴路的替代設計，亦即移除 $Q_5$ 與 $Q_6$，並將 $I_{\text{REF}}$ 直接饋入 $Q_3$ 與 $Q_4$ 的共基極接點。此時 $I$ 以 $I_{\text{REF}}$ 表示為何？若 $\beta_P$ 從 $50$ 降至 $20$，$I$ 的百分比變化為何？
 
@@ -156,7 +156,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-55" title="Problem 13.55｜741 輸入級不對稱面積之 Widlar 補償設計" type="exercise" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.55" topic="741 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-55" title="Problem 13.55｜741 輸入級不對稱面積之 Widlar 補償設計" type="homework" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.55" topic="741 運算放大器">
 
 **中文題幹：** 考慮 Fig. 13.23 所示 741 輸入級在 $I_{S6} = 2I_{S5}$ 情況下的直流分析。當 $I_{\text{REF}} = 19\,\mu\text{A}$ 且假設 $\beta_P$ 很大時，$I$ 會變為多少？使用 Fig. 13.14 的電路設計一個 Widlar 電流源以重新建立 $I_{C1} = I_{C2} = 9.5\,\mu\text{A}$，其中除 $Q_1$ 的射極面積設為其他電晶體的十分之一外，所有電阻與電晶體尺寸皆相同。
 
@@ -164,7 +164,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-56" title="Problem 13.56｜741 輸入級 Q6/Q5 面積比設計" type="exercise" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.56" topic="741 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-56" title="Problem 13.56｜741 輸入級 Q6/Q5 面積比設計" type="homework" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.56" topic="741 運算放大器">
 
 **中文題幹：** 考慮 Fig. 13.23 的電路。若 $I_{\text{REF}} = 40\,\mu\text{A}$ 且要求 $I = 10\,\mu\text{A}$，$Q_6$ 對 $Q_5$ 的射極接面面積比必須為何？假設 $\beta_P$ 很大。
 
@@ -172,7 +172,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-57" title="Problem 13.57｜741 輸入偏壓電流與輸入偏移電流" type="exercise" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.57" topic="741 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-57" title="Problem 13.57｜741 輸入偏壓電流與輸入偏移電流" type="homework" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.57" topic="741 運算放大器">
 
 **中文題幹：** 考慮 Fig. 13.23 的 741 運算放大器輸入電路，其中 $Q_5$ 的射極電流約為 $40\,\mu\text{A}$。若 $Q_1$ 的 $\beta$ 為 $150$ 且 $Q_2$ 的 $\beta$ 為 $220$，求運算放大器的輸入偏壓電流 $I_B$ 與輸入偏移電流 $I_{OS}$。
 
@@ -180,7 +180,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-58" title="Problem 13.58｜由 IB 與 IOS 上限反推 βN 要求" type="exercise" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.58" topic="741 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-58" title="Problem 13.58｜由 IB 與 IOS 上限反推 βN 要求" type="homework" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.58" topic="741 運算放大器">
 
 **中文題幹：** Fig. 13.23 電路的 $Q_5$ 射極電流為 $40\,\mu\text{A}$，且輸入偏壓與偏移電流分別限制在 $100\,\text{nA}$ 與 $10\,\text{nA}$。這隱含著對最小 $\beta_N$ 及其變化範圍有何要求？
 
@@ -188,7 +188,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-59" title="Problem 13.59｜741 輸入級加入二極體連接電晶體的效果" type="exercise" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.59" topic="741 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-59" title="Problem 13.59｜741 輸入級加入二極體連接電晶體的效果" type="homework" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.59" topic="741 運算放大器">
 
 **中文題幹：** 考慮 Fig. 13.24 建模的 741 輸入級，在現有 npn 與 pnp 元件之間每側額外接入一顆 npn 二極體連接電晶體（$Q_{1a}$ 與 $Q_{2a}$）。假設 $\beta_N = 200$、$\beta_P = 50$ 與 $V_{Ap} = 50\,\text{V}$。確認每顆新增元件的偏壓電流與 $Q_1$ 至 $Q_4$ 相同（設為 $9.5\,\mu\text{A}$）。求新的 $R_{id}$、$G_{m1}$、$R_{o4}$ 與第一級輸出電阻 $R_{o1}$（假設主動負載輸出電阻維持 Exercise 13.21 的 $10.5\,\text{M}\Omega$），以及新的開路電壓增益 $G_{m1} R_{o1}$。將這些值與 Exercises 13.20–22 的原始值（$R_{id} = 2.1\,\text{M}\Omega$, $G_{m1} = 0.19\,\text{mA/V}$, $R_{o4} = 10.5\,\text{M}\Omega$, $R_{o1} = 5.3\,\text{M}\Omega$, $|A_{v1}| = 1007\,\text{V/V}$）比較。
 
@@ -196,7 +196,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-60" title="Problem 13.60｜電流鏡負載轉移比失配對 741 CMRR 的影響" type="exercise" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.60" topic="741 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-60" title="Problem 13.60｜電流鏡負載轉移比失配對 741 CMRR 的影響" type="homework" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.60" topic="741 運算放大器">
 
 **中文題幹：** 若 741 輸入級電流鏡負載的電流轉移比為 $0.995$，求輸入級的 CMRR。輸入電晶體偏壓於 $9.5\,\mu\text{A}$。（提示：使用 Eq. 13.86 與 Exercise 13.23 決定的輸出電阻值。）
 
@@ -204,7 +204,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-61" title="Problem 13.61｜加入射極退化電阻對 741 CMRR 的影響" type="exercise" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.61" topic="741 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-61" title="Problem 13.61｜加入射極退化電阻對 741 CMRR 的影響" type="homework" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.61" topic="741 運算放大器">
 
 **中文題幹：** 考慮修改 Fig. 13.27 電路以在 $Q_5$ 與 $Q_6$ 的射極各自串聯電阻 $R$。假設 $|V_A| = 50\,\text{V}$、$\beta_P = 50$ 且 $I_{C6} = 20\,\mu\text{A}$，多大的 $R$ 可提供 $R_{o3} = 20\,\text{M}\Omega$？這會如何影響 Exercise 13.24 計算出的 CMRR？
 
@@ -212,7 +212,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-62" title="Problem 13.62｜741 輸入級 CMRR 替代推導法" type="exercise" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.62" topic="741 運算放大器">
+<PracticeCard id="elec-ch13-problem-13-62" title="Problem 13.62｜741 輸入級 CMRR 替代推導法" type="homework" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.62" topic="741 運算放大器">
 
 **中文題幹：** 本題探討與 Example 13.5 不同的方法來決定 741 輸入級的 CMRR。我們不在 Fig. 13.27 所示的閉迴路上進行分析，而是注意到負回授會使節點 $Y$ 的電阻乘上負回授量。因此可於 $Y$ 點切斷迴路，並在 $Q_3$–$Q_4$ 共基極接點與地之間接上電阻 $R_f = (1 + A\beta) R_o$，接著求取電流 $I$ 與 $G_{mcm}$。利用迴路增益約等於 $\beta_P$（Exercise 13.17）的事實，證明此方法得出與 Example 13.5 相同的結果。
 
@@ -220,7 +220,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-63" title="Problem 13.63｜BJT AB 類輸出級偏壓電流關係推導" type="exercise" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.63" topic="低壓 BJT 運算放大器輸出級">
+<PracticeCard id="elec-ch13-problem-13-63" title="Problem 13.63｜BJT AB 類輸出級偏壓電流關係推導" type="homework" source="Sedra/Smith 8e p.1001 (PDF 1031), Problem 13.63" topic="低壓 BJT 運算放大器輸出級">
 
 **中文題幹：** 對 Fig. P13.63 的電路，忽略基極電流並利用指數型的 $i_C\text{–}v_{BE}$ 關係證明 $I_3 = I_1 \sqrt{\dfrac{I_{S3} I_{S4}}{I_{S1} I_{S2}}}$。當 $I_{S3} = I_{S4} = 3 \times 10^{-14}\,\text{A}$、$I_{S1} = I_{S2} = 10^{-14}\,\text{A}$ 且需要偏壓電流 $I_3 = 150\,\mu\text{A}$ 時，求 $I_1$。
 
@@ -230,7 +230,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-64" title="Problem 13.64｜CMOS AB 類輸出級偏壓電流關係推導" type="exercise" source="Sedra/Smith 8e p.1001–1002 (PDF 1031–1032), Problem 13.64" topic="低壓 BJT 運算放大器輸出級">
+<PracticeCard id="elec-ch13-problem-13-64" title="Problem 13.64｜CMOS AB 類輸出級偏壓電流關係推導" type="homework" source="Sedra/Smith 8e p.1001–1002 (PDF 1031–1032), Problem 13.64" topic="低壓 BJT 運算放大器輸出級">
 
 **中文題幹：** Fig. P13.64 為 Fig. P13.63 電路的 CMOS 版本。假設所有元件的臨界電壓大小相等，以四顆電晶體的 $k_1, k_2, k_3, k_4$ 找出 $I_3$ 與 $I_1$ 之間的關係（其中 $k = \mu C_{ox} W/L$）。若 $k_1 = k_2$ 且 $k_3 = k_4 = 20 k_1$，求使 $Q_3$ 與 $Q_4$ 偏壓電流為 $0.2\,\text{mA}$ 所需的 $I_1$ 值。
 
@@ -240,7 +240,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-65" title="Problem 13.65｜VBE 倍增器偏壓電路設計與增量電阻" type="exercise" source="Sedra/Smith 8e p.1002 (PDF 1032), Problem 13.65" topic="低壓 BJT 運算放大器輸出級">
+<PracticeCard id="elec-ch13-problem-13-65" title="Problem 13.65｜VBE 倍增器偏壓電路設計與增量電阻" type="homework" source="Sedra/Smith 8e p.1002 (PDF 1032), Problem 13.65" topic="低壓 BJT 運算放大器輸出級">
 
 **中文題幹：** Fig. P13.65 所示的 $V_{BE}$ 倍增器電路可取代 Fig. 13.15 中兩顆串聯的二極體連接電晶體，以建立偏壓輸出級電晶體所需的壓降。設計此電路使端電壓為 $1.2\,\text{V}$；設計基準為一半電流流經 $R_1$–$R_2$，並假設 $I_S = 10^{-14}\,\text{A}$ 且 $\beta = 200$。此 $V_{BE}$ 倍增器電路兩端之間的增量電阻為何？
 
@@ -250,7 +250,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-66" title="Problem 13.66｜完整多級 BJT 運算放大器分析與補償電容" type="exercise" source="Sedra/Smith 8e p.1002–1003 (PDF 1032–1033), Problem 13.66" topic="低壓 BJT 運算放大器輸出級">
+<PracticeCard id="elec-ch13-problem-13-66" title="Problem 13.66｜完整多級 BJT 運算放大器分析與補償電容" type="homework" source="Sedra/Smith 8e p.1002–1003 (PDF 1032–1033), Problem 13.66" topic="低壓 BJT 運算放大器輸出級">
 
 **中文題幹：** Fig. P13.66 顯示適用於運算放大器應用的電路。所有電晶體皆具 $\beta = 100$、$V_{BE} = 0.7\,\text{V}$ 與 $r_o = \infty$。 (a) 輸入端接地且輸出端（由負回授）保持在 $0\,\text{V}$ 時，求所有電晶體的集極電流（忽略基極電流）。 (b) 計算輸入電阻。 (c) 計算負載為 $5\,\text{k}\Omega$ 時放大器的增益。 (d) 在 (c) 的負載條件下，計算使 3-dB 頻率為 $100\,\text{Hz}$ 所需的電容 $C$ 值。
 
@@ -260,7 +260,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-67" title="Problem 13.67｜低壓 BJT AB 類輸出級輸出擺幅與輸出電阻" type="exercise" source="Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.67" topic="低壓 BJT 運算放大器輸出級">
+<PracticeCard id="elec-ch13-problem-13-67" title="Problem 13.67｜低壓 BJT AB 類輸出級輸出擺幅與輸出電阻" type="homework" source="Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.67" topic="低壓 BJT 運算放大器輸出級">
 
 **中文題幹：** Fig. 13.28 的輸出級操作在靜態電流 $I_Q = 0.6\,\text{mA}$ 下，任一方向可提供的最大電流 $i_L$ 為 $12\,\text{mA}$。輸出級配有回授電路以在未作用之輸出電晶體中維持最小電流 $I_{Q\text{min}}$。此外 $V_{CC} = 3\,\text{V}$。 (a) $v_O$ 的允許範圍為何？ (b) $i_L = 0$ 時，運算放大器的輸出電阻為何？ (c) 若運算放大器的開迴路增益為 $100,000\,\text{V/V}$，求接成單位增益電壓隨耦器且 $i_L = 0$ 時的閉迴路輸出電阻。 (d) 若運算放大器對負載供應電流 $i_L = 12\,\text{mA}$，求 $i_P$、$i_N$ 與開迴路輸出電阻。 (e) 對開迴路運算放大器從負載吸入 $12\,\text{mA}$ 電流的情況重複 (d)。
 
@@ -268,7 +268,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-68" title="Problem 13.68｜AB 類輸出級回授偏壓電流式推導" type="exercise" source="Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.68" topic="低壓 BJT 運算放大器輸出級">
+<PracticeCard id="elec-ch13-problem-13-68" title="Problem 13.68｜AB 類輸出級回授偏壓電流式推導" type="homework" source="Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.68" topic="低壓 BJT 運算放大器輸出級">
 
 **中文題幹：** 須推導 Eqs. (13.87) 與 (13.88) 的表示式。為此，先以 $v_{BEN}$ 與 $i_N$ 表示 $v_{B1}$；接著以 $i_P$ 表示 $v_{B6}$（注意 $Q_4$ 感測 $v_{EBP}$ 並產生電流 $i_4 = (v_{EBP} - v_{AW4})/R_4$，此電流供應至串聯的 $Q_5$ 與 $R_5$，其中 $R_5 = R_4$）。在所得的 $v_{B6}$ 式子中，利用關係式 $\dfrac{I_{SP}}{I_{S4}} = \dfrac{I_{SN}}{I_{S5}}$ 以 $i_P$ 與 $I_{SN}$ 表示 $v_{B6}$。當 $v_{B6}$ 與 $v_{B1}$ 決定後，求 $i_{C6}$ 與 $i_{C7}$。
 
@@ -276,7 +276,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-69" title="Problem 13.69｜AB 類輸出級節點電壓 vE 表示式推導" type="exercise" source="Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.69" topic="低壓 BJT 運算放大器輸出級">
+<PracticeCard id="elec-ch13-problem-13-69" title="Problem 13.69｜AB 類輸出級節點電壓 vE 表示式推導" type="homework" source="Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.69" topic="低壓 BJT 運算放大器輸出級">
 
 **中文題幹：** 須推導 Eq. (13.89) 的 $v_E$ 表示式。為此，從 Fig. 13.30 的電路注意 $v_E = v_{EB1} + v_{BEN}$，且 $Q_N$ 導通電流 $i_N$，$Q_7$ 導通由 Eq. (13.88) 給定的電流 $i_{C7}$。
 
@@ -284,7 +284,7 @@
 
 </PracticeCard>
 
-<PracticeCard id="elec-ch13-problem-13-70" title="Problem 13.70｜Fig. 13.30 AB 類輸出級靜態與最小電流設計" type="exercise" source="Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.70" topic="低壓 BJT 運算放大器輸出級">
+<PracticeCard id="elec-ch13-problem-13-70" title="Problem 13.70｜Fig. 13.30 AB 類輸出級靜態與最小電流設計" type="homework" source="Sedra/Smith 8e p.1003 (PDF 1033), Problem 13.70" topic="低壓 BJT 運算放大器輸出級">
 
 **中文題幹：** 對 Fig. 13.30 的輸出級，求可產生靜態電流 $I_Q = 0.6\,\text{mA}$ 的電流 $I_{\text{REF}}$。假設 $I = 12\,\mu\text{A}$、$Q_N$ 面積為 $Q_{10}$ 的 8 倍、$Q_P$ 面積為 $Q_{11}$ 的 4 倍。$Q_N$ 與 $Q_P$ 中的最小電流為何？
 
