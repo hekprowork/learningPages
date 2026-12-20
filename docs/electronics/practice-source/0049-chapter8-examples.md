@@ -10,6 +10,8 @@
 
 **Original (EN):** Example 8.1 Given $V_{DD} = 3\,\text{V}$ and using $I_{\text{REF}} = 100\,\mu\text{A}$, design the circuit of Fig. 8.1 to obtain an output current whose nominal value is $100\,\mu\text{A}$. Find $R$ if $Q_1$ and $Q_2$ are matched and have channel lengths of $1\,\mu\text{m}$, channel widths of $10\,\mu\text{m}$, $V_t = 0.7\,\text{V}$, and $k'_n = 200\,\mu\text{A/V}^2$. What is the lowest possible value of $V_O$? Assuming that for this process technology, the Early voltage $V'_A = 20\,\text{V}/\mu\text{m}$, find the output resistance of the current source. Also, find the change in output current resulting from a $+1\,\text{V}$ change in $V_O$.
 
+![Figure 8.1](../assets/images/ch8-fig-8-1.png)
+
 <template #solution>
 
 由 $100 = \frac{1}{2} \times 200 \times 10\,V_{OV}^2$ 得 $V_{OV} = 0.316\,\text{V}$，$V_{GS} = 1\,\text{V}$，$R = (3 - 1)/0.1 = 20\,\text{k}\Omega$。最低允許輸出電壓 $V_{O\min} = V_{OV} = 0.316\,\text{V}$。$V_A = 20 \times 1 = 20\,\text{V}$，輸出電阻 $r_{o2} = 20\,\text{V} / 100\,\mu\text{A} = 0.2\,\text{M}\Omega$；當 $\Delta V_O = +1\,\text{V}$ 時，$\Delta I_O = 1\,\text{V} / 0.2\,\text{M}\Omega = 5\,\mu\text{A}$。
@@ -23,6 +25,8 @@
 
 **Original (EN):** Video Example VE 8.1 For $V_{DD} = 1.3\,\text{V}$ and using $I_{\text{REF}} = 20\,\mu\text{A}$, it is required to design the circuit of Fig. 8.1 to obtain an output current whose nominal value is $100\,\mu\text{A}$. Find $R$ and $W_2$ if $Q_1$ and $Q_2$ have equal channel lengths of $0.5\,\mu\text{m}$, $W_1 = 1\,\mu\text{m}$, $V_t = 0.4\,\text{V}$, and $k'_n = 500\,\mu\text{A/V}^2$. What is the lowest possible value of $V_O$? Assuming that for this process technology the Early voltage $V'_A = 5\,\text{V}/\mu\text{m}$, find the output resistance of the current source. Also, find the change in output current resulting from a $+0.2\text{-V}$ change in $V_O$.
 
+![Figure 8.1](../assets/images/ch8-fig-8-1.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-example-ve-8-2" title="Video Example VE8.2｜BJT 電流轉向電路" type="example" source="Sedra/Smith 8e p.514 (PDF 544), Video Example VE8.2" topic="IC 偏壓與電流鏡">
@@ -30,6 +34,8 @@
 **中文題幹：** 求 Fig. VE8.2 電路中所有節點的電壓與所有支路的電流。假設 $|V_{BE}| = 0.7\,\text{V}$ 且 $\beta = \infty$。（相關章末習題：Problem 8.15）
 
 **Original (EN):** Video Example VE8.2 Find the voltages at all nodes and the currents through all branches in the circuit of Fig. VE8.2. Assume $|V_{BE}| = 0.7\,\text{V}$ and $\beta = \infty$.
+
+![Figure VE8.2](../assets/images/ch8-fig-ve8-2.png)
 
 </PracticeCard>
 
@@ -57,6 +63,8 @@ MOSFET 忽略 Early 效應得 $V_{OV} = 0.27\,\text{V}$、$g_m = 2(0.1)/0.27 = 0
 
 **Original (EN):** Example 8.3 Let $V_{DD} = 1.8\,\text{V}$, $V_{tn} = -V_{tp} = 0.5\,\text{V}$, $\mu_n C_{ox} = 4\mu_p C_{ox} = 400\,\mu\text{A/V}^2$, $|V_A| = 5\,\text{V}$ for all transistors, and $I_{\text{REF}} = 100\,\mu\text{A}$. (a) Find the dc component of $v_i$ and the $W/L$ ratios so that all transistors operate at $|V_{OV}| = 0.2\,\text{V}$. (b) Determine the small-signal voltage gain. (c) What is the allowable range of signal swing at the output for almost-linear operation? (d) If the current-source load is replaced with a resistance $R_D$ connected to a power supply $V'_{DD}$ as shown in Fig. 8.16(b), find the value of $R_D$ and $V'_{DD}$ to keep $I_D$, the voltage gain, and the output signal swing unchanged.
 
+![Figure 8.16](../assets/images/ch8-fig-8-16.png)
+
 <template #solution>
 
 (a) $V_{GS1} = V_{tn} + V_{OV} = 0.5 + 0.2 = 0.7\,\text{V}$，故 $V_I = 0.7\,\text{V}$。完整推導見課本 p.525–526。
@@ -70,6 +78,8 @@ MOSFET 忽略 Early 效應得 $V_{OV} = 0.27\,\text{V}$、$g_m = 2(0.1)/0.27 = 0
 
 **Original (EN):** Video Example VE 8.3 Figure VE8.3 shows a current source realized using a current mirror with two matched transistors $Q_1$ and $Q_2$. Two equal resistances $R_s$ are inserted in the source leads to increase the output resistance of the current source. If $Q_2$ is operating at $g_m = 2\,\text{mA/V}$ and has $V_A = 5\,\text{V}$, and if the maximum allowed dc voltage drop across $R_s$ is $0.2\,\text{V}$, what is the maximum available output resistance of the current source? Assume that the voltage at the common-gate node is approximately constant.
 
+![Figure VE8.3](../assets/images/ch8-fig-ve8-3.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-example-8-4" title="Example 8.4｜疊接電流源設計" type="example" source="Sedra/Smith 8e p.543 (PDF 573), Example 8.4" topic="疊接放大器">
@@ -77,6 +87,8 @@ MOSFET 忽略 Early 效應得 $V_{OV} = 0.27\,\text{V}$、$g_m = 2(0.1)/0.27 = 0
 **中文題幹：** 設計 Fig. 8.30 的疊接電流源以提供 $100\,\mu\text{A}$ 電流與 $500\,\text{k}\Omega$ 輸出電阻。假設採用 $0.18\,\mu\text{m}$ CMOS 製程：$V_{DD} = 1.8\,\text{V}$、$V_{tp} = -0.5\,\text{V}$、$\mu_p C_{ox} = 90\,\mu\text{A/V}^2$、$V'_A = -5\,\text{V}/\mu\text{m}$。令 $|V_{OV}| = 0.3\,\text{V}$，求各電晶體的 $L$ 與 $W/L$，以及偏壓電壓 $V_{G3}$ 與 $V_{G4}$，並設計使輸出端允許訊號擺幅最大化。
 
 **Original (EN):** Example 8.4 Design the cascode current source of Fig. 8.30 to provide a current of $100\,\mu\text{A}$ and an output resistance of $500\,\text{k}\Omega$. Assume the availability of a $0.18\,\mu\text{m}$ CMOS technology for which $V_{DD} = 1.8\,\text{V}$, $V_{tp} = -0.5\,\text{V}$, $\mu_p C_{ox} = 90\,\mu\text{A/V}^2$, and $V'_A = -5\,\text{V}/\mu\text{m}$. Use $|V_{OV}| = 0.3\,\text{V}$ and determine $L$ and $W/L$ for each transistor, and the values of the bias voltages $V_{G3}$ and $V_{G4}$. Design to maximize the allowable signal swing at the output terminal.
+
+![Figure 8.30](../assets/images/ch8-fig-8-30.png)
 
 <template #solution>
 
@@ -91,6 +103,10 @@ MOSFET 忽略 Early 效應得 $V_{OV} = 0.27\,\text{V}$、$g_m = 2(0.1)/0.27 = 0
 
 **Original (EN):** Video Example VE 8.4 Design the cascode amplifier of Fig. 8.28(a) to obtain $g_{m1} = 2\,\text{mA/V}$ and $R_o = 200\,\text{k}\Omega$. Use the $0.18\,\mu\text{m}$ technology whose parameters are specified in Table K.1 (Appendix K). Determine $L$, $W/L$, $V_{G2}$, and $I$. Use identical transistors operated at $V_{OV} = 0.2\,\text{V}$, and design for the maximum possible negative signal swing at the output. What is the value of the minimum permitted output voltage?
 
+![Figure 8.28](../assets/images/ch8-fig-8-28.png)
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-example-8-5" title="Example 8.5｜Widlar 與基本 BJT 電流源電阻比較" type="example" source="Sedra/Smith 8e p.559 (PDF 589), Example 8.5" topic="改良型電流鏡">
@@ -98,6 +114,8 @@ MOSFET 忽略 Early 效應得 $V_{OV} = 0.27\,\text{V}$、$g_m = 2(0.1)/0.27 = 0
 **中文題幹：** Fig. 8.40 顯示兩個由 $3\,\text{V}$ 電源供電、用以產生 $I_O = 10\,\mu\text{A}$ 恆流的電路。假設在 $1\,\text{mA}$ 電流時 $V_{BE} = 0.7\,\text{V}$，且忽略有限 $\beta$ 效應，求各電路所需的電阻值。
 
 **Original (EN):** Example 8.5 The two circuits for generating a constant current $I_O = 10\,\mu\text{A}$ shown in Fig. 8.40 operate from a $3\text{-V}$ supply. Determine the required values of the resistors, assuming that $V_{BE}$ is $0.7\,\text{V}$ at a current of $1\,\text{mA}$ and neglecting the effect of finite $\beta$.
+
+![Figure 8.40](../assets/images/ch8-fig-8-40.png)
 
 <template #solution>
 

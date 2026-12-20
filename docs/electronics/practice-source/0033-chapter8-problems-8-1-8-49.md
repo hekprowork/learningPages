@@ -10,6 +10,8 @@
 
 **Original (EN):** D 8.1 Using two matched MOS transistors with $W/L = 10$, $k'_n = 400\,\mu\text{A/V}^2$, and $V_{tn} = 0.5\,\text{V}$, design the circuit in Fig. 8.1 to provide $I_O = 80\,\mu\text{A}$. Assume $V_{DD} = 1.8\,\text{V}$ and neglect the effect of channel-length modulation. Specify the value required for $R$ and the minimum value that $V_O$ can have while $Q_2$ still operates in saturation.
 
+![Figure 8.1](../assets/images/ch8-fig-8-1.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-2" title="Problem 8.2｜MOS 電流源與輸出電阻" type="homework" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.2" topic="IC 偏壓與電流鏡">
@@ -17,6 +19,8 @@
 **中文題幹：** 設 $V_{DD} = 1.2\,\text{V}$、$I_{\text{REF}} = 10\,\mu\text{A}$，設計 Fig. 8.1 電路以獲得標稱輸出電流 $60\,\mu\text{A}$。若 $Q_1$ 與 $Q_2$ 通道長度均為 $0.4\,\mu\text{m}$，$W_1 = 1\,\mu\text{m}$、$V_t = 0.4\,\text{V}$、$k'_n = 400\,\mu\text{A/V}^2$，求 $R$ 與 $W_2$。$V_O$ 的最低允許值為何？若此製程的 Early 電壓為 $V'_A = 6\,\text{V}/\mu\text{m}$，求電流源輸出電阻，以及 $V_O$ 改變 $+0.2\,\text{V}$ 時輸出電流的變化量。
 
 **Original (EN):** 8.2 [VE 8.1] For $V_{DD} = 1.2\,\text{V}$ and using $I_{\text{REF}} = 10\,\mu\text{A}$, it is required to design the circuit of Fig. 8.1 to obtain an output current whose nominal value is $60\,\mu\text{A}$. Find $R$ and $W_2$ if $Q_1$ and $Q_2$ have equal channel lengths of $0.4\,\mu\text{m}$, $W_1 = 1\,\mu\text{m}$, $V_t = 0.4\,\text{V}$, and $k'_n = 400\,\mu\text{A/V}^2$. What is the lowest possible value of $V_O$? Assuming that for this process technology, the Early voltage $V'_A = 6\,\text{V}/\mu\text{m}$, find the output resistance of the current source. Also, find the change in output current resulting from a $+0.2\,\text{V}$ change in $V_O$.
+
+![Figure 8.1](../assets/images/ch8-fig-8-1.png)
 
 </PracticeCard>
 
@@ -26,6 +30,8 @@
 
 **Original (EN):** D 8.3 Using $V_{DD} = 1.8\,\text{V}$ and a pair of matched MOSFETs, design the current-source circuit of Fig. 8.1 to provide an output current of $150\,\mu\text{A}$ nominal value. To simplify matters, assume that the nominal value of the output current is obtained at $V_O \simeq V_{GS}$. The circuit must operate for $V_O$ in the range of $0.3\,\text{V}$ to $V_{DD}$ and the change in $I_O$ over this range must be limited to $10\%$ of the nominal value of $I_O$. Find the required value of $R$ and the device dimensions. For the fabrication-process technology used, $\mu_n C_{ox} = 400\,\mu\text{A/V}^2$, $V'_A = 10\,\text{V}/\mu\text{m}$, and $V_t = 0.5\,\text{V}$.
 
+![Figure 8.1](../assets/images/ch8-fig-8-1.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-4" title="Problem 8.4｜PMOS 電流源設計" type="homework" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.4" topic="IC 偏壓與電流鏡">
@@ -34,6 +40,8 @@
 
 **Original (EN):** D 8.4 Sketch the $p$-channel counterpart of the current-source circuit of Fig. 8.1. Let the sources of $Q_1$ and $Q_2$ be connected to $V_{DD}$. Let $V_{DD} = 1.3\,\text{V}$, $|V_t| = 0.4\,\text{V}$, $Q_1$ and $Q_2$ be matched, and $\mu_p C_{ox} = 80\,\mu\text{A/V}^2$. Find the device $W/L$ ratios and the value of the resistor that sets the value of $I_{\text{REF}}$ so that a nominally $50\,\mu\text{A}$ output current is obtained. The current source is required to operate for $V_O$ as high as $1.1\,\text{V}$. Neglect channel-length modulation.
 
+![Figure 8.1](../assets/images/ch8-fig-8-1.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-5" title="Problem 8.5｜0.18-μm NMOS 電流鏡模擬與計算" type="homework" source="Sedra/Smith 8e p.562 (PDF 592), Problem 8.5" topic="IC 偏壓與電流鏡">
@@ -41,6 +49,8 @@
 **中文題幹：** 使用基本 NMOS 電流鏡實作電流源，參數為 $I_{\text{REF}} = 25\,\mu\text{A}$、$L_1 = L_2 = 0.54\,\mu\text{m}$、$W_1 = 1.74\,\mu\text{m}$、$W_2 = 4W_1$，採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ CMOS 製程參數。求 $V_{OV}$、$I_{O\text{nominal}}$、$V_{CS\min}$ 與 $R_o$；並求 $V_O = 0.2\,\text{V}$、$0.7\,\text{V}$、$1.2\,\text{V}$、$1.7\,\text{V}$ 時的 $I_O$。
 
 **Original (EN):** SIM D 8.5 A current source is implemented using the basic NMOS current mirror with $I_{\text{REF}} = 25\,\mu\text{A}$, $L_1 = L_2 = 0.54\,\mu\text{m}$, $W_1 = 1.74\,\mu\text{m}$, and $W_2 = 4W_1$. The circuit is fabricated in the $0.18\,\mu\text{m}$ CMOS technology with the parameters given in Table K.1 (Appendix K). Determine $V_{OV}$, $I_{O\text{nominal}}$, $V_{CS\min}$, and $R_o$. Also, find $I_O$ for $V_O = 0.2\,\text{V}$, $0.7\,\text{V}$, $1.2\,\text{V}$, and $1.7\,\text{V}$.
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
 
 </PracticeCard>
 
@@ -78,6 +88,8 @@
 
 **Original (EN):** 8.9 Consider the BJT current mirror of Fig. 8.7 with a nominal current transfer ratio of unity. Let the transistors have $I_S = 6\times 10^{-18}\,\text{A}$, $\beta = 100$, and $V_A = 35\,\text{V}$. For $I_{\text{REF}} = 100\,\mu\text{A}$, find $I_O$ when $V_O = 2\,\text{V}$. Also, find the output resistance and the change in $I_O$ resulting from $V_O$ changing by $1.0\,\text{V}$.
 
+![Figure 8.7](../assets/images/ch8-fig-8-7.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-10" title="Problem 8.10｜Early 效應對 BJT 電流鏡的影響" type="homework" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.10" topic="IC 偏壓與電流鏡">
@@ -85,6 +97,8 @@
 **中文題幹：** 考慮 Fig. 8.7 中 $Q_1$ 與 $Q_2$ 匹配且 $I_{\text{REF}} = 0.2\,\text{mA}$ 的基本 BJT 電流鏡。忽略有限 $\beta$ 效應，求 $V_O$ 由 $0.5\,\text{V}$ 變至 $3\,\text{V}$ 時 $I_O$ 的絕對變化量與百分比變化。Early 電壓為 $50\,\text{V}$。
 
 **Original (EN):** 8.10 Consider the basic BJT current mirror of Fig. 8.7 when $Q_1$ and $Q_2$ are matched and $I_{\text{REF}} = 0.2\,\text{mA}$. Neglecting the effect of finite $\beta$, find the change in $I_O$, both as an absolute value and as a percentage, corresponding to $V_O$ changing from $0.5\,\text{V}$ to $3\,\text{V}$. The Early voltage is $50\,\text{V}$.
+
+![Figure 8.7](../assets/images/ch8-fig-8-7.png)
 
 </PracticeCard>
 
@@ -94,6 +108,8 @@
 
 **Original (EN):** 8.11 Consider the basic bipolar current mirror of Fig. 8.7 for the case in which $Q_1$ and $Q_2$ are identical devices having $I_S = 10^{-17}\,\text{A}$. (a) Assuming the transistor $\beta$ is very high, find the range of $V_{BE}$ and $I_O$ corresponding to $I_{\text{REF}}$ increasing from $10\,\mu\text{A}$ to $10\,\text{mA}$. Assume that $Q_2$ remains in the active mode, and neglect the Early effect. (b) Find the range of $I_O$ corresponding to $I_{\text{REF}}$ in the range of $10\,\mu\text{A}$ to $10\,\text{mA}$, taking into account the finite $\beta$. Assume that $\beta$ remains constant at $100$ over the current range $0.1\,\text{mA}$ to $5\,\text{mA}$ but that at $I_C \simeq 10\,\text{mA}$ and at $I_C \simeq 10\,\mu\text{A}$, $\beta = 50$. Specify $I_O$ corresponding to $I_{\text{REF}} = 10\,\mu\text{A}$, $0.1\,\text{mA}$, $1\,\text{mA}$, and $10\,\text{mA}$. Note that $\beta$ variation with current causes the current transfer ratio to vary.
 
+![Figure 8.7](../assets/images/ch8-fig-8-7.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-12" title="Problem 8.12｜不同面積比之 BJT 電流鏡" type="homework" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.12" topic="IC 偏壓與電流鏡">
@@ -102,6 +118,8 @@
 
 **Original (EN):** 8.12 Consider the basic BJT current mirror of Fig. 8.7 for the case in which $Q_2$ has $m$ times the area of $Q_1$. Show that the current transfer ratio is given by Eq. (8.19). If $\beta$ is specified to be a minimum of $50$, what is the largest current transfer ratio $m$ possible if the error introduced by the finite $\beta$ is limited to $10\%$?
 
+![Figure 8.7](../assets/images/ch8-fig-8-7.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-13" title="Problem 8.13｜PNP 基本電流鏡" type="homework" source="Sedra/Smith 8e p.563 (PDF 593), Problem 8.13" topic="IC 偏壓與電流鏡">
@@ -109,6 +127,8 @@
 **中文題幹：** 繪出 Fig. 8.7 基本電流鏡的 $pnp$ 版本電路。若 $pnp$ 電晶體的 $\beta = 50$ 且兩顆電晶體完全相同，忽略 Early 效應，求電流增益（轉移比）$I_O / I_{\text{REF}}$。
 
 **Original (EN):** D 8.13 Give the circuit for the $pnp$ version of the basic current mirror of Fig. 8.7. If $\beta$ of the $pnp$ transistor is $50$, what is the current gain (or transfer ratio) $I_O/I_{\text{REF}}$ for the case of identical transistors, neglecting the Early effect?
+
+![Figure 8.7](../assets/images/ch8-fig-8-7.png)
 
 </PracticeCard>
 
@@ -148,6 +168,8 @@
 
 **Original (EN):** D 8.17 Using the ideas embodied in Fig. 8.10, design a multiple-mirror circuit using power supplies of $\pm 3\,\text{V}$ to create source currents of $0.1\,\text{mA}$, $0.2\,\text{mA}$, and $0.4\,\text{mA}$ and sink currents of $0.3\,\text{mA}$, $0.5\,\text{mA}$, and $1\,\text{mA}$. Assume that the BJTs have $|V_{BE}| \simeq 0.7\,\text{V}$ and large $\beta$. What is the total power dissipated in your circuit?
 
+![Figure 8.10](../assets/images/ch8-fig-8-10.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-18" title="Problem 8.18｜電流傳輸器分析" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.18" topic="IC 偏壓與電流鏡">
@@ -166,6 +188,8 @@
 
 **Original (EN):** 8.19 For the base-current-compensated mirror of Fig. 8.11, let the three transistors be matched and specified to have a collector current of $1\,\text{mA}$ at $V_{BE} = 0.7\,\text{V}$. For $I_{\text{REF}}$ of $100\,\mu\text{A}$ and assuming $\beta = 100$, what will the voltage at node $x$ be? If $I_{\text{REF}}$ is increased to $1\,\text{mA}$, what is the change in $V_x$? What is the value of $I_O$ obtained with $V_O = V_X$ in both cases? Give the percentage difference between the actual and ideal value of $I_O$ in each case. What is the lowest voltage at the output for which proper current-source operation is maintained?
 
+![Figure 8.11](../assets/images/ch8-fig-8-11.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-20" title="Problem 8.20｜多輸出基極電流補償鏡" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.20" topic="IC 偏壓與電流鏡">
@@ -173,6 +197,8 @@
 **中文題幹：** 將 Fig. 8.11 電流鏡電路延伸為 $n$ 組輸出。求輸入至各輸出的電流轉移比 $I_O / I_{\text{REF}}$。若要求與理想值 1 的偏差控制在 $0.2\%$ 以內，對於 $\beta = 100$ 的 BJT，最大輸出組數為何？
 
 **Original (EN):** D 8.20 Extend the current-mirror circuit of Fig. 8.11 to $n$ outputs. What is the resulting current transfer ratio from the input to each output, $I_O/I_{\text{REF}}$? If the deviation from unity is to be kept at $0.2\%$ or less, what is the maximum possible number of outputs for BJTs with $\beta = 100$?
+
+![Figure 8.11](../assets/images/ch8-fig-8-11.png)
 
 </PracticeCard>
 
@@ -182,6 +208,8 @@
 
 **Original (EN):** *8.21 For the base-current-compensated mirror of Fig. 8.11, show that the incremental input resistance (seen by the reference current source) is approximately $2V_T/I_{\text{REF}}$. Evaluate $R_{\text{in}}$ for $I_{\text{REF}} = 100\,\mu\text{A}$. (Hint: $Q_3$ is operating at a current $I_{E3} = 2I_C/\beta$, where $I_C$ is the operating current of each of $Q_1$ and $Q_2$. Replace each transistor with its T model and neglect $r_o$.)
 
+![Figure 8.11](../assets/images/ch8-fig-8-11.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-22" title="Problem 8.22｜MOS 電流鏡小訊號參數" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.22" topic="IC 偏壓與電流鏡">
@@ -190,6 +218,8 @@
 
 **Original (EN):** 8.22 The MOSFETs in the current mirror of Fig. 8.12(a) have equal channel lengths of $0.5\,\mu\text{m}$, $W_1 = 5\,\mu\text{m}$, $W_2 = 30\,\mu\text{m}$, $\mu_n C_{ox} = 500\,\mu\text{A/V}^2$, and $V'_A = 6\,\text{V}/\mu\text{m}$. If the input bias current is $25\,\mu\text{A}$, find $R_{\text{in}}$, $A_{is}$, and $R_o$.
 
+![Figure 8.12](../assets/images/ch8-fig-8-12.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-23" title="Problem 8.23｜MOS 電流鏡小訊號規格設計" type="homework" source="Sedra/Smith 8e p.564 (PDF 594), Problem 8.23" topic="IC 偏壓與電流鏡">
@@ -197,6 +227,8 @@
 **中文題幹：** Fig. 8.12(a) 電流鏡的 MOSFET 通道長度相等，$\mu_n C_{ox} = 400\,\mu\text{A/V}^2$、$V'_A = 20\,\text{V}/\mu\text{m}$。若輸入偏壓電流為 $200\,\mu\text{A}$，求 $W_1, W_2, L$ 使標稱短路電流增益為 $4$、輸入電阻為 $500\,\Omega$、輸出電阻為 $20\,\text{k}\Omega$。由通道長度調變造成的電流轉移比預期誤差為何？
 
 **Original (EN):** D 8.23 The MOSFETs in the current mirror of Fig. 8.12(a) have equal channel lengths, $\mu_n C_{ox} = 400\,\mu\text{A/V}^2$ and $V'_A = 20\,\text{V}/\mu\text{m}$. If the input bias current is $200\,\mu\text{A}$, find $W_1, W_2$, and $L$ to obtain a nominal short-circuit current gain of $4$, an input resistance of $500\,\Omega$, and an output resistance of $20\,\text{k}\Omega$. What is the expected error in the current transfer ratio due to channel-length modulation?
+
+![Figure 8.12](../assets/images/ch8-fig-8-12.png)
 
 </PracticeCard>
 
@@ -236,6 +268,8 @@
 
 **Original (EN):** 8.27 Find $g_m, r_\pi, r_o$, and $A_0$ for the CE amplifier of Fig. 8.13(b) when operated at $I = 20\,\mu\text{A}$, $200\,\mu\text{A}$, and $2\,\text{mA}$. Assume $\beta = 100$ and remains constant as $I$ is varied, and that $V_A = 16\,\text{V}$. Present your results in a table.
 
+![Figure 8.13](../assets/images/ch8-fig-8-13.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-28" title="Problem 8.28｜CE 放大器輸入電阻與整體增益" type="homework" source="Sedra/Smith 8e p.565 (PDF 595), Problem 8.28" topic="基本增益單元">
@@ -243,6 +277,8 @@
 **中文題幹：** 考慮 Fig. 8.13(b) 的 CE 放大器，$I = 0.5\,\text{mA}$、$\beta = 200$、$V_A = 30\,\text{V}$。求 $R_{\text{in}}, A_{vo}, R_o$。若欲透過改變 $I$ 將 $R_{\text{in}}$ 提高為 5 倍（假設 $\beta$ 不變），需要多大的 $I$？新的 $A_{vo}$ 與 $R_o$ 為何？若放大器由 $R_{\text{sig}} = 10\,\text{k}\Omega$ 的訊號源驅動並接上 $200\,\text{k}\Omega$ 負載，求整體電壓增益 $v_o / v_{\text{sig}}$。
 
 **Original (EN):** 8.28 Consider the CE amplifiers of Fig. 8.13(b) for the case of $I = 0.5\,\text{mA}$, $\beta = 200$, and $V_A = 30\,\text{V}$. Find $R_{\text{in}}$, $A_{vo}$, and $R_o$. If you needed to raise $R_{\text{in}}$ by a factor of $5$ by changing $I$, what value of $I$ is required, assuming that $\beta$ remains unchanged? What are the new values of $A_{vo}$ and $R_o$? If the amplifier is fed with a signal source having $R_{\text{sig}} = 10\,\text{k}\Omega$ and is connected to a load of $200\,\text{k}\Omega$ resistance, find the overall voltage gain, $v_o/v_{\text{sig}}$.
+
+![Figure 8.13](../assets/images/ch8-fig-8-13.png)
 
 </PracticeCard>
 
@@ -292,6 +328,8 @@
 
 **Original (EN):** 8.34 For an NMOS transistor with $L = 0.5\,\mu\text{m}$ fabricated in the $0.13\,\mu\text{m}$ process specified in Table K.1 in Appendix K, find $g_m, r_o$, and $A_0$ if the device is operated with $V_{OV} = 0.15\,\text{V}$ and $I_D = 50\,\mu\text{A}$. Also, find the required device width $W$.
 
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-35" title="Problem 8.35｜0.18-μm NMOS 參數計算" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.35" topic="基本增益單元">
@@ -299,6 +337,8 @@
 **中文題幹：** 某 $L = 0.54\,\mu\text{m}$ 的 NMOS 採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ 製程，工作在 $I_D = 200\,\mu\text{A}$、$V_{OV} = 0.2\,\text{V}$。求 $g_m, r_o, A_0$ 以及寬度 $W$。
 
 **Original (EN):** 8.35 For an NMOS transistor with $L = 0.54\,\mu\text{m}$ fabricated in the $0.18\,\mu\text{m}$ process specified in Table K.1 in Appendix K, find $g_m, r_o$, and $A_0$ obtained when the device is operated at $I_D = 200\,\mu\text{A}$ with $V_{OV} = 0.2\,\text{V}$. Also, find $W$.
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
 
 </PracticeCard>
 
@@ -314,6 +354,8 @@
 | $r_o\,(\text{k}\Omega)$ | | | | |
 | $A_0\,(\text{V/V})$ | | | | |
 | $R_{\text{in}}\,(\text{k}\Omega)$ | | | | |
+
+![Table P8.36](../assets/images/ch8-table-p8-36.png)
 
 </PracticeCard>
 
@@ -339,6 +381,8 @@
 
 **Original (EN):** D 8.39 An NMOS transistor is fabricated in the $0.18\,\mu\text{m}$ process whose parameters are given in Table K.1 in Appendix K. The device has a channel length twice the minimum and is operated at $V_{OV} = 0.25\,\text{V}$ and $I_D = 10\,\mu\text{A}$. (a) What values of $g_m, r_o$, and $A_0$ are obtained? (b) If $I_D$ is increased to $100\,\mu\text{A}$, what do $V_{OV}, g_m, r_o$, and $A_0$ become? (c) If the device is redesigned with a new value of $W$ so that it operates at $V_{OV} = 0.25\,\text{V}$ for $I_D = 100\,\mu\text{A}$, what do $g_m, r_o$, and $A_0$ become? (d) If the redesigned device in (c) is operated at $10\,\mu\text{A}$, find $V_{OV}, g_m, r_o$, and $A_0$. (e) Which designs and operating conditions produce the lowest and highest values of $A_0$? What are these values? In each of these two cases, if $W/L$ is held at the same value but $L$ is made $10$ times larger, what gains result?
 
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-40" title="Problem 8.40｜NMOS 寬度與本質增益計算" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.40" topic="基本增益單元">
@@ -355,6 +399,10 @@
 
 **Original (EN):** D 8.41 The circuit in Fig. 8.15(a) is fabricated in the $0.13\,\mu\text{m}$ CMOS process whose parameters are specified in Table K.1 (Appendix K). The supply voltage $V_{DD} = 1.3\,\text{V}$. The two transistors have $L = 0.4\,\mu\text{m}$ and are to be operated at $I_D = 100\,\mu\text{A}$ and $|V_{OV}| = 0.15\,\text{V}$. Find the required values of $V_G$, $(W/L)_1$, $(W/L)_2$, and $A_v$.
 
+![Figure 8.15](../assets/images/ch8-fig-8-15.png)
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-42" title="Problem 8.42｜指定增益的 0.18-μm CMOS 放大器設計" type="homework" source="Sedra/Smith 8e p.566 (PDF 596), Problem 8.42" topic="基本增益單元">
@@ -362,6 +410,10 @@
 **中文題幹：** Fig. 8.15(a) 電路採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ CMOS 製程，$V_{DD} = 1.8\,\text{V}$。設計電路以獲得電壓增益 $A_v = -20\,\text{V/V}$；兩元件使用相同通道長度 $L$，工作於 $I = 100\,\mu\text{A}$ 與 $|V_{OV}| = 0.2\,\text{V}$。求 $V_G, L, (W/L)_1, (W/L)_2$。
 
 **Original (EN):** D 8.42 The circuit in Fig. 8.15(a) is fabricated in the $0.18\,\mu\text{m}$ CMOS process whose parameters are specified in Table K.1 (Appendix K). $V_{DD} = 1.8\,\text{V}$. Design the circuit to obtain a voltage gain $A_v = -20\,\text{V/V}$. Use devices of equal length $L$ operating at $I = 100\,\mu\text{A}$ and $|V_{OV}| = 0.2\,\text{V}$. Determine the required values of $V_G, L, (W/L)_1$, and $(W/L)_2$.
+
+![Figure 8.15](../assets/images/ch8-fig-8-15.png)
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
 
 </PracticeCard>
 
@@ -391,6 +443,10 @@
 
 **Original (EN):** SIM 8.45 The CMOS amplifier in Fig. 8.16(a) is fabricated in the $0.13\,\mu\text{m}$ CMOS process whose parameters are specified in Table K.1 (Appendix K). All transistors have $L = 0.4\,\mu\text{m}$ and are operated at $V_{OV} = 0.15\,\text{V}$, $I_{\text{REF}} = 100\,\mu\text{A}$ and $V_{DD} = 1.3\,\text{V}$. (a) Find the dc component of $v_I$ and the $W/L$ ratios of the transistors. (b) Determine the small-signal voltage gain. (c) What is the allowable range of signal swing at the output for almost-linear operation? (d) If the current-source load is replaced with a resistance $R_D$ connected to a power supply $V'_{DD}$ as shown in Fig. 8.16(b), find the values of $R_D$ and $V'_{DD}$ so that $I_D$, the voltage gain, and the output signal swing remain unchanged.
 
+![Figure 8.16](../assets/images/ch8-fig-8-16.png)
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-46" title="Problem 8.46｜指定增益與輸出電阻之 CMOS 放大器設計" type="homework" source="Sedra/Smith 8e p.567 (PDF 597), Problem 8.46" topic="基本增益單元">
@@ -399,6 +455,8 @@
 
 **Original (EN):** D 8.46 Consider the CMOS amplifier of Fig. 8.16(a) when fabricated with a process for which $k'_n = 4k'_p = 400\,\mu\text{A/V}^2$, $|V_t| = 0.5\,\text{V}$, and $|V_A| = 5\,\text{V}$. Find $I_{\text{REF}}$ and $(W/L)_1$ to obtain a voltage gain of $-20\,\text{V/V}$ and an output resistance of $50\,\text{k}\Omega$. Recall that $Q_2$ and $Q_3$ are matched. If $Q_2$ and $Q_3$ are to be operated at the same overdrive voltage as $Q_1$, what must their $W/L$ ratios be?
 
+![Figure 8.16](../assets/images/ch8-fig-8-16.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-47" title="Problem 8.47｜0.13-μm CMOS 放大器擺幅與增益設計" type="homework" source="Sedra/Smith 8e p.567 (PDF 597), Problem 8.47" topic="基本增益單元">
@@ -406,6 +464,10 @@
 **中文題幹：** 利用 Appendix K Table K.1 之 $0.13\,\mu\text{m}$ 製程設計 Fig. 8.16(a) CMOS 放大器（$V_{DD} = 1.3\,\text{V}$）。輸出電壓須能擺幅至距電源軌約 $0.2\,\text{V}$（即 $0.2\,\text{V}$ 至 $1.1\,\text{V}$），電壓增益約 $10\,\text{V/V}$，直流偏壓電流 $50\,\mu\text{A}$，所有元件通道長度相同且為 $0.13\,\mu\text{m}$ 的整數倍。求所需 $L$、$W/L$ 比值及實際增益；若增益須提高為 2 倍，新的 $L$ 與總閘極面積增幅為何？
 
 **Original (EN):** D 8.47 Design the CMOS amplifier of Fig. 8.16(a) utilizing the $0.13\,\mu\text{m}$ process whose parameters are specified in Table K.1 (Appendix K). The output voltage must be able to swing to within approximately $0.2\,\text{V}$ of the power-supply rails (i.e., from $0.2\,\text{V}$ to $1.1\,\text{V}$), and the voltage gain must be about $10\,\text{V/V}$. Design for a dc bias current of $50\,\mu\text{A}$, and use devices with the same channel length. If the channel length is an integer multiple of the minimum $0.13\,\mu\text{m}$, what channel length is needed and what $W/L$ ratios are required? What gain is achieved? If it is required to raise the gain by a factor of $2$, what channel length would be required, and by what factor does the total gate area of the circuit increase? $V_{DD} = 1.3\,\text{V}$.
+
+![Figure 8.16](../assets/images/ch8-fig-8-16.png)
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
 
 </PracticeCard>
 

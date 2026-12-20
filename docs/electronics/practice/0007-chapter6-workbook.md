@@ -5,7 +5,7 @@ description: BJT 元件物理、電流與電壓特性、直流偏壓（全面對
 
 # Chapter 6 互動式題庫：BJT
 
-> 共 **112 題**：全部依 Sedra & Smith《Microelectronic Circuits》第 8 版第六章整理（繁體中文題意整理、頁碼來源與裁切電路圖 `Figure P6.x`），含 **16 道例題與影片例題**（Examples 6.1–6.12、VE 6.1–6.4）、**27 道章內練習**（Exercises 6.1–6.32）與 **69 道章末習題**（Problems 6.1–6.69）。
+> 共 **112 題**：全部依 Sedra & Smith《Microelectronic Circuits》第 8 版第六章整理（繁體中文題意整理、頁碼來源與課本裁切圖表（`Figure 6.x`、`VE6.x`、`E6.x`、`P6.x` 與資料表）），含 **16 道例題與影片例題**（Examples 6.1–6.12、VE 6.1–6.4）、**27 道章內練習**（Exercises 6.1–6.32）與 **69 道章末習題**（Problems 6.1–6.69）。
 
 <PracticeFilter prefix="elec-ch6-" />
 <PracticeProgress :total="112" prefix="elec-ch6-" />

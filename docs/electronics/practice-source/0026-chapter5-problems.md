@@ -164,6 +164,8 @@
 
 **題意整理：** 已知某 NMOS 的 $V_t = 1\,\text{V}$。依據課本 p.295 表格所列 10 組端點電壓 $(V_S, V_G, V_D)$（情況 a–j），若遇 $v_{DS} < 0$ 則對調源極與汲極後，計算每組的 $V_{GS}$、$V_{OV}$、$V_{DS}$ 並判斷操作區。
 
+![Table P5.26](../assets/images/ch5-table-p5-26.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch5-problem-5-27" title="Problem 5.27｜閘極掃描轉移曲線" type="homework" source="Sedra/Smith 8e p.296 (PDF 326), Problem 5.27" topic="MOSFET 電流-電壓特性">
@@ -222,11 +224,15 @@
 
 **題意整理：** 參考 Fig. P5.28，兩顆電晶體完全匹配，但將 $Q_1$ 汲極直流電壓降至 $+1\,\text{V}$。若要求兩汲極電流誤差不超過 $5\%$，求所需的最小 $V_A$；若 $V'_A = 10\,\text{V}/\mu\text{m}$，求最小通道長度 $L$。
 
+![Figure P5.28](../assets/images/ch5-fig-p5-28.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch5-problem-5-36" title="Problem 5.36｜NMOS 輸出電阻參數表填空" type="homework" source="Sedra/Smith 8e p.296 (PDF 326), Problem 5.36" topic="MOSFET 電流-電壓特性">
 
 **題意整理：** 依據課本 p.296 表格所提供的部分參數（MOS 1–4 的 $\lambda, V_A, I_D, r_o$），補齊所有空白欄位。
+
+![Table P5.36](../assets/images/ch5-table-p5-36.png)
 
 </PracticeCard>
 
@@ -246,6 +252,8 @@
 
 **題意整理：** 已知某 PMOS 的 $V_{tp} = -1\,\text{V}$。依據課本 p.297 表格所列 6 組端點電壓 $(V_S, V_G, V_D)$（情況 a–f），求每組的 $V_{SG}$、$|V_{OV}|$、$V_{SD}$ 並判斷操作區。
 
+![Table P5.39](../assets/images/ch5-table-p5-39.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch5-problem-5-40" title="Problem 5.40｜PMOS 操作模式轉折閘壓" type="homework" source="Sedra/Smith 8e p.297 (PDF 327), Problem 5.40" topic="MOSFET 電流-電壓特性">
@@ -259,6 +267,8 @@
 <PracticeCard id="elec-ch5-problem-5-41" title="Problem 5.41｜四組未知 MOSFET 參數與類型鑑別" type="homework" source="Sedra/Smith 8e p.297–298 (PDF 327–328), Problem 5.41" topic="MOSFET 電流-電壓特性">
 
 **題意整理：** 依據課本 p.298 表格中四顆未知類型（NMOS 或 PMOS）電晶體的兩組量測資料（假設 $\lambda = 0$），判別每顆元件類型與操作區，並反推 $\mu C_{ox}W/L$（單位 $\mu\text{A/V}^2$）與 $V_t$。
+
+![Table P5.41](../assets/images/ch5-table-p5-41.png)
 
 </PracticeCard>
 
@@ -284,11 +294,15 @@
 
 **題意整理：** Fig. P5.43 的 NMOS 參數為 $V_t = 0.4\,\text{V}$、$k_n = 4\,\text{mA/V}^2$。實測源極與汲極電壓分別為 $-0.55\,\text{V}$ 與 $+0.1\,\text{V}$。求汲極電流 $I_D$、電阻 $R_D$ 與 $R_S$，以及維持 $I_D$ 不變時允許的最大 $R_D$。
 
+![Figure P5.43](../assets/images/ch5-fig-p5-43.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch5-problem-5-45" title="Problem 5.45｜兩電晶體直流偏壓與寬度設計" type="homework" source="Sedra/Smith 8e p.298 (PDF 328), Problem 5.45" topic="MOSFET 直流電路分析">
 
 **題意整理：** 參考 Fig. E5.10，設 $Q_1$ 與 $Q_2$ 僅通道寬度不同，$V_t = 0.5\,\text{V}$、$k'_n = 0.4\,\text{mA/V}^2$、$L_1 = L_2 = 0.36\,\mu\text{m}$、$W_1 = 1.8\,\mu\text{m}$、$\lambda = 0$。(a) 求使 $Q_1$ 電流為 $100\,\mu\text{A}$ 所需的 $R$。(b) 求使 $Q_2$ 在飽和區邊緣導通 $0.5\,\text{mA}$ 所需的 $W_2$ 與 $R_2$。
+
+![Figure E5.10](../assets/images/ch5-fig-e5-10.png)
 
 </PracticeCard>
 
@@ -303,6 +317,8 @@
 <PracticeCard id="elec-ch5-problem-5-47" title="Problem 5.47｜飽和邊緣汲極電阻計算" type="homework" source="Sedra/Smith 8e p.299 (PDF 329), Problem 5.47" topic="MOSFET 直流電路分析">
 
 **題意整理：** 承 Fig. P5.46，欲使電晶體在 $I_D = 50\,\mu\text{A}$ 下操作於飽和區邊緣，已知 $V_t = 0.4\,\text{V}$，求所需的 $R_D$。
+
+![Figure P5.46](../assets/images/ch5-fig-p5-46.png)
 
 </PracticeCard>
 
@@ -334,11 +350,15 @@
 
 **題意整理：** 參考 Fig. 5.24(a) 與 Example 5.6（原設計 $V_t = 1\,\text{V}, k'_n(W/L) = 1\,\text{mA/V}^2$ 時 $I_D = 0.5\,\text{mA}, V_D = +7\,\text{V}$）。若更換為 $V_t = 1.5\,\text{V}$、$k'_n(W/L) = 1.5\,\text{mA/V}^2$ 的元件，求新的 $I_D$ 與 $V_D$，並評估此偏壓電路對參數變動的容忍度。
 
+![Figure 5.24](../assets/images/ch5-fig-5-24.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch5-problem-5-52" title="Problem 5.52｜PMOS 分壓偏壓電路設計" type="homework" source="Sedra/Smith 8e p.299 (PDF 329), Problem 5.52" topic="MOSFET 直流電路分析">
 
 **題意整理：** 以 $V_t = -1.5\,\text{V}$、$k'_p(W/L) = 4\,\text{mA/V}^2$、$\lambda = 0$ 的 PMOS 與 $10\,\text{V}$ 電源，仿 Fig. 5.24(a) 設計閘極電壓 $+6\,\text{V}$、汲極電流 $0.5\,\text{mA}$、汲極電壓 $+5\,\text{V}$ 的偏壓電路。求 $R_S, R_D$ 及流經 $1\,\mu\text{A}$ 的閘極分壓電阻值。
+
+![Figure 5.24](../assets/images/ch5-fig-5-24.png)
 
 </PracticeCard>
 
@@ -413,6 +433,8 @@
 <PracticeCard id="elec-ch5-problem-5-61" title="Problem 5.61｜製程微縮世代參數比較表" type="homework" source="Sedra/Smith 8e p.302 (PDF 332), Problem 5.61" topic="製程微縮與進階主題">
 
 **題意整理：** 依據課本 p.302 表格的四代 CMOS 製程（$L = 0.5, 0.25, 0.18, 0.13\,\mu\text{m}$），假設 $L, t_{ox}, V_{DD}$ 等比例微縮以維持內部電場不變，補齊 $t_{ox}, C_{ox}, k'_n, k_n, A, V_{DD}, I_D, P, P/A$ 及每晶片元件數等欄位。
+
+![Table P5.61](../assets/images/ch5-table-p5-61.png)
 
 </PracticeCard>
 

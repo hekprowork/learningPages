@@ -45,6 +45,8 @@
 
 **題意整理：** Fig. VE5.1 中的 PMOS 電晶體具有 $V_{tp} = -0.5\,\text{V}$。當閘極電壓 $v_G$ 由 $+3\,\text{V}$ 變化至 $0\,\text{V}$ 時，電晶體會依序經過三種工作模式。請標示元件切換工作模式時對應的 $v_G$ 數值。（相關章末習題：Problem 5.40）
 
+![Figure VE5.1](../assets/images/ch5-fig-ve5-1.png)
+
 <template #solution>
 
 請搭配課本 Fig. VE5.1（p.272）與官方解題影片分析。
@@ -55,6 +57,8 @@
 <PracticeCard id="elec-ch5-example-5-3" title="Example 5.3｜NMOS 直流偏壓電阻設計" type="example" source="Sedra/Smith 8e p.273 (PDF 303), Example 5.3" topic="MOSFET 直流偏壓">
 
 **題意整理：** 設計 Fig. 5.21 的電路，決定 $R_D$ 與 $R_S$，使 NMOS 操作於 $I_D = 0.2\,\text{mA}$ 且 $V_D = +0.2\,\text{V}$。已知 $V_t = 0.5\,\text{V}$、$\mu_n C_{ox} = 400\,\mu\text{A/V}^2$、$L = 0.5\,\mu\text{m}$、$W = 15\,\mu\text{m}$，並忽略通道長度調變效應（$\lambda = 0$）。
+
+![Figure 5.21](../assets/images/ch5-fig-5-21.png)
 
 <template #solution>
 
@@ -67,6 +71,8 @@
 
 **題意整理：** 設計 Fig. 5.21 電路以建立 $I_D = 0.1\,\text{mA}$ 且 $V_D = +0.3\,\text{V}$。已知 $V_t = 0.5\,\text{V}$、$\mu_n C_{ox} = 400\,\mu\text{A/V}^2$、$L = 0.4\,\mu\text{m}$、$W = 5\,\mu\text{m}$，忽略通道長度調變（$\lambda = 0$），求所需的 $R_S$ 與 $R_D$。（相關章末習題：Problem 5.43）
 
+![Figure 5.21](../assets/images/ch5-fig-5-21.png)
+
 <template #solution>
 
 請搭配課本 Fig. 5.21（p.273）與官方解題影片分析。
@@ -77,6 +83,8 @@
 <PracticeCard id="elec-ch5-example-5-4" title="Example 5.4｜二極體接法 MOSFET 的 i-v 關係" type="example" source="Sedra/Smith 8e p.275 (PDF 305), Example 5.4" topic="二極體接法 MOSFET">
 
 **題意整理：** Fig. 5.22 為一顆汲極與閘極短接的 NMOS 電晶體（二極體接法電晶體）。忽略通道長度調變（$\lambda = 0$），試以 $k_n = k'_n(W/L)$ 與 $V_{tn}$ 表示該二端元件的 $i$–$v$ 關係式。
+
+![Figure 5.22](../assets/images/ch5-fig-5-22.png)
 
 <template #solution>
 
@@ -89,6 +97,8 @@
 
 **題意整理：** Fig. VE5.3 電路中的 NMOS 電晶體滿足 $V_t = 0.5\,\text{V}$、$\mu_n C_{ox} = 250\,\mu\text{A/V}^2$、$\lambda = 0$ 與 $L_1 = L_2 = 0.25\,\mu\text{m}$。求滿足圖示電壓與電流條件所需的閘極寬度 $W_1$、$W_2$ 與電阻 $R$。（相關章末習題：Problem 5.49）
 
+![Figure VE5.3](../assets/images/ch5-fig-ve5-3.png)
+
 <template #solution>
 
 請搭配課本 Fig. VE5.3（p.276）與官方解題影片分析。
@@ -99,6 +109,8 @@
 <PracticeCard id="elec-ch5-example-5-5" title="Example 5.5｜三極區偏壓與等效汲源電阻" type="example" source="Sedra/Smith 8e p.277 (PDF 307), Example 5.5" topic="MOSFET 三極區">
 
 **題意整理：** 設計 Fig. 5.23 電路使汲極電壓為 $V_D = 0.1\,\text{V}$，並求此工作點下汲源極間的等效電阻。已知 $V_{tn} = 0.5\,\text{V}$ 與 $k'_n(W/L) = 2\,\text{mA/V}^2$。
+
+![Figure 5.23](../assets/images/ch5-fig-5-23.png)
 
 <template #solution>
 
@@ -111,6 +123,8 @@
 
 **題意整理：** 分析 Fig. 5.24(a) 電路，求各節點電壓與各支路電流。已知 $V_{tn} = 1\,\text{V}$、$k'_n(W/L) = 1\,\text{mA/V}^2$，並忽略通道長度調變（$\lambda = 0$）。
 
+![Figure 5.24](../assets/images/ch5-fig-5-24.png)
+
 <template #solution>
 
 閘極電流為零，兩顆 $10\,\text{M}\Omega$ 分壓得 $V_G = +5\,\text{V}$。先假設飽和，由 $V_{GS} = 5 - 6I_D$ 與 $I_D = \frac{1}{2}(1)(5 - 6I_D - 1)^2$ 整理得 $18I_D^2 - 25I_D + 8 = 0$，解得 $I_D = 0.89\,\text{mA}$ 與 $0.5\,\text{mA}$。前者使 $V_S = 5.34\,\text{V} > V_G$ 不合理，捨去。故 $I_D = 0.5\,\text{mA}$、$V_S = +3\,\text{V}$、$V_{GS} = 2\,\text{V}$、$V_D = 10 - 6(0.5) = +7\,\text{V}$，滿足 $V_D > V_G - V_{tn}$，飽和假設成立。
@@ -122,6 +136,8 @@
 
 **題意整理：** 設計 Fig. 5.25 的 PMOS 電路，使其操作於飽和區且 $I_D = 0.5\,\text{mA}$、$V_D = +3\,\text{V}$。已知 $V_{tp} = -1\,\text{V}$、$k'_p(W/L) = 1\,\text{mA/V}^2$，忽略通道長度調變（$\lambda = 0$）。並求維持飽和區的最大 $R_D$。
 
+![Figure 5.25](../assets/images/ch5-fig-5-25.png)
+
 <template #solution>
 
 由飽和公式 $0.5 = \frac{1}{2}(1)|V_{OV}|^2$ 得 $|V_{OV}| = 1\,\text{V}$，$V_{SG} = 1 + 1 = 2\,\text{V}$。源極為 $+5\,\text{V}$，故 $V_G = +3\,\text{V}$，可選 $R_{G1} = 2\,\text{M}\Omega$、$R_{G2} = 3\,\text{M}\Omega$。汲極電阻 $R_D = 3\,\text{V}/0.5\,\text{mA} = 6\,\text{k}\Omega$。飽和邊界為 $V_D = V_G + |V_{tp}| = 4\,\text{V}$，對應 $R_{D,\max} = 4/0.5 = 8\,\text{k}\Omega$。
@@ -132,6 +148,8 @@
 <PracticeCard id="elec-ch5-example-5-8" title="Example 5.8｜互補式 MOS 對稱電路工作點" type="example" source="Sedra/Smith 8e p.281 (PDF 311), Example 5.8" topic="CMOS 直流分析">
 
 **題意整理：** Fig. 5.26(a) 電路中的 NMOS 與 PMOS 完全匹配，$k'_n(W_n/L_n) = k'_p(W_p/L_p) = 1\,\text{mA/V}^2$，$V_{tn} = -V_{tp} = 1\,\text{V}$，兩元件皆設 $\lambda = 0$。分別求輸入 $V_I = 0\,\text{V}$、$+2.5\,\text{V}$ 與 $-2.5\,\text{V}$ 時的 $I_{DN}$、$I_{DP}$ 與輸出電壓 $V_O$。
+
+![Figure 5.26](../assets/images/ch5-fig-5-26.png)
 
 <template #solution>
 
@@ -145,6 +163,8 @@
 <PracticeCard id="elec-ch5-example-ve-5-4" title="Video Example VE 5.4｜多組 MOSFET 直流電路求解" type="example" source="Sedra/Smith 8e p.283 (PDF 313), Video Example VE 5.4" topic="MOSFET 直流偏壓">
 
 **題意整理：** Fig. VE5.4 各子電路中，除非另有註明，設 $\mu_n C_{ox} = 3\mu_p C_{ox} = 270\,\mu\text{A/V}^2$、$|V_t| = 0.5\,\text{V}$、$\lambda = 0$、$L = 1\,\mu\text{m}$、$W = 3\,\mu\text{m}$。求圖中標示的各支路電流與節點電壓。（相關章末習題：Problem 5.58）
+
+![Figure VE5.4](../assets/images/ch5-fig-ve5-4.png)
 
 <template #solution>
 

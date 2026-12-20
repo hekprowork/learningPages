@@ -10,6 +10,8 @@
 
 **Original (EN):** 8.50 For the CG amplifier in Fig. 8.18, let $g_m = 2\,\text{mA/V}$, $r_o = 20\,\text{k}\Omega$, $R_s = 20\,\text{k}\Omega$, and $R_L = 840\,\text{k}\Omega$. Determine the values of $R_{\text{in}}$, $A_{is}$, and $R_{\text{out}}$. If the signal source is converted to its Thévenin form, determine the voltage gain $v_o/v_{\text{sig}}$, where $v_o = i_o R_L$ and $v_{\text{sig}} = i_{\text{sig}} R_s$.
 
+![Figure 8.18](../assets/images/ch8-fig-8-18.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-51" title="Problem 8.51｜CG 放大器負載靈敏度分析" type="homework" source="Sedra/Smith 8e p.568 (PDF 598), Problem 8.51" topic="CG 與 CB 放大器">
@@ -17,6 +19,8 @@
 **中文題幹：** (a) 對 Fig. 8.18(a) 的 CG 放大器，證明電流增益 $i_o / i_{\text{sig}} = R_s / (R_s + R_{\text{in}})$。 (b) 當 $g_m = 2\,\text{mA/V}$、$r_o = 20\,\text{k}\Omega$、$R_s = 20\,\text{k}\Omega$、$R_L = 20\,\text{k}\Omega$ 時求電流增益。 (c) 若 $R_L$ 加倍（增加 $100\%$），求電流增益的百分比變化。 (d) 若 $R_L$ 由 $20\,\text{k}\Omega$ 增至 $200\,\text{k}\Omega$（增加 $900\%$），求電流增益變化。 (e) 依據 (c) 與 (d) 的結果評論 CG 電路作為電流緩衝器的表現。
 
 **Original (EN):** 8.51 (a) For the CG amplifier in Fig. 8.18(a), show that the current gain $i_o/i_{\text{sig}}$ is given by $\dfrac{i_o}{i_{\text{sig}}} = \dfrac{R_s}{R_s + R_{\text{in}}}$. (b) For the case $g_m = 2\,\text{mA/V}$, $r_o = 20\,\text{k}\Omega$, and $R_s = 20\,\text{k}\Omega$, find the current gain obtained with $R_L = 20\,\text{k}\Omega$. (c) If $R_L$ is doubled (that is, increased by $100\%$), find the corresponding percentage change in current gain. (d) If $R_L$ is increased from $20\,\text{k}\Omega$ to $200\,\text{k}\Omega$ (that is, increased by $900\%$), what is the corresponding change in current gain? (e) Using the results of (c) and (d), comment on the performance of the CG circuit as a current buffer.
+
+![Figure 8.18](../assets/images/ch8-fig-8-18.png)
 
 </PracticeCard>
 
@@ -64,6 +68,8 @@
 
 **Original (EN):** 8.56 For the CB amplifier in Fig. 8.25, let the transistor be biased at $I_C = 0.1\,\text{mA}$ and have $\beta = 100$ and $V_A = 20\,\text{V}$. The source resistance $R_e = 25\,\text{k}\Omega$ and the load resistance $R_L$ (implemented by a current source) is $1\,\text{M}\Omega$. Determine the values of $R_{\text{in}}$, $A_{is}$, and $R_{\text{out}}$. If the signal source is converted to its Thévenin form, determine the voltage gain $v_o/v_{\text{sig}}$, where $v_o = i_o R_L$ and $v_{\text{sig}} = i_{\text{sig}} R_e$.
 
+![Figure 8.25](../assets/images/ch8-fig-8-25.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-57" title="Problem 8.57｜CB 放大器負載靈敏度分析" type="homework" source="Sedra/Smith 8e p.569 (PDF 599), Problem 8.57" topic="CG 與 CB 放大器">
@@ -71,6 +77,8 @@
 **中文題幹：** (a) 對 Fig. 8.25 的 CB 放大器，利用 Fig. 8.25(b) 等效電路推導電流增益 $i_o / i_{\text{sig}}$ 表示式。 (b) 對 $g_m = 5\,\text{mA/V}$、$r_o = 200\,\text{k}\Omega$、$\beta = 100$、$R_e = 20\,\text{k}\Omega$、$R_L = 200\,\text{k}\Omega$ 求電流增益。 (c) 若 $R_L$ 加倍（增加 $100\%$），求電流增益的百分比變化。 (d) 若 $R_L$ 由 $200\,\text{k}\Omega$ 增至 $2\,\text{M}\Omega$（增加 $900\%$），求電流增益變化。 (e) 評論 CB 電路作為電流緩衝器的效能。
 
 **Original (EN):** 8.57 (a) For the CB amplifier in Fig. 8.25, use the equivalent circuit in Fig. 8.25(b) to obtain an expression for the current gain $i_o/i_{\text{sig}}$. (b) Find the current gain for the case $g_m = 5\,\text{mA/V}$, $r_o = 200\,\text{k}\Omega$, $\beta = 100$, $R_e = 20\,\text{k}\Omega$, and $R_L = 200\,\text{k}\Omega$. (c) If $R_L$ is doubled (that is, increased by $100\%$), find the corresponding percentage change in current gain. (d) If $R_L$ is increased from $200\,\text{k}\Omega$ to $2\,\text{M}\Omega$ (that is, by $900\%$), what is the corresponding percentage change in current gain? (e) Using the results of (c) and (d), comment on the performance of the CB circuit as a current buffer.
+
+![Figure 8.25](../assets/images/ch8-fig-8-25.png)
 
 </PracticeCard>
 
@@ -98,6 +106,8 @@
 
 **Original (EN):** D 8.60 Consider the constant-current source circuit in Fig. P8.59 for the general case of an emitter resistance $R_e$. Let $\beta = 100$, $V_A = 25\,\text{V}$, and $V_{BE} = 0.7\,\text{V}$. Use the approximate expression for the output resistance $R_o$, $R_o \simeq (g_m r_o)(R_e \parallel r_\pi)$, to obtain a relationship between the output resistance $R_o$ and the current $I$. Hence, find the output resistance for $I = 0.1\,\text{mA}$, $0.2\,\text{mA}$, $0.5\,\text{mA}$, and $1\,\text{mA}$. For each case, give the required value of $R_e$.
 
+![Figure P8.59](../assets/images/ch8-fig-p8-59.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-61" title="Problem 8.61｜CE 放大器射極退化輸出電阻倍率" type="homework" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.61" topic="CG 與 CB 放大器">
@@ -122,6 +132,8 @@
 
 **Original (EN):** 8.63 The cascode amplifier in Fig. 8.28(a) is fabricated using two identical transistors having $V_A = 3\,\text{V}$ and operated at $V_{OV} = 0.15\,\text{V}$. What is the realized open-circuit voltage gain?
 
+![Figure 8.28](../assets/images/ch8-fig-8-28.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-64" title="Problem 8.64｜PMOS 疊接電流源品質因數" type="homework" source="Sedra/Smith 8e p.570 (PDF 600), Problem 8.64" topic="疊接放大器 (Cascode)">
@@ -129,6 +141,8 @@
 **中文題幹：** 對 Fig. 8.30 的疊接電流源，證明若兩顆電晶體相同，則 $I R_o = 2 |V_A|^2 / |V_{OV}|$。若電晶體的 $|V_A| = 3\,\text{V}$、$|V_{OV}| = 0.15\,\text{V}$、$\mu_p C_{ox} = 100\,\mu\text{A/V}^2$，分別求 (a) $I = 50\,\mu\text{A}$ 與 (b) $I = 200\,\mu\text{A}$ 所需的 $W/L$ 與實現的輸出電阻（假設 $V_{SD}$ 為最小需求值 $|V_{OV}|$）。
 
 **Original (EN):** D 8.64 For a cascode current source such as that in Fig. 8.30, show that if the two transistors are identical, the current $I$ supplied by the current source and the output resistance $R_o$ are related by $IR_o = 2|V_A|^2/|V_{OV}|$. Now consider the case of transistors that have $|V_A| = 3\,\text{V}$ and are operated at $|V_{OV}|$ of $0.15\,\text{V}$. Also, let $\mu_p C_{ox} = 100\,\mu\text{A/V}^2$. Find the $W/L$ ratios required and the output resistance realized for the two cases: (a) $I = 50\,\mu\text{A}$ and (b) $I = 200\,\mu\text{A}$. Assume that $V_{SD}$ for the two devices is the minimum required (i.e., $|V_{OV}|$).
+
+![Figure 8.30](../assets/images/ch8-fig-8-30.png)
 
 </PracticeCard>
 
@@ -138,6 +152,8 @@
 
 **Original (EN):** D *8.65 For a cascode current source, such as that in Fig. 8.30, show that if the two transistors are identical, the current $I$ supplied by the current source and the output resistance $R_o$ are related by $IR_o = \frac{2|V'_A|^2}{|V_{OV}|}L^2$. Now consider the case of a $0.18\,\mu\text{m}$ technology for which $|V'_A| = 5\,\text{V}/\mu\text{m}$ and let the transistors be operated at $|V_{OV}| = 0.2\,\text{V}$. Find the figure-of-merit $IR_o$ for the three cases of $L$ equal to the minimum channel length, twice the minimum, and three times the minimum. Complete the entries of the table at the bottom of the page ($I = 0.01\,\text{mA}$, $0.1\,\text{mA}$, $1.0\,\text{mA}$). (a) For each current value, what is the price paid for the increase in $R_o$ and $A_v$ obtained as $L$ is increased? (b) For each value of $L$, what advantage is obtained as $I$ is increased, and what is the price paid? (Hint: We will see in Chapter 10 that the amplifier bandwidth increases with $g_m$.) (c) Contrast the performance obtained from the circuit with the largest area with that obtained from the circuit with the smallest area.
 
+![Figure 8.30](../assets/images/ch8-fig-8-30.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-66" title="Problem 8.66｜0.13-μm 疊接放大器設計" type="homework" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.66" topic="疊接放大器 (Cascode)">
@@ -145,6 +161,10 @@
 **中文題幹：** 設計 Fig. 8.28(a) 疊接放大器，以獲得 $g_{m1} = 3\,\text{mA/V}$ 與 $R_o = 150\,\text{k}\Omega$（採用 Appendix K Table K.1 之 $0.13\,\mu\text{m}$ 製程）。求 $L, W/L, V_{G2}, I$（兩電晶體相同且 $V_{OV} = 0.15\,\text{V}$），並為最大負向輸出擺幅進行設計；求最低允許輸出電壓。
 
 **Original (EN):** D 8.66 [VE 8.4] Design the cascode amplifier of Fig. 8.28(a) to obtain $g_{m1} = 3\,\text{mA/V}$ and $R_o = 150\,\text{k}\Omega$. Use the $0.13\,\mu\text{m}$ technology whose parameters are specified in Table K.1 (Appendix K). Determine $L$, $W/L$, $V_{G2}$, and $I$. Use identical transistors operated at $V_{OV} = 0.15\,\text{V}$, and design for the maximum possible negative signal swing at the output. What is the value of the minimum permitted output voltage?
+
+![Figure 8.28](../assets/images/ch8-fig-8-28.png)
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
 
 </PracticeCard>
 
@@ -154,6 +174,8 @@
 
 **Original (EN):** D 8.67 Design the circuit of Fig. 8.30 to provide an output current of $100\,\mu\text{A}$. Use $V_{DD} = 1.3\,\text{V}$, and assume the PMOS transistors to be identical and have $\mu_p C_{ox} = 128\,\mu\text{A/V}^2$, $V_{tp} = -0.4\,\text{V}$, and $|V_A| = 3\,\text{V}$. The current source is to have the widest possible signal swing at its output. Design for $|V_{OV}| = 0.15\,\text{V}$, and specify the values of the transistor $W/L$ ratios and of $V_{G3}$ and $V_{G4}$. What is the highest allowable voltage at the output? What is the value of $R_o$?
 
+![Figure 8.30](../assets/images/ch8-fig-8-30.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-68" title="Problem 8.68｜CMOS 疊接放大器完整參數計算" type="homework" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.68" topic="疊接放大器 (Cascode)">
@@ -162,6 +184,8 @@
 
 **Original (EN):** 8.68 The cascode amplifier of Fig. 8.31 is operated at a current of $0.2\,\text{mA}$ with all devices operating at $|V_{OV}| = 0.25\,\text{V}$. All devices have $|V_A| = 4\,\text{V}$. Find $g_{m1}$, the output resistance of the amplifier, $R_{on}$, the output resistance of the current source, $R_{op}$, the overall output resistance, $R_o$, and the voltage gain, $A_v$.
 
+![Figure 8.31](../assets/images/ch8-fig-8-31.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-69" title="Problem 8.69｜0.18-μm CMOS 疊接放大器設計" type="homework" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.69" topic="疊接放大器 (Cascode)">
@@ -169,6 +193,10 @@
 **中文題幹：** 設計 Fig. 8.31 CMOS 疊接放大器，規格為 $g_{m1} = 1\,\text{mA/V}$、$A_v = -280\,\text{V/V}$。採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ 製程，所有元件通道長度 $L$ 相同且 $|V_{OV}| = 0.2\,\text{V}$。求所需的 $L, I$ 及四顆電晶體的 $W/L$ 比值（決定 $W/L$ 時忽略 Early 效應）。
 
 **Original (EN):** D 8.69 Design the CMOS cascode amplifier in Fig. 8.31 for the following specifications: $g_{m1} = 1\,\text{mA/V}$ and $A_v = -280\,\text{V/V}$. Assume that the amplifier is fabricated in the $0.18\,\mu\text{m}$ CMOS process specified in Table K.1 in Appendix K. Use the same channel length $L$ for all devices and operate all four devices at $|V_{OV}| = 0.2\,\text{V}$. Determine the required channel length $L$, the bias current $I$, and the $W/L$ ratio for each of four transistors. Assume that suitable bias voltages have been chosen, and neglect the Early effect in determining the $W/L$ ratios.
+
+![Figure 8.31](../assets/images/ch8-fig-8-31.png)
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
 
 </PracticeCard>
 
@@ -188,6 +216,8 @@
 
 **Original (EN):** 8.71 Consider the cascode amplifier of Fig. 8.31 with the dc component at the input $V_I = 0.6\,\text{V}$, $V_{G2} = 0.9\,\text{V}$, $V_{G3} = 0.4\,\text{V}$, $V_{G4} = 0.7\,\text{V}$, and $V_{DD} = 1.3\,\text{V}$. If all devices are matched, that is, $k_{n1} = k_{n2} = k_{p3} = k_{p4}$, and have equal $|V_t|$ of $0.4\,\text{V}$, what is the overdrive voltage at which the four transistors are operating? What is the allowable voltage range at the output?
 
+![Figure 8.31](../assets/images/ch8-fig-8-31.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-72" title="Problem 8.72｜帶負載 CMOS 疊接放大器增益" type="homework" source="Sedra/Smith 8e p.571 (PDF 601), Problem 8.72" topic="疊接放大器 (Cascode)">
@@ -195,6 +225,10 @@
 **中文題幹：** Fig. 8.32(a) 的 CMOS 疊接放大器具有相同的 CS 與 CG 電晶體，$W/L = 5.4\,\mu\text{m}/0.36\,\mu\text{m}$，偏壓於 $I = 0.2\,\text{mA}$，採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ 製程。負載電阻 $R_L$ 為多少時增益變成 $-100\,\text{V/V}$？共源極級的電壓增益為何？
 
 **Original (EN):** SIM 8.72 A CMOS cascode amplifier such as that in Fig. 8.32(a) has identical CS and CG transistors that have $W/L = 5.4\,\mu\text{m}/0.36\,\mu\text{m}$ and biased at $I = 0.2\,\text{mA}$. The circuit is fabricated in the $0.18\,\mu\text{m}$ process specified in Table K.1 in Appendix K. At what value of $R_L$ does the gain become $-100\,\text{V/V}$? What is the voltage gain of the common-source stage?
+
+![Figure 8.32](../assets/images/ch8-fig-8-32.png)
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
 
 </PracticeCard>
 
@@ -240,6 +274,8 @@
 
 **Original (EN):** 8.77 Consider the BJT cascode amplifier of Fig. 8.34 for the case that all transistors have equal $\beta$ and $r_o$. Show that the voltage gain $A_v$ can be expressed in the form $A_v = -\frac{1}{2}\frac{|V_A|/V_T}{(V_T/|V_A|) + (1/\beta)}$. Evaluate $A_v$ for the case $|V_A| = 5\,\text{V}$ and $\beta = 50$. Note that except for the fact that $\beta$ depends on $I$ as a second-order effect, the gain is independent of the bias current $I$!
 
+![Figure 8.34](../assets/images/ch8-fig-8-34.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-78" title="Problem 8.78｜雙極性疊接放大器增益計算" type="homework" source="Sedra/Smith 8e p.572 (PDF 602), Problem 8.78" topic="疊接放大器 (Cascode)">
@@ -274,6 +310,8 @@
 
 **Original (EN):** 8.81 Consider a cascode NMOS mirror using devices fabricated in the $0.13\,\mu\text{m}$ CMOS process specified in Table K.1 (Appendix K). Let all transistors have $W/L = 3.9\,\mu\text{m}/0.39\,\mu\text{m}$, and let $I_{\text{REF}} = 50\,\mu\text{A}$. Find the minimum voltage required at the output and the output resistance.
 
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-82" title="Problem 8.82｜0.18-μm 疊接 NMOS 電流鏡模擬與分析" type="homework" source="Sedra/Smith 8e p.573 (PDF 603), Problem 8.82" topic="改良型電流鏡">
@@ -281,6 +319,10 @@
 **中文題幹：** Fig. 8.36 的疊接 NMOS 電流鏡採用 Appendix K Table K.1 之 $0.18\,\mu\text{m}$ CMOS 製程，所有元件 $L = 0.54\,\mu\text{m}$，$W_1 = W_4 = 2.7\,\mu\text{m}$，$W_2 = W_3 = 27\,\mu\text{m}$，$I_{\text{REF}} = 20\,\mu\text{A}$。求輸出電流、$Q_2$ 與 $Q_3$ 閘極電壓、維持正常電流源工作的最低輸出電壓、$Q_2$ 與 $Q_3$ 的 $g_m$ 與 $r_o$，以及電流鏡的輸出電阻。
 
 **Original (EN):** SIM 8.82 A particular cascoded NMOS current mirror, such as that shown in Fig. 8.36, is fabricated in the $0.18\,\mu\text{m}$ CMOS process specified in Table K.1 (Appendix K). All transistors have equal channel lengths $L = 0.54\,\mu\text{m}$. Width $W_1 = W_4 = 2.7\,\mu\text{m}$, and $W_2 = W_3 = 27\,\mu\text{m}$. The reference current $I_{\text{REF}}$ is $20\,\mu\text{A}$. What output current results? What are the voltages at the gates of $Q_2$ and $Q_3$? What is the lowest voltage at the output for which proper current-source operation is possible? What are the values of $g_m$ and $r_o$ of $Q_2$ and $Q_3$? What is the output resistance of the mirror?
+
+![Figure 8.36](../assets/images/ch8-fig-8-36.png)
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
 
 </PracticeCard>
 
@@ -299,6 +341,8 @@
 **中文題幹：** 考慮 Fig. 8.37(a) 的 Wilson 電流鏡，參考電流 $I_{\text{REF}} = 0.2\,\text{mA}$，$\beta = 100$、$V_A = 20\,\text{V}$。求輸出電阻 $R_o$，以及 $Q_3$ 集極電壓改變 $+1\,\text{V}$ 時 $I_O$ 的絕對變化量與百分比變化。
 
 **Original (EN):** 8.84 Consider the Wilson current-mirror circuit of Fig. 8.37(a) when supplied with a reference current $I_{\text{REF}}$ of $0.2\,\text{mA}$. Find the output resistance $R_o$. What is the change in $I_O$ corresponding to a change of $+1\,\text{V}$ in the voltage at the collector of $Q_3$? Give both the absolute value and the percentage change. Let $\beta = 100$ and $V_A = 20\,\text{V}$.
+
+![Figure 8.37](../assets/images/ch8-fig-8-37.png)
 
 </PracticeCard>
 
@@ -326,6 +370,8 @@
 
 **Original (EN):** *8.87 For the Wilson current mirror of Fig. 8.37(a), show that the incremental input resistance seen by $I_{\text{REF}}$ is approximately $2V_T/I_{\text{REF}}$. (Neglect the Early effect in this derivation and assume a signal ground at the output.) Evaluate $R_{\text{in}}$ for $I_{\text{REF}} = 0.2\,\text{mA}$.
 
+![Figure 8.37](../assets/images/ch8-fig-8-37.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-88" title="Problem 8.88｜0.13-μm Wilson MOS 電流鏡" type="homework" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.88" topic="改良型電流鏡">
@@ -333,6 +379,10 @@
 **中文題幹：** Fig. 8.38(a) 的 Wilson MOS 電流鏡採用 Appendix K Table K.1 之 $0.13\,\mu\text{m}$ CMOS 製程，三顆電晶體相同，$L = 4L_{\min}$、$W/L = 16$、$I_{\text{REF}} = 100\,\mu\text{A}$。求 $Q_1, Q_2$ 閘極電壓、$Q_3$ 閘極電壓、$Q_3$ 汲極最低電壓與輸出電阻 $R_o$。
 
 **Original (EN):** 8.88 The Wilson MOS mirror in Fig. 8.38(a) is fabricated in the $0.13\,\mu\text{m}$ CMOS process specified in Table K.1 (Appendix K). All three transistors are identical with channel length $L = 4L_{\min}$ and $W/L = 16$. For $I_{\text{REF}} = 100\,\mu\text{A}$, find the voltage at the gates of $Q_1$ and $Q_2$, and the voltage at the gate of $Q_3$. What is the minimum voltage required at the drain of $Q_3$ for proper operation of the mirror? Find the output resistance $R_o$.
+
+![Figure 8.38](../assets/images/ch8-fig-8-38.png)
+
+![Table K.1 CMOS 製程典型參數（Appendix K）](../assets/images/appendix-table-k-1.png)
 
 </PracticeCard>
 
@@ -342,6 +392,8 @@
 
 **Original (EN):** 8.89 Show that the incremental input resistance (seen by $I_{\text{REF}}$) for the Wilson MOS mirror of Fig. 8.38(a) is $2/g_m$. Assume that all three transistors are identical and neglect the Early effect. Also, assume a signal ground at the output. (Hint: Replace all transistors by their T model and remember that $Q_1$ is equivalent to a resistance $1/g_m$.)
 
+![Figure 8.38](../assets/images/ch8-fig-8-38.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-90" title="Problem 8.90｜Wilson MOS 電流鏡系統誤差與改良" type="homework" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.90" topic="改良型電流鏡">
@@ -350,6 +402,8 @@
 
 **Original (EN):** *8.90 Consider the Wilson MOS mirror of Fig. 8.38(a) for the case of all transistors identical, with $W/L = 10$, $\mu_n C_{ox} = 400\,\mu\text{A/V}^2$, $V_{tn} = 0.5\,\text{V}$, and $V_A = 18\,\text{V}$. The mirror is fed with $I_{\text{REF}} = 180\,\mu\text{A}$. (a) Obtain an estimate of $V_{OV}$ and $V_{GS}$ at which the three transistors are operating, by neglecting the Early effect. (b) Noting that $Q_1$ and $Q_2$ are operating at different $V_{DS}$, obtain an approximate value for the difference in their currents and hence determine $I_O$. (c) To eliminate the systematic error between $I_O$ and $I_{\text{REF}}$ caused by the difference in $V_{DS}$ between $Q_1$ and $Q_2$, a diode-connected transistor $Q_4$ can be added to the circuit as shown in Fig. 8.38(c). What do you estimate $I_O$ to be now? (d) What is the minimum allowable voltage at the output node of the mirror? (e) Convince yourself that $Q_4$ will have no effect on the output resistance of the mirror. Find $R_o$. (f) What is the change in $I_O$ (both absolute value and percentage) that results from $\Delta V_O = 1\,\text{V}$?
 
+![Figure 8.38](../assets/images/ch8-fig-8-38.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-problem-8-91" title="Problem 8.91｜改良型 Wilson BJT 電流鏡" type="homework" source="Sedra/Smith 8e p.574 (PDF 604), Problem 8.91" topic="改良型電流鏡">
@@ -357,6 +411,10 @@
 **中文題幹：** 運用 Fig. 8.38(c) 改良型 Wilson MOS 電流鏡的概念，修改 Fig. 8.37(a) 的 Wilson BJT 電流鏡，以消除因 $Q_1$ 與 $Q_2$ 之 $V_{CE}$ 差異所造成的系統誤差。
 
 **Original (EN):** 8.91 Using the idea employed in the modified Wilson MOS mirror in Fig. 8.38(c), modify the Wilson BJT mirror of Fig. 8.37(a) to eliminate the systematic error resulting from the difference in $V_{CE}$ of $Q_1$ and $Q_2$.
+
+![Figure 8.38](../assets/images/ch8-fig-8-38.png)
+
+![Figure 8.37](../assets/images/ch8-fig-8-37.png)
 
 </PracticeCard>
 

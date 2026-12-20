@@ -5,7 +5,7 @@ description: 放大器基本原理、小訊號模型、基本組態、偏壓設�
 
 # Chapter 7 互動式題庫：電晶體放大器
 
-> 共 **182 題**：全部依 Sedra & Smith《Microelectronic Circuits》第 8 版第七章整理（繁體中文題意整理、頁碼來源與裁切電路圖 `Figure P7.x`），含 **16 道例題與影片例題**（Examples 7.1–7.12、VE 7.1–7.4）、**28 道章內練習**（Exercises 7.1–D7.45）與 **138 道章末習題**（Problems 7.1–7.138）。
+> 共 **182 題**：全部依 Sedra & Smith《Microelectronic Circuits》第 8 版第七章整理（繁體中文題意整理、頁碼來源與課本裁切圖表（`Figure 7.x`、`VE7.x`、`E7.x`、`P7.x` 與資料表）），含 **16 道例題與影片例題**（Examples 7.1–7.12、VE 7.1–7.4）、**28 道章內練習**（Exercises 7.1–D7.45）與 **138 道章末習題**（Problems 7.1–7.138）。
 
 <PracticeFilter prefix="elec-ch7-" />
 <PracticeProgress :total="182" prefix="elec-ch7-" />

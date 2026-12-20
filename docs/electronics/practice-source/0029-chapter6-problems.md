@@ -8,6 +8,8 @@
 
 **題意整理：** 依據課本 p.355 表格所測得的 6 組 NPN 電晶體端點電壓 $(E, B, C)$，分別判斷每組情況下電晶體處於哪種操作模式。
 
+![Table P6.1](../assets/images/ch6-table-p6-1.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch6-problem-6-2" title="Problem 6.2｜由集極電流比較飽和電流與接面面積" type="homework" source="Sedra/Smith 8e p.355 (PDF 385), Problem 6.2" topic="BJT 元件結構與物理">
@@ -92,11 +94,15 @@
 
 **題意整理：** 依據課本 p.356 表格中五顆 NPN（a–e）在主動區的量測值，補齊缺少的端點電流以及 $\alpha, \beta, I_S$。
 
+![Table P6.15](../assets/images/ch6-table-p6-15.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch6-problem-6-16" title="Problem 6.16｜建立四種 NPN 主動區等效模型" type="homework" source="Sedra/Smith 8e p.356 (PDF 386), Problem 6.16" topic="BJT 元件結構與物理">
 
 **題意整理：** 某 NPN 主動區操作於 $i_C = 1\,\text{mA}$、$v_{BE} = 0.7\,\text{V}$、$i_B = 10\,\mu\text{A}$。據此畫出對應 Fig. 6.5(a)–(d) 四種形式的大訊號等效模型並標註數值。
+
+![Figure 6.5](../assets/images/ch6-fig-6-5.png)
 
 </PracticeCard>
 
@@ -104,11 +110,17 @@
 
 **題意整理：** 利用 Fig. 6.5(b) 模型分析基極接地、集極經 $2\,\text{k}\Omega$ 接 $3\,\text{V}$、射極接抽離 $1\,\text{mA}$ 電流源的 NPN 電路。已知 $\beta = 100$、$I_S = 5\times 10^{-15}\,\text{A}$，求射極電壓、集極電壓與基極電流。
 
+![Figure 6.5](../assets/images/ch6-fig-6-5.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch6-problem-6-18" title="Problem 6.18｜共射極偏壓電阻設計" type="homework" source="Sedra/Smith 8e p.356 (PDF 386), Problem 6.18" topic="BJT 元件結構與物理">
 
 **題意整理：** 參考 Fig. 6.5(d) 與 Fig. 6.6(b)，已知 $\beta = 50$、$I_S = 5\times 10^{-15}\,\text{A}$、$V_{CC} = 5\,\text{V}$。計算使 $I_C = 0.5\,\text{mA}$ 且 $V_{CE} = 1\,\text{V}$ 所需的 $R_B$ 與 $R_C$。
+
+![Figure 6.5](../assets/images/ch6-fig-6-5.png)
+
+![Figure 6.6](../assets/images/ch6-fig-6-6.png)
 
 </PracticeCard>
 
@@ -122,6 +134,8 @@
 
 **題意整理：** 使用 Fig. 6.9 模型，設 $I_S = 10^{-15}\,\text{A}$、$v_{BE} = 0.7\,\text{V}$、$\beta = 100$、$I_{SC}/I_S = 100$。分別針對 $v_{CE} = 0.4, 0.3, 0.2\,\text{V}$ 求 $v_{BC}, i_{BC}, i_{BE}, i_B, i_C, i_C/i_B$，並求出使 $i_C = 0$ 的 $v_{CE}$。
 
+![Figure 6.9](../assets/images/ch6-fig-6-9.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch6-problem-6-21" title="Problem 6.21｜飽和壓降 $V_{CE\text{sat}}$ 公式推導" type="homework" source="Sedra/Smith 8e p.357 (PDF 387), Problem 6.21" topic="BJT 元件結構與物理">
@@ -133,6 +147,8 @@
 <PracticeCard id="elec-ch6-problem-6-22" title="Problem 6.22｜PNP 大訊號模型節點分析" type="homework" source="Sedra/Smith 8e p.357 (PDF 387), Problem 6.22" topic="BJT 元件結構與物理">
 
 **題意整理：** 參考 Fig. 6.11(b) 模型，設 PNP 的 $I_S = 10^{-15}\,\text{A}$、$\beta = 40$。射極接地、基極抽出 $10\,\mu\text{A}$、集極經 $10\,\text{k}\Omega$ 接 $-5\,\text{V}$，求集極電壓、射極電流與基極電壓。
+
+![Figure 6.11](../assets/images/ch6-fig-6-11.png)
 
 </PracticeCard>
 
@@ -158,11 +174,17 @@
 
 **題意整理：** 對照 Fig. 6.5 中 NPN 的四種大訊號等效電路，補齊 Fig. 6.11 中尚未繪出的另兩種 PNP 等效模型。
 
+![Figure 6.5](../assets/images/ch6-fig-6-5.png)
+
+![Figure 6.11](../assets/images/ch6-fig-6-11.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch6-problem-6-27" title="Problem 6.27｜PNP 飽和區等效電路" type="homework" source="Sedra/Smith 8e p.357 (PDF 387), Problem 6.27" topic="BJT 元件結構與物理">
 
 **題意整理：** 類比 Fig. 6.9 的 NPN 飽和模型，畫出 PNP 電晶體在飽和區的等效電路。
+
+![Figure 6.9](../assets/images/ch6-fig-6-9.png)
 
 </PracticeCard>
 
@@ -194,6 +216,8 @@
 
 **題意整理：** 將 Exercise 6.13 的雙電源改降至 $\pm 3\,\text{V}$，重新完成分析與設計。
 
+![Figure E6.13（Exercise 6.13）](../assets/images/ch6-fig-e6-13.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch6-problem-6-32" title="Problem 6.32｜PNP 雙電源偏壓電阻設計" type="homework" source="Sedra/Smith 8e p.358 (PDF 388), Problem 6.32" topic="BJT 電流-電壓特性">
@@ -208,11 +232,15 @@
 
 **題意整理：** 若將 Example 6.2 的設計值換成 Appendix J 中最接近的 $5\%$ 標準電阻 $5.1\,\text{k}\Omega$ 與 $6.8\,\text{k}\Omega$，採近似假設（$V_{BE} \simeq 0.7\,\text{V}, \alpha \simeq 1$）估算集極電流與集極電壓。
 
+![Figure 6.15（Example 6.2）](../assets/images/ch6-fig-6-15.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch6-problem-6-34" title="Problem 6.34｜VE 6.1 對應偏壓設計" type="homework" source="Sedra/Smith 8e p.359 (PDF 389), Problem 6.34" topic="BJT 電流-電壓特性">
 
 **題意整理：** 設計 Fig. VE6.1 電路使 $I_C = 0.5\,\text{mA}$ 且 $V_C = 0\,\text{V}$。已知電晶體在 $i_C = 1\,\text{mA}$ 時 $v_{BE} = 0.7\,\text{V}$ 且 $\beta = 100$。（對應影片例題 VE 6.1）
+
+![Figure VE6.1](../assets/images/ch6-fig-ve6-1.png)
 
 </PracticeCard>
 
@@ -233,6 +261,8 @@
 <PracticeCard id="elec-ch6-problem-6-37" title="Problem 6.37｜含 $I_{CBO}$ 之 NPN 模型分析" type="homework" source="Sedra/Smith 8e p.359 (PDF 389), Problem 6.37" topic="BJT 電流-電壓特性">
 
 **題意整理：** 在 Fig. 6.19(a) 的 NPN 模型中加入 $I_{CBO}$ 電流源（忽略 $r_o$），寫出端電流 $i_B, i_C, i_E$ 的關係式，並求基極開路、射極接地、集極接正電源時的射極與集極電流。
+
+![Figure 6.19](../assets/images/ch6-fig-6-19.png)
 
 </PracticeCard>
 
@@ -290,6 +320,8 @@
 
 **題意整理：** 仿照 Fig. 6.19 中的 NPN 模型，繪出對應的 PNP 大訊號等效電路模型。
 
+![Figure 6.19](../assets/images/ch6-fig-6-19.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch6-problem-6-47" title="Problem 6.47｜直流 $\beta$ 與增量 $\beta_{ac}$ 區別" type="homework" source="Sedra/Smith 8e p.360 (PDF 390), Problem 6.47" topic="BJT 電流-電壓特性">
@@ -309,6 +341,10 @@
 <PracticeCard id="elec-ch6-problem-6-49" title="Problem 6.49｜飽和區強迫 $\beta$ 與功耗最佳化設計" type="homework" source="Sedra/Smith 8e p.360 (PDF 390), Problem 6.49" topic="BJT 電流-電壓特性">
 
 **題意整理：** 參考 Fig. P6.48 令 $V_{BB} = V_{CC}$，利用 Fig. 6.21 飽和模型推導 $\beta_{\text{forced}}$ 與 $V_{CC}, R_B/R_C$ 的關係式及總功耗公式。當 $V_{CC} = 5\,\text{V}$ 時，選用 $1\%$ 標準電阻使 $\beta_{\text{forced}}$ 最接近 $10$ 且總功耗不超過 $20\,\text{mW}$。
+
+![Figure 6.21](../assets/images/ch6-fig-6-21.png)
+
+![Figure P6.48](../assets/images/ch6-fig-p6-48.png)
 
 </PracticeCard>
 
@@ -332,6 +368,8 @@
 
 **題意整理：** 承 Fig. P6.51（$\beta$ 很大），求電晶體維持主動區的最高 $V_B$，以及使其進入飽和區且 $\beta_{\text{forced}} = 3$ 時的 $V_B$。
 
+![Figure P6.51](../assets/images/ch6-fig-p6-51.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch6-problem-6-53" title="Problem 6.53｜雙電源 NPN 全區間模式分析" type="homework" source="Sedra/Smith 8e p.361 (PDF 391), Problem 6.53" topic="BJT 直流電路分析">
@@ -353,6 +391,8 @@
 <PracticeCard id="elec-ch6-problem-6-55" title="Problem 6.55｜分壓偏壓設計與有限 $\beta$ 誤差" type="homework" source="Sedra/Smith 8e p.361 (PDF 391), Problem 6.55" topic="BJT 直流電路分析">
 
 **題意整理：** 在 Fig. P6.51 中以跨接 $5\,\text{V}$ 的分壓網路產生 $V_B = 1.5\,\text{V}$（忽略基極電流、分壓電流設為 $0.1\,\text{mA}$）。完成設計後，改以 $\beta = 100$ 重算集極電流與集極電壓。
+
+![Figure P6.51](../assets/images/ch6-fig-p6-51.png)
 
 </PracticeCard>
 
@@ -382,6 +422,8 @@
 
 **題意整理：** 在 Fig. P6.58 中改設 $\beta = 50$，求 $V_B, V_E, V_C$ 並驗證電晶體處於主動區；並求維持主動區時 $R_C$ 的最大值。
 
+![Figure P6.58](../assets/images/ch6-fig-p6-58.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch6-problem-6-60" title="Problem 6.60｜集極回授偏壓隨 $R_B$ 變化" type="homework" source="Sedra/Smith 8e p.362 (PDF 392), Problem 6.60" topic="BJT 直流電路分析">
@@ -405,6 +447,10 @@
 <PracticeCard id="elec-ch6-problem-6-62" title="Problem 6.62｜五組 BJT 節點分析（$\beta = 100$）" type="homework" source="Sedra/Smith 8e p.363 (PDF 393), Problem 6.62" topic="BJT 直流電路分析">
 
 **題意整理：** 承 Problem 6.61（Fig. P6.61），改用有限 $\beta = 100$ 重新求出所有標註的節點電壓與支路電流。
+
+![Figure P6.61 (a)–(b)](../assets/images/ch6-fig-p6-61a.png)
+
+![Figure P6.61 (c)–(e)](../assets/images/ch6-fig-p6-61b.png)
 
 </PracticeCard>
 
@@ -451,6 +497,8 @@
 <PracticeCard id="elec-ch6-problem-6-68" title="Problem 6.68｜VE 6.4 對應基射極電壓分析" type="homework" source="Sedra/Smith 8e p.364 (PDF 394), Problem 6.68" topic="BJT 直流電路分析">
 
 **題意整理：** 參考 Fig. VE6.4（$\beta = 50$），分別求輸入 $v_I = 0, -2, +2.5, +5\,\text{V}$ 時的 $V_B$ 與 $V_E$。（對應影片例題 VE 6.4）
+
+![Figure VE6.4](../assets/images/ch6-fig-ve6-4.png)
 
 </PracticeCard>
 

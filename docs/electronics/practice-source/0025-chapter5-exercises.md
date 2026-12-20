@@ -87,6 +87,8 @@
 (e) 若 $\lambda = -0.2\,\text{V}^{-1}$，求 (d) 工作點對應的 $r_o$。
 (f) 承 (e)，分別求 $v_D = +1\,\text{V}$ 與 $v_D = 0\,\text{V}$ 時的 $i_D$，據此計算等效輸出電阻並與 (e) 比較。
 
+![Figure E5.7](../assets/images/ch5-fig-e5-7.png)
+
 <template #solution>
 
 參考答案：(a) $v_G < +1.3\,\text{V}$；(b) $v_D > v_G + 0.5\,\text{V}$；(c) $v_D < v_G + 0.5\,\text{V}$；(d) $0.32\,\text{V}$、$0.98\,\text{V}$、$v_D < 1.48\,\text{V}$；(e) $100\,\text{k}\Omega$；(f) $58\,\mu\text{A}$、$68\,\mu\text{A}$、$100\,\text{k}\Omega$（相同）。
@@ -97,6 +99,8 @@
 <PracticeCard id="elec-ch5-exercise-d5-9" title="Exercise D5.9｜單電晶體直流偏壓電阻設計" type="exercise" source="Sedra/Smith 8e p.276 (PDF 306), Exercise D5.9" topic="MOSFET 直流偏壓">
 
 **題意整理：** 針對 Fig. E5.9 電路，求使 $V_D = 0.7\,\text{V}$ 所需的電阻 $R$。已知 MOSFET 參數為 $V_{tn} = 0.5\,\text{V}$、$\mu_n C_{ox} = 0.4\,\text{mA/V}^2$、$W/L = 2.2\,\mu\text{m}/0.18\,\mu\text{m}$，且 $\lambda = 0$。
+
+![Figure E5.9](../assets/images/ch5-fig-e5-9.png)
 
 <template #solution>
 
@@ -109,6 +113,10 @@
 
 **題意整理：** Fig. E5.10 是在 Fig. E5.9 電路中再加入與 $Q_1$ 相同的電晶體 $Q_2$ 與電阻 $R_2$。沿用 Exercise D5.9 的結果，求使 $Q_2$ 操作於飽和區邊界所需的 $R_2$。
 
+![Figure E5.10](../assets/images/ch5-fig-e5-10.png)
+
+![Figure E5.9](../assets/images/ch5-fig-e5-9.png)
+
 <template #solution>
 
 參考答案：$R_2 = 50\,\text{k}\Omega$。
@@ -119,6 +127,8 @@
 <PracticeCard id="elec-ch5-exercise-5-12" title="Exercise 5.12｜分壓偏壓電路汲極電阻上限" type="exercise" source="Sedra/Smith 8e p.280 (PDF 310), Exercise 5.12" topic="MOSFET 直流偏壓">
 
 **題意整理：** 在 Fig. 5.24 的電路中，欲維持電晶體操作於飽和模式，汲極電阻 $R_D$ 最大可取多少？
+
+![Figure 5.24](../assets/images/ch5-fig-5-24.png)
 
 <template #solution>
 
@@ -131,6 +141,8 @@
 
 **題意整理：** 採用 Example 5.6 的同一顆 MOSFET，重新設計 Fig. 5.24 電路以滿足以下規格：$V_{DD} = +5\,\text{V}$、$I_D = 0.32\,\text{mA}$、$V_S = 1.6\,\text{V}$、$V_D = 3.4\,\text{V}$，且流經分壓電阻 $R_{G1}$、$R_{G2}$ 的電流為 $1\,\mu\text{A}$。
 
+![Figure 5.24](../assets/images/ch5-fig-5-24.png)
+
 <template #solution>
 
 參考答案：$R_{G1} = 1.6\,\text{M}\Omega$；$R_{G2} = 3.4\,\text{M}\Omega$；$R_S = R_D = 5\,\text{k}\Omega$。
@@ -141,6 +153,8 @@
 <PracticeCard id="elec-ch5-exercise-5-15" title="Exercise 5.15｜互補式 MOS 對稱電路工作點分析" type="exercise" source="Sedra/Smith 8e p.284 (PDF 314), Exercise 5.15" topic="CMOS 直流分析">
 
 **題意整理：** Fig. E5.15 中的 NMOS 與 PMOS 完全匹配，滿足 $k'_n(W_n/L_n) = k'_p(W_p/L_p) = 1\,\text{mA/V}^2$、$V_{tn} = -V_{tp} = 1\,\text{V}$ 與 $\lambda = 0$。分別求 $V_I = 0\,\text{V}$、$+2.5\,\text{V}$ 與 $-2.5\,\text{V}$ 時的 $I_{DN}$、$I_{DP}$ 與輸出電壓 $V_O$。
+
+![Figure E5.15](../assets/images/ch5-fig-e5-15.png)
 
 <template #solution>
 

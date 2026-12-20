@@ -8,6 +8,8 @@
 
 **題意整理：** 考慮 Fig. 7.2(a) 放大器，已知 $V_{DD} = 1.8\,\text{V}$、$R_D = 17.5\,\text{k}\Omega$、$V_t = 0.4\,\text{V}$、$k_n = 4\,\text{mA/V}^2$ 與 $\lambda = 0$。求電壓轉移曲線（VTC）中主動區（飽和區）線段的兩個端點 $A$、$B$ 座標，並假設 $v_{GS}|_C = V_{DD}$ 求 $v_{DS}|_C$。
 
+![Figure 7.2](../assets/images/ch7-fig-7-2.png)
+
 <template #solution>
 
 參考答案：$A: (0.4\,\text{V}, 1.8\,\text{V})$；$B: (0.613\,\text{V}, 0.213\,\text{V})$；$v_{DS}|_C = 18\,\text{mV}$。
@@ -18,6 +20,8 @@
 <PracticeCard id="elec-ch7-exercise-d7-2" title="Exercise D7.2｜兩種達成 -10 倍增益的 MOS 設計" type="exercise" source="Sedra/Smith 8e p.375 (PDF 405), Exercise D7.2" topic="MOS 小訊號放大器">
 
 **題意整理：** 針對 Example 7.1 的放大器，分別提出兩種達到電壓增益 $-10\,\text{V/V}$ 的設計：(a) 維持 $V_{OV}$ 不變而調整 $R_D$；(b) 維持 $R_D$ 不變而調整 $V_{OV}$。各別列出 $V_{GS}$、$I_D$、$R_D$ 與 $V_{DS}$。
+
+![Figure 7.4（Example 7.1）](../assets/images/ch7-fig-7-4.png)
 
 <template #solution>
 
@@ -30,6 +34,8 @@
 
 **題意整理：** 承 Example 7.2，維持 $I_C = 1\,\text{mA}$ 不變，求使電壓增益達到 $-320\,\text{V/V}$ 的 $R_C$。若 $v_{CE}$ 不得低於 $0.3\,\text{V}$，求輸出端最大允許負向訊號擺幅及對應的近似輸入振幅（假設線性操作）。
 
+![Figure 7.6（Example 7.2）](../assets/images/ch7-fig-7-6.png)
+
 <template #solution>
 
 參考答案：$R_C = 8\,\text{k}\Omega$；輸出負擺幅 $1.7\,\text{V}$；輸入振幅約 $5.3\,\text{mV}$。
@@ -40,6 +46,8 @@
 <PracticeCard id="elec-ch7-exercise-7-4" title="Exercise 7.4｜MOS 小訊號增益與二次諧波失真" type="exercise" source="Sedra/Smith 8e p.388 (PDF 418), Exercise 7.4" topic="MOS 小訊號模型">
 
 **題意整理：** Fig. 7.10 放大器參數為 $V_{DD} = 5\,\text{V}$、$R_D = 10\,\text{k}\Omega$、$V_t = 1\,\text{V}$、$k'_n = 20\,\mu\text{A/V}^2$、$W/L = 20$、$V_{GS} = 2\,\text{V}$ 與 $\lambda = 0$。求：(a) $I_D$ 與 $V_D$；(b) $g_m$；(c) 電壓增益；(d) 輸入 $v_{gs} = 0.2\sin\omega t\,\text{V}$ 時的 $v_{ds}$ 及 $v_{DS}$ 最大最小值；(e) 以精確平方律展開 $i_D$，求直流偏移與二次諧波失真百分比。
+
+![Figure 7.10](../assets/images/ch7-fig-7-10.png)
 
 <template #solution>
 
@@ -85,6 +93,8 @@
 
 **題意整理：** 考慮 Fig. 7.16(a) 放大器（移除負載 $R_L$ 並忽略通道長度調變），設 $V_{DD} = 5\,\text{V}$、$V_t = 0.7\,\text{V}$、$k_n = 1\,\text{mA/V}^2$。求達到電壓增益 $-25\,\text{V/V}$ 與輸入電阻 $0.5\,\text{M}\Omega$ 所需的 $V_{OV}$、$I_D$、$R_D$ 與 $R_G$，以及最大允許輸入訊號 $v_i$。
 
+![Figure 7.16](../assets/images/ch7-fig-7-16.png)
+
 <template #solution>
 
 參考答案：$0.319\,\text{V}$；$50.9\,\mu\text{A}$；$78.5\,\text{k}\Omega$；$13\,\text{M}\Omega$；$27\,\text{mV}$。
@@ -95,6 +105,8 @@
 <PracticeCard id="elec-ch7-exercise-7-19" title="Exercise 7.19｜提高 CB 放大器集極電阻" type="exercise" source="Sedra/Smith 8e p.415 (PDF 445), Exercise 7.19" topic="BJT T 等效模型">
 
 **題意整理：** 將 Example 7.7 放大器的集極電阻 $R_C$ 增至 $7.5\,\text{k}\Omega$。求新的 $V_C$、$A_v$ 以及對應 $10\,\text{mV}$ 峰值輸入正弦波的輸出正弦波峰值。
+
+![Figure 7.31（Example 7.7）](../assets/images/ch7-fig-7-31.png)
 
 <template #solution>
 
@@ -110,6 +122,8 @@
 (a) 忽略 Early 效應，求基極、射極與集極直流電壓。
 (b) 求 $g_m$、$r_\pi$ 與 $r_o$。
 (c) 將 $Z$ 端接地、$X$ 端接 $R_{\text{sig}} = 2\,\text{k}\Omega$ 的訊號源 $v_{\text{sig}}$、$Y$ 端接 $8\,\text{k}\Omega$ 負載，求總電壓增益 $v_o/v_{\text{sig}}$，並計算忽略 $r_o$ 所造成的增益大小誤差。
+
+![Figure E7.20](../assets/images/ch7-fig-e7-20.png)
 
 <template #solution>
 
@@ -177,6 +191,8 @@
 
 **題意整理：** 設計源極隨耦器實現 Fig. 7.42(c) 的緩衝放大器。若 MOSFET 操作於 $V_{OV} = 0.25\,\text{V}$，求偏壓電流 $I_D$、輸出訊號振幅以及閘源極間的訊號振幅 $v_{gs}$。
 
+![Figure 7.42](../assets/images/ch7-fig-7-42.png)
+
 <template #solution>
 
 參考答案：$1.25\,\text{mA}$；$0.91\,\text{V}$；$91\,\text{mV}$。
@@ -210,6 +226,8 @@
 
 **題意整理：** 沿用 Example 7.11 的 MOSFET（$V_t = 1\,\text{V}$、$k'_n(W/L) = 1\,\text{mA/V}^2$、$\lambda = 0$），若改用固定 $V_{GS}$ 偏壓建立 $I_D = 0.5\,\text{mA}$，求所需的 $V_{GS}$；當更換為 $V_t = 1.5\,\text{V}$ 的元件時，$I_D$ 的百分比變化為何？
 
+![Figure 7.50（Example 7.11）](../assets/images/ch7-fig-7-50.png)
+
 <template #solution>
 
 參考答案：$V_{GS} = 2\,\text{V}$；$-75\%$。
@@ -220,6 +238,8 @@
 <PracticeCard id="elec-ch7-exercise-d7-33" title="Exercise D7.33｜雙電源 MOS 偏壓標準電阻設計" type="exercise" source="Sedra/Smith 8e p.453 (PDF 483), Exercise D7.33" topic="MOSFET 偏壓技術">
 
 **題意整理：** 設計 Fig. 7.50(e) 電路（$V_t = 1\,\text{V}$、$k'_n(W/L) = 1\,\text{mA/V}^2$、$\lambda = 0$、$V_{DD} = V_{SS} = 5\,\text{V}$），目標 $I_D = 0.5\,\text{mA}$ 且 $V_D = +2\,\text{V}$。採用標準 $5\%$ 電阻值，求實際的 $I_D$、$V_D$ 與 $V_S$。
+
+![Figure 7.50](../assets/images/ch7-fig-7-50.png)
 
 <template #solution>
 
@@ -232,6 +252,8 @@
 
 **題意整理：** 設計 Fig. 7.52 電路（$V_{DD} = +5\,\text{V}$、$k_n = 1\,\text{mA/V}^2$、$V_t = 1\,\text{V}$、$\lambda = 0$），目標 $I_D = 0.5\,\text{mA}$。選用標準 $5\%$ 電阻值 $R_D$，求實際得到的 $I_D$ 與 $V_D$。
 
+![Figure 7.52](../assets/images/ch7-fig-7-52.png)
+
 <template #solution>
 
 參考答案：$R_D = 6.2\,\text{k}\Omega$；$I_D \approx 0.49\,\text{mA}$；$V_D \approx 1.96\,\text{V}$。
@@ -242,6 +264,8 @@
 <PracticeCard id="elec-ch7-exercise-7-35" title="Exercise 7.35｜BJT 兩種偏壓設計對 β 變動的敏感度" type="exercise" source="Sedra/Smith 8e p.459 (PDF 489), Exercise 7.35" topic="BJT 偏壓技術">
 
 **題意整理：** 針對 Example 7.12 的設計 1，若電晶體 $\beta$ 介於 $50$ 至 $150$，求 $I_E$ 的預期範圍與相對標稱值（$1\,\text{mA}$）的百分比變化範圍。再對設計 2 重複計算。
+
+![Figure 7.54（Example 7.12）](../assets/images/ch7-fig-7-54.png)
 
 <template #solution>
 
@@ -254,6 +278,8 @@
 
 **題意整理：** 將 Fig. 7.55 雙電源（$+10\,\text{V}$ 與 $-5\,\text{V}$）偏壓用於 CB 放大器，建立 $I_E = 1\,\text{mA}$ 並提供最高可能電壓增益，同時允許集極有 $\pm 2\,\text{V}$ 的訊號擺幅。
 
+![Figure 7.55](../assets/images/ch7-fig-7-55.png)
+
 <template #solution>
 
 參考答案：$R_B = 0$；$R_E = 4.3\,\text{k}\Omega$；$R_C = 8.4\,\text{k}\Omega$。
@@ -264,6 +290,8 @@
 <PracticeCard id="elec-ch7-exercise-d7-37" title="Exercise D7.37｜集基回授電阻偏壓設計" type="exercise" source="Sedra/Smith 8e p.461 (PDF 491), Exercise D7.37" topic="BJT 偏壓技術">
 
 **題意整理：** 設計 Fig. 7.56 電路（$V_{CC} = 10\,\text{V}$、$\beta = 100$），建立 $I_E = 1\,\text{mA}$、最大增益與集極 $\pm 2\,\text{V}$ 訊號擺幅（即 $V_{CE} = +2.3\,\text{V}$）。
+
+![Figure 7.56](../assets/images/ch7-fig-7-56.png)
 
 <template #solution>
 
@@ -276,6 +304,8 @@
 
 **題意整理：** 設計 Fig. 7.57(b) 偏壓電路（$V_t = 1\,\text{V}$、$k_n = 4\,\text{mA/V}^2$、$V_A = 100\,\text{V}$、$V_{DD} = 15\,\text{V}$），目標 $I_D = 0.5\,\text{mA}$、$V_S = 3.5\,\text{V}$、$V_D = 6\,\text{V}$，分壓支路電流 $2\,\mu\text{A}$。求 $R_S$、$R_D$、$R_{G1}$、$R_{G2}$ 以及偏壓點的 $g_m$ 與 $r_o$。
 
+![Figure 7.57](../assets/images/ch7-fig-7-57.png)
+
 <template #solution>
 
 參考答案：$R_S = 7\,\text{k}\Omega$；$R_D = 18\,\text{k}\Omega$；$R_{G1} = 5\,\text{M}\Omega$；$R_{G2} = 2.5\,\text{M}\Omega$；$g_m = 2\,\text{mA/V}$；$r_o = 200\,\text{k}\Omega$。
@@ -286,6 +316,8 @@
 <PracticeCard id="elec-ch7-exercise-7-39" title="Exercise 7.39｜分離式 CS 放大器總增益" type="exercise" source="Sedra/Smith 8e p.463 (PDF 493), Exercise 7.39" topic="分離式放大器設計">
 
 **題意整理：** 沿用 Exercise D7.38 的設計，當 $R_{\text{sig}} = 100\,\text{k}\Omega$ 且 $R_L = 20\,\text{k}\Omega$ 時，求 Fig. 7.57(a) 放大器的 $R_{\text{in}}$、$R_o$ 與總電壓增益 $G_v$。
+
+![Figure 7.57](../assets/images/ch7-fig-7-57.png)
 
 <template #solution>
 
@@ -298,6 +330,8 @@
 
 **題意整理：** 設計 Fig. 7.60(a) 的 CB 放大器（雙電源 $\pm 5\,\text{V}$、$R_L = 8\,\text{k}\Omega$、$\alpha \approx 1$），使輸入電阻匹配 $50\,\Omega$ 纜線（假設 $R_E \gg r_e$），且集極直流電壓 $V_C = +1\,\text{V}$。求 $R_C$、$R_E$、總電壓增益與對應 $10\,\text{mV}$ 峰值輸入的輸出峰值。
 
+![Figure 7.60](../assets/images/ch7-fig-7-60.png)
+
 <template #solution>
 
 參考答案：$R_C = 8\,\text{k}\Omega$；$R_E = 8.6\,\text{k}\Omega$；$G_v = 40\,\text{V/V}$；輸出峰值 $0.4\,\text{V}$。
@@ -308,6 +342,8 @@
 <PracticeCard id="elec-ch7-exercise-d7-45" title="Exercise D7.45｜分離式射極隨耦器完整設計" type="exercise" source="Sedra/Smith 8e p.472 (PDF 502), Exercise D7.45" topic="分離式放大器設計">
 
 **題意整理：** 設計 Fig. 7.61(a) 的射極隨耦器（雙電源 $\pm 5\,\text{V}$、$\beta = 100$、$V_{BE} = 0.7\,\text{V}$、$V_A = 100\,\text{V}$），目標 $I_E = 1\,\text{mA}$ 且允許 $R_B$ 上有 $1\,\text{V}$ 直流壓降。求 $R_B$ 與 $R_E$；當 $R_{\text{sig}} = 50\,\text{k}\Omega$、$R_L = 1\,\text{k}\Omega$ 時，求 $R_{\text{in}}$、$v_i/v_{\text{sig}}$、$v_o/v_i$、$G_v$ 與 $R_{\text{out}}$。
+
+![Figure 7.61](../assets/images/ch7-fig-7-61.png)
 
 <template #solution>
 

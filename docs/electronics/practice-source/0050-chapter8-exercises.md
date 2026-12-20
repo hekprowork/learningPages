@@ -10,6 +10,8 @@
 
 **Original (EN):** D8.1 In the current source of Example 8.1, it is required to reduce the change in output current, $\Delta I_O$, corresponding to a change in output voltage, $\Delta V_O$, of $1\,\text{V}$ to $1\%$ of $I_O$. What should the dimensions of $Q_1$ and $Q_2$ be changed to? Assume that $Q_1$ and $Q_2$ are to remain matched.
 
+![Figure 8.1（Example 8.1）](../assets/images/ch8-fig-8-1.png)
+
 <template #solution>
 
 課本參考答案（Ans.）：$L = 5\,\mu\text{m}$；$W = 50\,\mu\text{m}$。
@@ -23,6 +25,8 @@
 
 **Original (EN):** D8.2 For the circuit of Fig. 8.4, let $V_{DD} = V_{SS} = 1.5\,\text{V}$, $V_{tn} = 0.6\,\text{V}$, $V_{tp} = -0.6\,\text{V}$, all channel lengths $= 1\,\mu\text{m}$, $k'_n = 200\,\mu\text{A/V}^2$, $k'_p = 80\,\mu\text{A/V}^2$, and $\lambda = 0$. For $I_{\text{REF}} = 10\,\mu\text{A}$, find the widths of all transistors to obtain $I_2 = 60\,\mu\text{A}$, $I_3 = 20\,\mu\text{A}$, and $I_5 = 80\,\mu\text{A}$. The voltage at the drain of $Q_2$ must be allowed to go down to within $0.2\,\text{V}$ of the negative supply, and the voltage at the drain of $Q_5$ must be allowed to go up to within $0.2\,\text{V}$ of the positive supply.
 
+![Figure 8.4](../assets/images/ch8-fig-8-4.png)
+
 <template #solution>
 
 課本參考答案（Ans.）：$W_1 = 2.5\,\mu\text{m}$；$W_2 = 15\,\mu\text{m}$；$W_3 = 5\,\mu\text{m}$；$W_4 = 12.5\,\mu\text{m}$；$W_5 = 50\,\mu\text{m}$。
@@ -35,6 +39,8 @@
 **中文題幹：** 假設可用 BJT 的飽和電流 $I_S = 10^{-15}\,\text{A}$、$\beta = 100$、$V_A = 50\,\text{V}$，設計 Fig. 8.9 電流源電路於 $V_O = 2\,\text{V}$ 時提供 $I_O = 0.5\,\text{mA}$，電源 $V_{CC} = 5\,\text{V}$。求 $I_{\text{REF}}$、$R$ 與 $V_{O\min}$，並求 $V_O = 5\,\text{V}$ 時的輸出電流。
 
 **Original (EN):** D8.4 Assuming the availability of BJTs with scale currents $I_S = 10^{-15}\,\text{A}$, $\beta = 100$, and $V_A = 50\,\text{V}$, design the current-source circuit of Fig. 8.9 to provide an output current $I_O = 0.5\,\text{mA}$ at $V_O = 2\,\text{V}$. The power supply $V_{CC} = 5\,\text{V}$. Give the values of $I_{\text{REF}}$, $R$, and $V_{O\min}$. Also, find $I_O$ at $V_O = 5\,\text{V}$.
+
+![Figure 8.9](../assets/images/ch8-fig-8-9.png)
 
 <template #solution>
 
@@ -53,6 +59,8 @@ $$
 
 **Original (EN):** 8.5 Figure E8.5 shows an $N$-output current mirror. Assuming that all transistors are matched and have finite $\beta$ and ignoring the effect of finite output resistances, show that $I_1 = I_2 = \cdots = I_N = \dfrac{I_{\text{REF}}}{1 + (N+1)/\beta}$.
 
+![Figure E8.5](../assets/images/ch8-fig-e8-5.png)
+
 </PracticeCard>
 
 <PracticeCard id="elec-ch8-exercise-8-6" title="Exercise D8.6｜MOS 電流鏡輸入／輸出電阻與誤差" type="exercise" source="Sedra/Smith 8e p.518 (PDF 548), Exercise D8.6" topic="IC 偏壓與電流鏡">
@@ -60,6 +68,8 @@ $$
 **中文題幹：** Fig. 8.12(a) 電流鏡中的 MOSFET 通道長度相等，$\mu_n C_{ox} = 400\,\mu\text{A/V}^2$、$V'_A = 20\,\text{V}/\mu\text{m}$。若輸入偏壓電流為 $100\,\mu\text{A}$，求 $W_1$、$W_2$、$L_1$ 與 $L_2$，使理想短路電流增益為 $5\,\text{A/A}$、輸入電阻為 $1\,\text{k}\Omega$、輸出電阻為 $40\,\text{k}\Omega$。預期的電流轉換比百分比誤差為何？
 
 **Original (EN):** D8.6 The MOSFETs in the current mirror of Fig. 8.12(a) have equal channel lengths, $\mu_n C_{ox} = 400\,\mu\text{A/V}^2$, and $V'_A = 20\,\text{V}/\mu\text{m}$. If the input bias current is $100\,\mu\text{A}$, find $W_1$, $W_2$, $L_1$, and $L_2$ to obtain a short-circuit current gain that is ideally $5\,\text{A/A}$, an input resistance of $1\,\text{k}\Omega$, and an output resistance of $40\,\text{k}\Omega$. What is the expected percentage error in the current transfer ratio?
+
+![Figure 8.12](../assets/images/ch8-fig-8-12.png)
 
 <template #solution>
 
@@ -86,6 +96,8 @@ $$
 **中文題幹：** Fig. 8.16(a) 的 CMOS 共源極放大器以 $0.18\,\mu\text{m}$ 製程製作，所有電晶體尺寸皆為 $W/L = 7.2\,\mu\text{m}/0.36\,\mu\text{m}$，$k'_n = 387\,\mu\text{A/V}^2$、$k'_p = 86\,\mu\text{A/V}^2$、$I_{\text{REF}} = 100\,\mu\text{A}$、$V'_{An} = 5\,\text{V}/\mu\text{m}$、$|V'_{Ap}| = 6\,\text{V}/\mu\text{m}$。求 $g_{m1}$、$r_{o1}$、$r_{o2}$ 與電壓增益。
 
 **Original (EN):** 8.8 A CMOS common-source amplifier such as that in Fig. 8.16(a), fabricated in a $0.18\,\mu\text{m}$ technology, has $W/L = 7.2\,\mu\text{m}/0.36\,\mu\text{m}$ for all transistors, $k'_n = 387\,\mu\text{A/V}^2$, $k'_p = 86\,\mu\text{A/V}^2$, $I_{\text{REF}} = 100\,\mu\text{A}$, $V'_{An} = 5\,\text{V}/\mu\text{m}$, and $|V'_{Ap}| = 6\,\text{V}/\mu\text{m}$. Find $g_{m1}$, $r_{o1}$, $r_{o2}$, and the voltage gain.
+
+![Figure 8.16](../assets/images/ch8-fig-8-16.png)
 
 <template #solution>
 
@@ -139,6 +151,8 @@ $$
 
 **Original (EN):** D8.19 If in Example 8.4, $L$ of each of $Q_3$ and $Q_4$ is halved while $W/L$ is changed to allow $I_D$ and $V_{OV}$ to remain unchanged, find the new values of $R_o$ and $W/L$. [Hint: In computing the required $(W/L)$, note that $|V_A|$ has changed.]
 
+![Figure 8.30（Example 8.4）](../assets/images/ch8-fig-8-30.png)
+
 <template #solution>
 
 課本參考答案（Ans.）：$126\,\text{k}\Omega$；$20.3$。
@@ -151,6 +165,8 @@ $$
 **中文題幹：** 考慮 Fig. 8.31 疊接放大器，輸入直流分量 $V_I = 0.7\,\text{V}$，$V_{G2} = 1.0\,\text{V}$、$V_{G3} = 0.8\,\text{V}$、$V_{G4} = 1.1\,\text{V}$、$V_{DD} = 1.8\,\text{V}$。若所有元件匹配（$k_{n1} = k_{n2} = k_{p3} = k_{p4}$）且 $|V_t| = 0.5\,\text{V}$，求四顆電晶體的操作過驅電壓與允許的輸出電壓範圍。
 
 **Original (EN):** 8.20 Consider the cascode amplifier of Fig. 8.31 with the dc component at the input, $V_I = 0.7\,\text{V}$, $V_{G2} = 1.0\,\text{V}$, $V_{G3} = 0.8\,\text{V}$, $V_{G4} = 1.1\,\text{V}$, and $V_{DD} = 1.8\,\text{V}$. If all devices are matched (i.e., if $k_{n1} = k_{n2} = k_{p3} = k_{p4}$) and have equal $|V_t|$ of $0.5\,\text{V}$, what is the overdrive voltage at which the four transistors are operating? What is the allowable voltage range at the output?
+
+![Figure 8.31](../assets/images/ch8-fig-8-31.png)
 
 <template #solution>
 
@@ -165,6 +181,8 @@ $$
 
 **Original (EN):** 8.21 The cascode amplifier in Fig. 8.31 is operated at a current of $0.2\,\text{mA}$ with all devices operating at $|V_{OV}| = 0.2\,\text{V}$. All devices have $|V_A| = 2\,\text{V}$. Find $g_{m1}$, the output resistance of the amplifier, $R_{on}$, and the output resistance of the current source, $R_{op}$. Also find the overall output resistance and the voltage gain realized.
 
+![Figure 8.31](../assets/images/ch8-fig-8-31.png)
+
 <template #solution>
 
 課本參考答案（Ans.）：$2\,\text{mA/V}$；$200\,\text{k}\Omega,\ 200\,\text{k}\Omega$；$100\,\text{k}\Omega$；$-200\,\text{V/V}$。
@@ -178,6 +196,8 @@ $$
 
 **Original (EN):** 8.23 Find an expression for the maximum voltage gain achieved in the amplifier of Fig. 8.34.
 
+![Figure 8.34](../assets/images/ch8-fig-8-34.png)
+
 <template #solution>
 
 課本參考答案（Ans.）：$|A_{v,\max}| = g_{m1}\bigl(\beta_2 r_{o2} \parallel \beta_3 r_{o3}\bigr)$。
@@ -190,6 +210,8 @@ $$
 **中文題幹：** Fig. 8.34 的 BJT 疊接放大器偏壓於 $0.2\,\text{mA}$。假設 npn 電晶體 $\beta = 100$、$V_A = 5\,\text{V}$，pnp 電晶體 $\beta = 50$、$|V_A| = 4\,\text{V}$。求 $R_{on}$、$R_{op}$ 與 $A_v$，並利用 Exercise 8.23 結果求最大可達增益。
 
 **Original (EN):** 8.24 Consider the BJT cascode amplifier of Fig. 8.34 when biased at a current of $0.2\,\text{mA}$. Assuming that npn transistors have $\beta = 100$ and $V_A = 5\,\text{V}$ and that pnp transistors have $\beta = 50$ and $|V_A| = 4\,\text{V}$, find $R_{on}$, $R_{op}$, and $A_v$. Use the result of Exercise 8.23 to determine the maximum achievable gain.
+
+![Figure 8.34](../assets/images/ch8-fig-8-34.png)
 
 <template #solution>
 
